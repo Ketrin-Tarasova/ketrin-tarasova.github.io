@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PLASTINKA | Магазин виниловых пластинок</title>
+
+    <!-- ИСПРАВЛЕНО: Добавлены две точки ../ для выхода из папки html -->
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/adaptive.css" />
+
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Иконки -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Навигация -->
+    <header class="header">
+      <div class="container nav-container">
+        <a href="#" class="logo">
+          <span class="logo-text">PLA<br />STI<br />NKA</span>
+          <div class="logo-icon">
+            <div class="icon-quarter q1"></div>
+            <div class="icon-quarter q2"></div>
+            <div class="icon-quarter q3"></div>
+            <div class="icon-quarter q4"></div>
+          </div>
+        </a>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="#catalog">Каталог</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#delivery">Доставка</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-pattern"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            МАГАЗИН<br />
+            ВИНИЛОВЫХ<br />
+            ПЛАСТИНОК<br />
+            И ПРОИГРЫВАТЕЛЕЙ
+          </h1>
+          <a href="#catalog" class="btn btn-primary">Смотреть каталог</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог (Хиты) -->
+    <section id="catalog" class="catalog">
+      <div class="container">
+        <h2 class="section-title">ХИТЫ <span class="accent">ПРОДАЖ</span></h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image" style="background-color: #ff00ff">
+              <i class="fa-solid fa-compact-disc"></i>
+            </div>
+            <h3>Pink Floyd</h3>
+            <p>The Dark Side of the Moon</p>
+            <span class="price">4 500 ₽</span>
+            <button class="btn btn-outline-dark">В корзину</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image" style="background-color: #00ff00">
+              <i class="fa-solid fa-compact-disc"></i>
+            </div>
+            <h3>The Beatles</h3>
+            <p>Abbey Road</p>
+            <span class="price">3 800 ₽</span>
+            <button class="btn btn-outline-dark">В корзину</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image" style="background-color: #0000ff">
+              <i class="fa-solid fa-compact-disc"></i>
+            </div>
+            <h3>Nirvana</h3>
+            <p>Nevermind</p>
+            <span class="price">4 200 ₽</span>
+            <button class="btn btn-outline-dark">В корзину</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image" style="background-color: #ff00ff">
+              <i class="fa-solid fa-record-vinyl"></i>
+            </div>
+            <h3>Pro-Ject</h3>
+            <p>Pro-Ject Debut Carbon</p>
+            <span class="price">45 000 ₽</span>
+            <button class="btn btn-outline-dark">В корзину</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О нас / Философия -->
+    <section id="about" class="about">
+      <div class="container about-container">
+        <div class="about-text">
+          <h2 class="section-title">
+            ФИЛОСОФИЯ <span class="accent">ЗВУКА</span>
+          </h2>
+          <p>
+            PLASTINKA — это не просто магазин. Это место, где аналоговый звук
+            встречается с современным дизайном. Мы собираем редкие издания,
+            классику рока, джаза и электроники.
+          </p>
+          <p>
+            Мы верим, что винил — это не просто носитель, а целый ритуал. От
+            выбора иглы до момента, когда игла касается дорожки.
+          </p>
+          <div class="features">
+            <div class="feature">
+              <i class="fa-solid fa-truck-fast"></i>
+              <span>Быстрая доставка</span>
+            </div>
+            <div class="feature">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Гарантия качества</span>
+            </div>
+            <div class="feature">
+              <i class="fa-solid fa-headphones"></i>
+              <span>Тест-драйв в магазине</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="vinyl-record">
+            <div class="vinyl-center"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Доставка -->
+    <section id="delivery" class="delivery">
+      <div class="container">
+        <h2 class="section-title center">
+          ДОСТАВКА И <span class="accent">ОПЛАТА</span>
+        </h2>
+        <div class="delivery-grid">
+          <div class="delivery-card">
+            <div class="step-number">01</div>
+            <h3>Заказ</h3>
+            <p>
+              Выбираете пластинку или проигрыватель на сайте или в магазине.
+            </p>
+          </div>
+          <div class="delivery-card">
+            <div class="step-number">02</div>
+            <h3>Упаковка</h3>
+            <p>Бережно упаковываем винил в специальные конверты и коробки.</p>
+          </div>
+          <div class="delivery-card">
+            <div class="step-number">03</div>
+            <h3>Доставка</h3>
+            <p>Курьером по городу за 2 часа или почтой по всей России.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Футер -->
+    <footer id="contacts" class="footer">
+      <div class="container footer-container">
+        <div class="footer-logo">
+          <span class="logo-text">PLA<br />STI<br />NKA</span>
+          <p>© 2026 PLASTINKA. Все права защищены.</p>
+        </div>
+        <div class="footer-contacts">
+          <h4>Контакты</h4>
+          <p><i class="fa-solid fa-location-dot"></i> ул. Музыкальная, д. 7</p>
+          <p><i class="fa-solid fa-phone"></i> +7 (999) 777-77-77</p>
+          <p><i class="fa-solid fa-envelope"></i> hello@plastinka.ru</p>
+        </div>
+        <div class="footer-social">
+          <h4>Соцсети</h4>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#"><i class="fa-brands fa-vk"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ИСПРАВЛЕНО: Добавлены две точки ../ для выхода из папки html -->
+    <script src="../js/JavaScript.js"></script>
+  </body>
+</html>

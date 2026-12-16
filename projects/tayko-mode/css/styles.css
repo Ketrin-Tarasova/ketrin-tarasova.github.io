@@ -1,0 +1,1254 @@
+/* ============================================
+   КИСЛОТНЫЕ ПЕРЕМЕННЫЕ
+   ============================================ */
+:root {
+  --bg: #0a0a00;
+  --bg-alt: #111108;
+  --text: #eaffea;
+  --acid: #39ff14;
+  --magenta: #ff00ff;
+  --cyan: #00ffff;
+  --yellow: #ffff00;
+  --red: #ff0044;
+  --border-width: 3px;
+  --font: "Courier New", Courier, monospace;
+}
+
+/* ============================================
+   БАЗА
+   ============================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.5;
+  overflow-x: hidden;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(57, 255, 20, 0.08) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(255, 0, 255, 0.08) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(0, 255, 255, 0.06) 0%,
+      transparent 50%
+    );
+  pointer-events: none;
+  z-index: 0;
+  animation: bgPulse 4s ease-in-out infinite alternate;
+}
+
+@keyframes bgPulse {
+  0% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* ============================================
+   CRT ЭФФЕКТ
+   ============================================ */
+.crt-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  background: radial-gradient(circle, transparent 40%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.scanlines {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9998;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.2),
+    rgba(0, 0, 0, 0.2) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  animation: scanMove 8s linear infinite;
+}
+
+@keyframes scanMove {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(4px);
+  }
+}
+
+.glitch-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9997;
+  opacity: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 0, 255, 0.1) 0%,
+    rgba(0, 255, 255, 0.1) 50%,
+    rgba(57, 255, 20, 0.1) 100%
+  );
+  mix-blend-mode: screen;
+}
+
+.glitch-overlay.active {
+  animation: glitchFlash 0.2s ease-out;
+}
+
+@keyframes glitchFlash {
+  0% {
+    opacity: 0.8;
+    transform: translateX(-5px);
+  }
+  50% {
+    opacity: 0.4;
+    transform: translateX(5px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(0);
+  }
+}
+
+/* ============================================
+   ТИПОГРАФИКА
+   ============================================ */
+h1,
+h2,
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+  color: var(--acid);
+  border-bottom: var(--border-width) solid var(--acid);
+  display: inline-block;
+  padding-bottom: 5px;
+  text-shadow:
+    0 0 10px var(--acid),
+    0 0 20px var(--acid);
+  animation: titleGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+  0% {
+    text-shadow:
+      0 0 10px var(--acid),
+      0 0 20px var(--acid);
+  }
+  100% {
+    text-shadow:
+      0 0 20px var(--acid),
+      0 0 40px var(--acid),
+      0 0 60px var(--magenta);
+  }
+}
+
+.glitch {
+  position: relative;
+  font-size: 3rem;
+  color: var(--text);
+  text-shadow: 0 0 10px var(--acid);
+}
+
+.glitch::before,
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.8;
+}
+
+.glitch::before {
+  color: var(--magenta);
+  animation: glitchShift 0.3s infinite;
+  clip-path: polygon(0 0, 100% 0, 100% 45%, 0 45%);
+}
+
+.glitch::after {
+  color: var(--cyan);
+  animation: glitchShift 0.3s infinite reverse;
+  clip-path: polygon(0 55%, 100% 55%, 100% 100%, 0 100%);
+}
+
+@keyframes glitchShift {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-3px, 2px);
+  }
+  40% {
+    transform: translate(3px, -2px);
+  }
+  60% {
+    transform: translate(-2px, -3px);
+  }
+  80% {
+    transform: translate(2px, 3px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+/* ============================================
+   КНОПКИ
+   ============================================ */
+.btn {
+  background: transparent;
+  color: var(--text);
+  border: var(--border-width) solid var(--text);
+  padding: 12px 24px;
+  font-family: var(--font);
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(57, 255, 20, 0.4),
+    transparent
+  );
+  transition: left 0.3s ease;
+}
+
+.btn:hover::before {
+  left: 100%;
+}
+
+.btn:hover {
+  background: var(--acid);
+  color: var(--bg);
+  transform: translate(-3px, -3px);
+  box-shadow:
+    6px 6px 0 var(--magenta),
+    0 0 30px var(--acid);
+}
+
+.btn-red {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.btn-red:hover {
+  background: var(--red);
+  color: var(--text);
+  box-shadow:
+    6px 6px 0 var(--cyan),
+    0 0 30px var(--red);
+}
+
+.btn-acid {
+  border-color: var(--yellow);
+  color: var(--yellow);
+  animation: acidPulse 1s infinite alternate;
+}
+
+.btn-acid:hover {
+  background: var(--yellow);
+  color: var(--bg);
+  box-shadow:
+    6px 6px 0 var(--magenta),
+    0 0 40px var(--yellow);
+}
+
+@keyframes acidPulse {
+  0% {
+    box-shadow: 0 0 10px var(--yellow);
+  }
+  100% {
+    box-shadow:
+      0 0 30px var(--yellow),
+      0 0 50px var(--magenta);
+  }
+}
+
+.btn-main {
+  font-size: 1.5rem;
+  padding: 15px 40px;
+  border-color: var(--acid);
+  color: var(--acid);
+  margin-top: 20px;
+  animation: acidPulse 1s infinite alternate;
+}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 5px solid var(--acid);
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-box {
+  border: 4px solid var(--acid);
+  padding: 20px 40px;
+  margin-bottom: 30px;
+  position: relative;
+  box-shadow:
+    8px 8px 0 var(--magenta),
+    -8px -8px 0 var(--cyan),
+    0 0 40px rgba(57, 255, 20, 0.3);
+  animation: logoFloat 3s ease-in-out infinite;
+}
+
+@keyframes logoFloat {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-5px) rotate(0.5deg);
+  }
+}
+
+.subtitle {
+  color: var(--magenta);
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-shadow: 0 0 10px var(--magenta);
+}
+
+/* ============================================
+   ПИКСЕЛЬ-ТАЙКО
+   ============================================ */
+.tayko-pixel-container {
+  margin: 30px 0;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.tayko-pixel-container:hover {
+  transform: scale(1.1);
+}
+.tayko-pixel-container:active {
+  transform: scale(0.95);
+}
+
+#taykoCanvas {
+  width: 128px;
+  height: 128px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 0 20px var(--acid));
+  animation: taykoBounce 2s ease-in-out infinite;
+}
+
+@keyframes taykoBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.tayko-status {
+  font-size: 0.9rem;
+  color: var(--yellow);
+  font-weight: bold;
+  animation: blink 0.8s infinite;
+  text-shadow: 0 0 10px var(--yellow);
+}
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* ============================================
+   РОЛЕЙ
+   ============================================ */
+.roles {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  border: var(--border-width) solid #333;
+  padding: 20px;
+  background: rgba(10, 10, 0, 0.8);
+  transition: all 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  backdrop-filter: blur(5px);
+}
+
+.card:hover {
+  border-color: var(--acid);
+  transform: translateY(-8px) scale(1.02);
+  box-shadow:
+    0 0 30px rgba(57, 255, 20, 0.3),
+    8px 8px 0 var(--magenta);
+}
+
+.card-header {
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 15px;
+  border-bottom: 1px dashed #444;
+  padding-bottom: 10px;
+}
+
+.card-ascii pre {
+  font-size: 1rem;
+  line-height: 1.2;
+  margin-bottom: 15px;
+  color: var(--cyan);
+  text-shadow: 0 0 5px var(--cyan);
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 20px;
+  min-height: 60px;
+}
+
+.btn-card {
+  width: 100%;
+  text-align: center;
+  border-color: var(--acid);
+  color: var(--acid);
+}
+
+.btn-card:hover {
+  background: var(--acid);
+  color: var(--bg);
+  box-shadow:
+    4px 4px 0 var(--magenta),
+    0 0 20px var(--acid);
+}
+
+.card-dragon:hover {
+  border-color: var(--red);
+  box-shadow:
+    0 0 30px rgba(255, 0, 68, 0.3),
+    8px 8px 0 var(--yellow);
+}
+.card-dragon .card-ascii pre {
+  color: var(--red);
+  text-shadow: 0 0 5px var(--red);
+}
+.card-dragon .btn-card {
+  border-color: var(--red);
+  color: var(--red);
+}
+.card-dragon .btn-card:hover {
+  background: var(--red, #ff0044);
+  color: var(--bg, #0a0a00); /* ← ДОБАВИЛ: тёмный текст на красном фоне */
+  box-shadow:
+    4px 4px 0 var(--yellow, #ffff00),
+    0 0 20px var(--red, #ff0044);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5); /* ← чтобы текст был заметнее */
+}
+
+.card-robot:hover {
+  border-color: var(--cyan);
+  box-shadow:
+    0 0 30px rgba(0, 255, 255, 0.3),
+    8px 8px 0 var(--magenta);
+}
+.card-robot .card-ascii pre {
+  color: var(--cyan);
+  text-shadow: 0 0 5px var(--cyan);
+}
+.card-robot .btn-card {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+.card-robot .btn-card:hover {
+  background: var(--cyan);
+  color: var(--bg);
+  box-shadow:
+    4px 4px 0 var(--magenta),
+    0 0 20px var(--cyan);
+}
+
+.card-saboteur:hover {
+  border-color: var(--yellow);
+  box-shadow:
+    0 0 30px rgba(255, 255, 0, 0.3),
+    8px 8px 0 var(--magenta);
+}
+.card-saboteur .card-ascii pre {
+  color: var(--yellow);
+  text-shadow: 0 0 5px var(--yellow);
+}
+.card-saboteur .btn-card {
+  border-color: var(--yellow);
+  color: var(--yellow);
+}
+.card-saboteur .btn-card:hover {
+  background: var(--yellow);
+  color: var(--bg);
+  box-shadow:
+    4px 4px 0 var(--magenta),
+    0 0 20px var(--yellow);
+}
+
+/* ============================================
+   ГЕНЕРАТОР
+   ============================================ */
+.generator {
+  padding: 80px 20px;
+  background: rgba(0, 0, 0, 0.5);
+  border-top: 5px solid var(--magenta);
+  border-bottom: 5px solid var(--cyan);
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(10px);
+}
+
+.gen-box {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.terminal-window {
+  background: #000;
+  border: var(--border-width) solid var(--acid);
+  text-align: left;
+  margin-bottom: 30px;
+  box-shadow:
+    10px 10px 0 var(--magenta),
+    0 0 40px rgba(57, 255, 20, 0.2);
+  animation: terminalGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes terminalGlow {
+  0% {
+    box-shadow:
+      10px 10px 0 var(--magenta),
+      0 0 20px rgba(57, 255, 20, 0.2);
+  }
+  100% {
+    box-shadow:
+      10px 10px 0 var(--magenta),
+      0 0 60px rgba(57, 255, 20, 0.4);
+  }
+}
+
+.terminal-header {
+  background: #111;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid var(--acid);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot.red {
+  background: var(--red);
+  box-shadow: 0 0 10px var(--red);
+}
+.dot.yellow {
+  background: var(--yellow);
+  box-shadow: 0 0 10px var(--yellow);
+}
+.dot.green {
+  background: var(--acid);
+  box-shadow: 0 0 10px var(--acid);
+}
+
+.terminal-title {
+  color: #666;
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+
+.terminal-body {
+  padding: 20px;
+  font-size: 1.2rem;
+  min-height: 100px;
+  color: var(--acid);
+}
+
+.prompt {
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+#motivationText {
+  color: var(--acid);
+  font-weight: bold;
+  text-shadow: 0 0 10px var(--acid);
+}
+
+/* ============================================
+   МИНИ-ИГРА
+   ============================================ */
+.minigame {
+  padding: 80px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.game-container {
+  border: var(--border-width) solid var(--acid);
+  background: #000;
+  padding: 20px;
+  box-shadow:
+    10px 10px 0 var(--magenta),
+    0 0 40px rgba(57, 255, 20, 0.3);
+}
+
+#gameCanvas {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  image-rendering: pixelated;
+  border: 2px solid var(--cyan);
+  display: block;
+  margin: 0 auto;
+  background: #000;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3) inset;
+}
+
+.game-ui {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 1.1rem;
+  color: var(--acid);
+  font-weight: bold;
+}
+
+.game-ui span span {
+  color: var(--yellow);
+  text-shadow: 0 0 10px var(--yellow);
+}
+
+/* ============================================
+   ПРОГРЕСС ДО ПОБЕДЫ
+   ============================================ */
+.win-progress-container {
+  width: 100%;
+  height: 12px;
+  background: #000;
+  border: 2px solid var(--acid);
+  margin-top: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.3);
+}
+
+.win-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--acid), var(--magenta), var(--cyan));
+  transition: width 0.3s ease;
+  box-shadow: 0 0 20px var(--acid);
+}
+
+.win-progress-label {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--yellow);
+  margin-top: 6px;
+  text-shadow: 0 0 10px var(--yellow);
+  font-weight: bold;
+}
+
+/* ============================================
+   ЭКРАН ПОБЕДЫ
+   ============================================ */
+.win-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  z-index: 10001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: winFadeIn 0.5s ease-out;
+}
+
+.win-screen.hidden {
+  display: none !important;
+}
+
+@keyframes winFadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.win-content {
+  text-align: center;
+  padding: 40px;
+  border: 4px solid var(--acid);
+  background: #000;
+  box-shadow:
+    0 0 60px var(--acid),
+    15px 15px 0 var(--magenta),
+    -15px -15px 0 var(--cyan);
+  max-width: 90%;
+  animation: winPulse 1s ease-in-out infinite alternate;
+}
+
+@keyframes winPulse {
+  0% {
+    box-shadow:
+      0 0 60px var(--acid),
+      15px 15px 0 var(--magenta),
+      -15px -15px 0 var(--cyan);
+  }
+  100% {
+    box-shadow:
+      0 0 100px var(--acid),
+      15px 15px 0 var(--magenta),
+      -15px -15px 0 var(--cyan);
+  }
+}
+
+.win-title {
+  font-size: 3rem;
+  color: var(--yellow);
+  text-shadow:
+    0 0 20px var(--yellow),
+    0 0 40px var(--magenta);
+  margin-bottom: 10px;
+  animation: winTitleGlitch 0.5s infinite;
+}
+
+@keyframes winTitleGlitch {
+  0%,
+  100% {
+    transform: translate(0);
+  }
+  25% {
+    transform: translate(-3px, 2px);
+  }
+  50% {
+    transform: translate(3px, -2px);
+  }
+  75% {
+    transform: translate(-2px, -3px);
+  }
+}
+
+.win-subtitle {
+  color: var(--acid);
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px var(--acid);
+}
+
+.win-tayko {
+  font-size: 4rem;
+  margin: 20px 0;
+  animation: winTaykoBounce 0.6s ease-in-out infinite alternate;
+  filter: drop-shadow(0 0 30px var(--acid));
+}
+
+@keyframes winTaykoBounce {
+  0% {
+    transform: translateY(0) rotate(-5deg);
+  }
+  100% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}
+
+.win-message {
+  color: var(--text);
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.win-stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  padding: 15px;
+  border: 2px dashed var(--cyan);
+  background: rgba(0, 255, 255, 0.05);
+}
+
+.win-stats div {
+  color: var(--cyan);
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.win-stats span {
+  color: var(--yellow);
+  text-shadow: 0 0 10px var(--yellow);
+}
+
+/* ============================================
+   МЕРЧ
+   ============================================ */
+.merch {
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.merch-item {
+  text-align: center;
+  border: var(--border-width) dashed #444;
+  padding: 30px 20px;
+  transition: all 0.3s;
+  background: rgba(10, 10, 0, 0.6);
+}
+
+.merch-item:hover {
+  border-style: solid;
+  border-color: var(--acid);
+  box-shadow:
+    0 0 30px rgba(57, 255, 20, 0.3),
+    8px 8px 0 var(--magenta);
+  transform: translateY(-5px);
+}
+
+.merch-visual {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--cyan);
+  background: #000;
+  padding: 20px;
+  border-radius: 5px;
+  text-shadow: 0 0 10px var(--cyan);
+}
+
+.merch-visual pre {
+  font-family: var(--font);
+}
+
+.merch-item h3 {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+/* ============================================
+   ТОСТ ТРОЛЛИНГА
+   ============================================ */
+.troll-toast {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.5);
+  background: #000;
+  border: 3px solid var(--red);
+  padding: 20px 30px;
+  font-family: "Courier New", monospace;
+  font-size: 1.1rem;
+  color: var(--acid);
+  text-align: center;
+  z-index: 10000;
+  box-shadow:
+    0 0 40px var(--red),
+    10px 10px 0 var(--magenta);
+  max-width: 90%;
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  pointer-events: none;
+}
+
+.troll-toast.show {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.troll-toast .toast-title {
+  color: var(--yellow);
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px var(--yellow);
+}
+
+.troll-toast .toast-progress {
+  color: #888;
+  font-size: 0.85rem;
+  margin-top: 12px;
+  border-top: 1px dashed #444;
+  padding-top: 8px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+  text-align: center;
+  padding: 60px 20px;
+  border-top: var(--border-width) solid var(--acid);
+  font-size: 0.9rem;
+  color: #666;
+  position: relative;
+  z-index: 1;
+}
+
+.palette {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.palette span {
+  width: 30px;
+  height: 30px;
+  border: 2px solid var(--text);
+  display: inline-block;
+  animation: palettePulse 1.5s ease-in-out infinite alternate;
+}
+
+.palette span:nth-child(1) {
+  animation-delay: 0s;
+}
+.palette span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.palette span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+.palette span:nth-child(4) {
+  animation-delay: 0.6s;
+}
+
+@keyframes palettePulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+
+.warning {
+  color: var(--red);
+  font-weight: bold;
+  margin-top: 15px;
+  animation: blink 1s infinite;
+  text-shadow: 0 0 10px var(--red);
+}
+
+/* ============================================
+   OVERDRIVE
+   ============================================ */
+body.overdrive {
+  animation: screenShake 0.1s infinite;
+}
+
+body.overdrive::before {
+  animation: bgPulse 0.5s ease-in-out infinite alternate;
+  opacity: 1;
+}
+
+body.overdrive .scanlines {
+  animation: scanMove 1s linear infinite;
+}
+body.overdrive .btn {
+  animation: acidPulse 0.3s infinite alternate;
+}
+
+@keyframes screenShake {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-2px, 1px);
+  }
+  50% {
+    transform: translate(2px, -1px);
+  }
+  75% {
+    transform: translate(-1px, -2px);
+  }
+  100% {
+    transform: translate(1px, 2px);
+  }
+}
+
+/* ============================================
+   ФОНЫ ПРИ ВЫБОРЕ ПЕРСОНАЖА
+   ============================================ */
+body.mode-dragon {
+  --bg: #1a0000;
+  --acid: #ff0044;
+  --magenta: #ff4400;
+  --cyan: #ff8800;
+}
+
+body.mode-dragon::before {
+  background:
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(255, 0, 68, 0.25) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(255, 68, 0, 0.2) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(255, 136, 0, 0.15) 0%,
+      transparent 50%
+    );
+  animation: bgPulse 1.5s ease-in-out infinite alternate;
+}
+
+body.mode-robot {
+  --bg: #001a00;
+  --acid: #00ff00;
+  --magenta: #00ff88;
+  --cyan: #00ffcc;
+}
+
+body.mode-robot::before {
+  background:
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(0, 255, 0, 0.2) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(0, 255, 136, 0.15) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(0, 255, 204, 0.1) 0%,
+      transparent 50%
+    );
+  animation: bgPulse 0.8s ease-in-out infinite alternate;
+}
+
+body.mode-saboteur {
+  --bg: #1a1a00;
+  --acid: #ffff00;
+  --magenta: #ffcc00;
+  --cyan: #ffaa00;
+}
+
+body.mode-saboteur::before {
+  background:
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(255, 255, 0, 0.2) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(255, 204, 0, 0.15) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(255, 170, 0, 0.1) 0%,
+      transparent 50%
+    );
+  animation: bgPulse 1s ease-in-out infinite alternate;
+}
+
+/* ============================================
+   ТРЯСКА ЭКРАНА
+   ============================================ */
+body.merch-shake {
+  animation: merchShake 0.4s ease-out;
+}
+
+@keyframes merchShake {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  20% {
+    transform: translate(-8px, 4px) rotate(-0.5deg);
+  }
+  40% {
+    transform: translate(8px, -4px) rotate(0.5deg);
+  }
+  60% {
+    transform: translate(-6px, -3px) rotate(-0.3deg);
+  }
+  80% {
+    transform: translate(6px, 3px) rotate(0.3deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+/* ============================================
+   ПРЕДУПРЕЖДЕНИЕ О СТАРОМ БРАУЗЕРЕ
+   ============================================ */
+.old-browser-warning {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #ff0044;
+  color: #fff;
+  padding: 12px 20px;
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 0.9rem;
+  z-index: 100000;
+  border-bottom: 3px solid #ffff00;
+  box-shadow: 0 0 30px rgba(255, 0, 68, 0.6);
+  animation: warningPulse 1.5s ease-in-out infinite alternate;
+}
+
+.old-browser-warning a {
+  color: #ffff00;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.old-browser-warning.hidden {
+  display: none !important;
+}
+
+@keyframes warningPulse {
+  0% {
+    background: #ff0044;
+  }
+  100% {
+    background: #ff0066;
+  }
+}

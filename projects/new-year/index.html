@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Новогодняя открытка 🎄</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div id="snow-container"></div>
+
+    <!-- INTRO -->
+    <section class="screen active" id="intro">
+      <div class="container">
+        <div class="system-label">NEW YEAR SYSTEM // 2027</div>
+
+        <h1 class="logo">
+          HAPPY<br />
+          NEW YEAR
+        </h1>
+
+        <div class="terminal">
+          <div class="terminal-header">
+            <span>holiday.exe</span>
+            <span>● ● ●</span>
+          </div>
+
+          <div id="terminal-text"></div>
+          <span class="cursor">█</span>
+        </div>
+
+        <button id="start-btn">[ ЗАПУСТИТЬ НОВЫЙ ГОД ]</button>
+
+        <p class="subtitle">WARNING: обнаружено большое количество тепла</p>
+      </div>
+    </section>
+
+    <!-- GREETING -->
+    <section class="screen" id="greeting">
+      <div class="container">
+        <h2 class="section-title">🎄 ПЕРЕДАЧА СООБЩЕНИЯ</h2>
+
+        <div class="card">
+          <p>Ну вот и ещё один год подходит к концу.</p>
+
+          <p>
+            В этом году было всё:
+            <span class="accent">
+              угар, тупые шутки, приключения, неожиданности
+            </span>
+            и моменты, которые останутся с нами надолго.
+          </p>
+
+          <p>И знаете что? Я рада, что всё это было именно с вами.</p>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-number">∞</span>
+            <span>приколов</span>
+          </div>
+
+          <div class="stat">
+            <span class="stat-number">999+</span>
+            <span>мемов</span>
+          </div>
+
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span>дружбы</span>
+          </div>
+        </div>
+
+        <button class="next-btn" data-target="game">[ ДАЛЬШЕ ]</button>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section class="screen" id="game">
+      <div class="container">
+        <h2 class="section-title">🎁 СОБЕРИ ПОДАРКИ</h2>
+
+        <p class="game-intro">
+          Новый год почти наступил! Собери 5 подарков, чтобы получить секретное
+          поздравление.
+        </p>
+
+        <div class="score-panel">
+          ПОДАРКИ:
+          <span id="score">0 / 5</span>
+        </div>
+
+        <div class="game-box" id="game-box">
+          <div class="game-hint">Нажимай на подарки 🎁</div>
+        </div>
+
+        <button id="reset-game">[ НАЧАТЬ ЗАНОВО ]</button>
+
+        <div id="game-success" class="hidden">
+          <h3 class="success-title">🎉 ПОЗДРАВЛЯЕМ!</h3>
+          <p>Ты собрал все подарки!</p>
+
+          <button class="next-btn" data-target="karaoke">
+            [ ЗАБРАТЬ СЕКРЕТ ]
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- KARAOKE -->
+    <section class="screen" id="karaoke">
+      <div class="container karaoke-container">
+        <div class="system-label">AUDIO MODULE // 001</div>
+
+        <h2 class="section-title pink">NEW YEAR KARAOKE</h2>
+
+        <div class="karaoke-terminal">
+          <div class="terminal-header">
+            <span>STEKLOVATA.EXE</span>
+            <span id="audio-status" class="status offline">OFFLINE</span>
+          </div>
+
+          <div class="song-title">
+            <div class="cassette">📼</div>
+            <p>СТЕКЛОВАТА</p>
+            <h3>НОВЫЙ ГОД</h3>
+          </div>
+
+          <div class="lyrics-screen">
+            <div id="lyrics-previous"></div>
+
+            <div id="lyrics-current">Нажми PLAY, чтобы начать...</div>
+
+            <div id="lyrics-next"></div>
+          </div>
+
+          <div class="progress-container" id="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+
+          <div class="audio-time">
+            <span id="current-time">00:00</span>
+            <span id="duration">00:00</span>
+          </div>
+
+          <div class="karaoke-controls">
+            <button id="play-btn">▶ PLAY</button>
+            <button id="pause-btn">Ⅱ PAUSE</button>
+            <button id="restart-song">↺ RESTART</button>
+          </div>
+
+          <div id="audio-hint" class="audio-hint hidden"></div>
+
+          <audio id="song" preload="metadata">
+            <source src="./music/steklovata-novyjj-god.mp3" type="audio/mpeg" />
+          </audio>
+        </div>
+
+        <p class="karaoke-note">
+          TURN UP THE VOLUME.<br />
+          NO SHAME. JUST VIBES.
+        </p>
+
+        <button class="next-btn" data-target="final">
+          [ Я ДОПЕЛ, ДАЛЬШЕ ]
+        </button>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="screen" id="final">
+      <div class="container">
+        <h2 class="section-title">✨ С НОВЫМ ГОДОМ! ✨</h2>
+
+        <div class="final-card">
+          <div class="big-tree">🎄</div>
+
+          <h2>ДОРОГИЕ ДРУЗЬЯ!</h2>
+
+          <p>
+            Пусть новый год принесёт вам счастье, здоровье, любовь, деньги и
+            побольше поводов собраться вместе.
+          </p>
+
+          <p>
+            Желаю, чтобы мечты исполнялись, проблемы решались, а рядом всегда
+            были люди, с которыми можно и смеяться до слёз, и поговорить по
+            душам.
+          </p>
+
+          <p class="highlight">Спасибо, что вы есть ❤️</p>
+
+          <p class="signature">
+            С любовью,<br />
+            ваш друг ♥
+          </p>
+
+          <div class="fireworks">✨ ❄️ ✨ 🎆 ✨</div>
+        </div>
+
+        <button id="restart-btn">[ ПРОЖИТЬ ЕЩЁ РАЗ ]</button>
+
+        <p class="footer">MADE WITH LOVE // 2027</p>
+      </div>
+    </section>
+
+    <script src="./js/javaScript.js"></script>
+  </body>
+</html>

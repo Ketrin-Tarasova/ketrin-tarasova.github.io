@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Екатерина Савлевич | Frontend Developer</title>
+
+    <meta
+      name="description"
+      content="Екатерина Савлевич — frontend-разработчик. Интерактивные сайты, игры на Canvas, 3D-проекты."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Екатерина Савлевич | Frontend Developer"
+    />
+    <meta
+      property="og:description"
+      content="Интерактивные сайты и игры на JavaScript, Canvas, Three.js."
+    />
+    <meta property="og:image" content="./img/og-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;900&family=Courier+Prime:wght@400;700&family=Montserrat:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Эффекты экрана -->
+    <div class="crt-overlay" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <!-- Шапка -->
+    <header class="header">
+      <div class="logo">KATYA<span class="blink">_</span>DEV</div>
+      <nav>
+        <a href="#projects">[ ПРОЕКТЫ ]</a>
+        <a href="#contacts">[ КОНТАКТЫ ]</a>
+        <a href="./corp.html" class="btn-mode-switch">[ CORP_MODE ]</a>
+      </nav>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="glitch" data-text="ЕКАТЕРИНА САВЛЕВИЧ">
+          ЕКАТЕРИНА САВЛЕВИЧ
+        </h1>
+        <p class="subtitle">Frontend Developer &amp; Interactive Designer</p>
+        <p class="desc">
+          Создаю сайты, которые не стыдно показать: от строгих корпоративных
+          страниц до интерактивных игр.
+        </p>
+        <a href="#projects" class="btn-main">[ СМОТРЕТЬ РАБОТЫ ]</a>
+      </div>
+    </section>
+
+    <!-- О себе -->
+    <section class="about-terminal">
+      <div class="terminal-window-profile">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">katya@dev:~$ whoami</span>
+        </div>
+
+        <div class="terminal-body-profile">
+          <div class="profile-content">
+            <div class="profile-photo-wrapper">
+              <div class="photo-glitch-box">
+                <img
+                  src="./img/my-photo.jpg"
+                  alt="Екатерина Савлевич"
+                  class="profile-img"
+                  width="280"
+                  height="350"
+                  loading="lazy"
+                />
+                <div class="photo-scanlines"></div>
+                <div class="photo-glitch-effect"></div>
+              </div>
+              <div class="status-badge">
+                <span class="blink">●</span> ONLINE
+              </div>
+            </div>
+
+            <div class="profile-text">
+              <h2 class="profile-name">ЕКАТЕРИНА САВЛЕВИЧ</h2>
+              <p class="profile-role">
+                Frontend Developer // Interactive &amp; Game-dev
+              </p>
+
+              <div class="terminal-logs">
+                <p><span class="prompt">&gt;</span> Инициализация...</p>
+                <p>
+                  <span class="prompt">&gt;</span> Загрузка навыков: HTML, CSS,
+                  JS, Three.js, Canvas...
+                </p>
+                <p>
+                  <span class="prompt">&gt;</span> Статус:
+                  <span class="success">Готова к работе</span>
+                </p>
+              </div>
+
+              <p class="profile-desc">
+                Привет! Я создаю сайты, которые не стыдно показать. Люблю, когда
+                код оживает и превращается в крутой интерфейс. Не боюсь сложных
+                задач и дедлайнов.
+              </p>
+
+              <div class="profile-stats">
+                <div class="stat-item">
+                  <span class="stat-num">7+</span>
+                  <span class="stat-label">Кейсов</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-num">100%</span>
+                  <span class="stat-label">Вовлеченность</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-num">24/7</span>
+                  <span class="stat-label">На связи</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects" class="projects">
+      <h2 class="section-title">[ ИЗБРАННЫЕ ПРОЕКТЫ ]</h2>
+
+      <div class="grid">
+        <!-- 1. SOUNDAP -->
+        <div class="card" data-modal="modal-soundap">
+          <div class="card-img preview-bg preview--soundap">
+            <div class="scanlines-preview"></div>
+            <div class="preview-content">
+              <h2 class="preview-title preview-title--soundap">SOUNDAP</h2>
+              <div class="preview-subtitle preview-subtitle--light">
+                [ 3D // CORPORATE ]
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>SOUNDAP</h3>
+            <p>Корпоративный сайт с 3D-объектом</p>
+            <span class="tag tag--soundap">Three.js</span>
+          </div>
+        </div>
+
+        <!-- 2. ATOMIC MILK -->
+        <div class="card" data-modal="modal-atomic">
+          <div class="card-img preview-bg preview--atomic">
+            <div class="scanlines-preview"></div>
+            <div class="preview-content">
+              <h2 class="preview-title preview-title--atomic">ATOMIC MILK</h2>
+              <div class="preview-subtitle preview-subtitle--atomic">
+                [ E-COMMERCE ]
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>ATOMIC MILK</h3>
+            <p>Интернет-магазин с корзиной</p>
+            <span class="tag tag--atomic">Slick</span>
+          </div>
+        </div>
+
+        <!-- 3. STOCK OVERFLOW -->
+        <div class="card" data-modal="modal-stock">
+          <div class="card-img preview-bg preview--stock">
+            <div class="scanlines-preview"></div>
+            <div class="preview-content">
+              <h2 class="preview-title preview-title--stock">
+                STOCK<br />OVERFLOW
+              </h2>
+              <div class="preview-subtitle preview-subtitle--stock">
+                [ CANVAS GAME ]
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>STOCK OVERFLOW</h3>
+            <p>Интерактивная игра-квест</p>
+            <span class="tag tag--stock">Canvas API</span>
+          </div>
+        </div>
+
+        <!-- 4. TAYKO.EXE -->
+        <div class="card" data-modal="modal-tayko">
+          <div class="card-img tayko-preview">
+            <div class="scanlines-preview"></div>
+            <div class="preview-content">
+              <div class="glitch-frame">
+                <h2 class="preview-title glitch-text" data-text="TAYKO">
+                  TAYKO
+                </h2>
+                <div class="preview-subtitle">[ ACID MODE // OVERDRIVE ]</div>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>TAYKO.EXE</h3>
+            <p>Кислотный лендинг с мини-игрой</p>
+            <span class="tag">Acid Design</span>
+            <span class="tag">Canvas Game</span>
+          </div>
+        </div>
+
+        <!-- 5. VINYL SHOP -->
+        <div class="card" data-modal="modal-vinyl">
+          <div class="card-img preview-bg preview--vinyl">
+            <div class="scanlines-preview"></div>
+            <div class="preview-content">
+              <h2 class="preview-title preview-title--vinyl">VINYL SHOP</h2>
+              <div class="preview-subtitle preview-subtitle--vinyl">
+                [ STORE ]
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>МАГАЗИН ВИНИЛА</h3>
+            <p>Магазин виниловых пластинок</p>
+            <span class="tag tag--vinyl">E-commerce</span>
+          </div>
+        </div>
+
+        <!-- 6. B-DAY.SYS -->
+        <div class="card" data-modal="modal-bday">
+          <div class="card-img preview-bg preview--bday">
+            <div class="scanlines-preview"></div>
+
+            <div class="bday-window">
+              <div class="bday-window__bar">
+                <span>B-DAY.SYS</span>
+                <span class="bday-window__x">[ X ]</span>
+              </div>
+              <div class="bday-window__body">
+                <p><span class="bday-prompt">&gt;</span> INITIALIZING...</p>
+                <p><span class="bday-prompt">&gt;</span> LOADING MEMORIES...</p>
+                <p>
+                  <span class="bday-prompt">&gt;</span> STATUS:
+                  <span class="bday-ready">READY</span>
+                </p>
+                <p class="bday-cursor">_</p>
+              </div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>B-DAY.SYS</h3>
+            <p>Секретный системный модуль</p>
+            <span class="tag tag--magenta">System</span>
+            <span class="tag">Interactive</span>
+          </div>
+        </div>
+
+        <!-- 7. NEW YEAR TERMINAL -->
+        <div class="card" data-modal="modal-newyear">
+          <div class="card-img ny-preview">
+            <div class="scanlines-preview"></div>
+
+            <div class="ny-snow" aria-hidden="true">
+              <span style="left: 12%; animation-delay: 0s">❄</span>
+              <span style="left: 28%; animation-delay: 1.6s">✻</span>
+              <span style="left: 63%; animation-delay: 0.8s">❄</span>
+              <span style="left: 82%; animation-delay: 2.4s">✻</span>
+              <span style="left: 44%; animation-delay: 3.2s">·</span>
+              <span style="left: 92%; animation-delay: 1.1s">·</span>
+            </div>
+
+            <div class="ny-preview-content">
+              <div class="ny-system">NEW YEAR SYSTEM // 2027</div>
+              <div class="ny-happy">HAPPY</div>
+              <div class="ny-newyear">NEW YEAR</div>
+            </div>
+          </div>
+          <div class="card-info">
+            <h3>NEW YEAR TERMINAL</h3>
+            <p>
+              Новогодняя открытка-терминал: караоке с подсветкой строк,
+              мини-игра и снегопад
+            </p>
+            <span class="tag tag--acid">INTERACTIVE</span>
+            <span class="tag">KARAOKE</span>
+            <span class="tag">JS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="contacts">
+      <h2 class="section-title">[ СВЯЗАТЬСЯ СО МНОЙ ]</h2>
+      <div class="contact-links">
+        <a
+          href="https://t.me/artketrin_93"
+          target="_blank"
+          rel="noopener"
+          class="btn-contact"
+          >[ TELEGRAM ]</a
+        >
+        <a
+          href="https://www.behance.net/artketrin306a"
+          target="_blank"
+          rel="noopener"
+          class="btn-contact"
+          >[ BEHANCE ]</a
+        >
+        <a href="mailto:artketrin@gmail.com" class="btn-contact">[ EMAIL ]</a>
+        <a href="tel:+79232896000" class="btn-contact">[ PHONE ]</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Екатерина Савлевич. Сделано с любовью и кофе.</p>
+    </footer>
+
+    <!-- ============ МОДАЛЬНЫЕ ОКНА ============ -->
+
+    <!-- SOUNDAP -->
+    <div class="modal-overlay" id="modal-soundap">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>SOUNDAP // CORPORATE 3D</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/soundap/index.html"
+          title="Проект SOUNDAP"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- ATOMIC MILK -->
+    <div class="modal-overlay" id="modal-atomic">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>ATOMIC MILK // E-COMMERCE</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/atomic-milk/index.html"
+          title="Проект ATOMIC MILK"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- STOCK OVERFLOW -->
+    <div class="modal-overlay" id="modal-stock">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>STOCK OVERFLOW // GAME</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/stock-overflow/index.html"
+          title="Проект STOCK OVERFLOW"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- TAYKO.EXE -->
+    <div class="modal-overlay" id="modal-tayko">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>TAYKO.EXE // ACID MODE</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/tayko-mode/index.html"
+          title="Проект TAYKO.EXE"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- VINYL SHOP -->
+    <div class="modal-overlay" id="modal-vinyl">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>VINYL SHOP // STORE</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/vinyl-shop/"
+          title="Проект VINYL SHOP"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- B-DAY.SYS -->
+    <div class="modal-overlay" id="modal-bday">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>B-DAY.SYS // SYSTEM OVERRIDE</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/b-day-sys/index.html"
+          title="Проект B-DAY.SYS"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- NEW YEAR TERMINAL -->
+    <div class="modal-overlay" id="modal-newyear">
+      <div class="modal-content">
+        <button class="close-btn" aria-label="Закрыть">&times;</button>
+        <div class="iframe-header"><h2>NEW YEAR TERMINAL // KARAOKE</h2></div>
+        <iframe
+          class="site-iframe"
+          src="./projects/new-year/index.html"
+          title="Проект NEW YEAR TERMINAL"
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+
+    <script src="./js/javaScript.js"></script>
+  </body>
+</html>

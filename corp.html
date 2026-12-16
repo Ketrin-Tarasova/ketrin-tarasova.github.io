@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Екатерина Савлевич | Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Подключаем отдельный CSS для корпоративной версии -->
+    <link rel="stylesheet" href="./css/corp-styles.css" />
+  </head>
+  <body>
+    <!-- Шапка -->
+    <header class="header-corp">
+      <div class="logo-corp">EKATERINA SAVLEVICH</div>
+      <nav class="nav-corp">
+        <a href="#projects-corp">Проекты</a>
+        <a href="#contacts-corp">Контакты</a>
+        <!-- Кнопка возврата -->
+        <a href="./index.html" class="btn-acid">[ ACID_MODE ]</a>
+      </nav>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero-corp">
+      <h1>Frontend Developer &<br />Interactive Designer</h1>
+      <p>
+        Создаю современные, быстрые и удобные интерфейсы. От сложных
+        корпоративных решений до интерактивных веб-приложений.
+      </p>
+    </section>
+
+    <!-- Проекты -->
+    <section id="projects-corp" class="projects-corp">
+      <h2 class="section-title-corp">Избранные проекты</h2>
+      <div class="grid-corp">
+        <!-- Карточка 1 -->
+        <div class="card-corp" data-modal="modal-soundap">
+          <div class="card-img-corp img-1">SOUNDAP</div>
+          <div class="card-content-corp">
+            <h3>SOUNDAP</h3>
+            <p>Корпоративный сайт с интерактивным 3D-объектом.</p>
+            <div class="tags-corp">
+              <span class="tag-corp">Three.js</span>
+              <span class="tag-corp">Corporate</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="card-corp" data-modal="modal-atomic">
+          <div class="card-img-corp img-2">ATOMIC MILK</div>
+          <div class="card-content-corp">
+            <h3>ATOMIC MILK</h3>
+            <p>Интернет-магазин с удобной корзиной и плавными анимациями.</p>
+            <div class="tags-corp">
+              <span class="tag-corp">E-commerce</span>
+              <span class="tag-corp">Slick Slider</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="card-corp" data-modal="modal-vinyl">
+          <div class="card-img-corp img-3">VINYL SHOP</div>
+          <div class="card-content-corp">
+            <h3>VINYL SHOP</h3>
+            <p>Магазин виниловых пластинок с каталогом и фильтрацией.</p>
+            <div class="tags-corp">
+              <span class="tag-corp">E-commerce</span>
+              <span class="tag-corp">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 4 -->
+        <div class="card-corp" data-modal="modal-bday">
+          <div class="card-img-corp img-4">B-DAY.SYS</div>
+          <div class="card-content-corp">
+            <h3>B-DAY.SYS</h3>
+            <p>Специальный интерактивный проект.</p>
+            <div class="tags-corp">
+              <span class="tag-corp">Interactive</span>
+              <span class="tag-corp">Special</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка 5 -->
+        <div class="card-corp" data-modal="modal-newyear">
+          <div class="card-img-corp img-5">NEW YEAR</div>
+          <div class="card-content-corp">
+            <h3>NEW YEAR TERMINAL</h3>
+            <p>
+              Интерактивная новогодняя открытка: караоке с подсветкой строк,
+              мини-игра и снегопад.
+            </p>
+            <div class="tags-corp">
+              <span class="tag-corp">Interactive</span>
+              <span class="tag-corp">JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer id="contacts-corp" class="footer-corp">
+      <p>© 2026 Екатерина Савлевич. Открыта для предложений.</p>
+      <p style="margin-top: 15px">
+        <a
+          href="https://t.me/artketrin_93"
+          style="
+            color: #333;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: 600;
+          "
+          >Telegram</a
+        >
+        |
+        <a
+          href="mailto:artketrin@gmail.com"
+          style="
+            color: #333;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: 600;
+          "
+          >Email</a
+        >
+      </p>
+    </footer>
+
+    <!-- МОДАЛЬНЫЕ ОКНА -->
+    <div class="modal-overlay-corp" id="modal-soundap">
+      <div class="modal-content-corp">
+        <button class="close-btn-corp">&times;</button>
+        <iframe
+          class="iframe-corp"
+          src="./projects/soundap/index.html"
+          title="Проект SOUNDAP"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="modal-overlay-corp" id="modal-atomic">
+      <div class="modal-content-corp">
+        <button class="close-btn-corp">&times;</button>
+        <iframe
+          class="iframe-corp"
+          src="./projects/atomic-milk/index.html"
+          title="Проект ATOMIC MILK"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="modal-overlay-corp" id="modal-vinyl">
+      <div class="modal-content-corp">
+        <button class="close-btn-corp">&times;</button>
+        <iframe
+          class="iframe-corp"
+          src="./projects/vinyl-shop/index.html"
+          title="Проект VINYL SHOP"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="modal-overlay-corp" id="modal-bday">
+      <div class="modal-content-corp">
+        <button class="close-btn-corp">&times;</button>
+        <iframe
+          class="iframe-corp"
+          src="./projects/b-day-sys/index.html"
+          title="Проект B-DAY.SYS"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="modal-overlay-corp" id="modal-newyear">
+      <div class="modal-content-corp">
+        <button class="close-btn-corp">&times;</button>
+        <iframe
+          class="iframe-corp"
+          src="./projects/new-year/index.html"
+          title="Проект NEW YEAR TERMINAL"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- Подключаем отдельный JS для корпоративной версии -->
+    <script src="./js/corp-script.js"></script>
+  </body>
+</html>

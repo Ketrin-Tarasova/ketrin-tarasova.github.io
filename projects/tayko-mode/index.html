@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TAYKO.EXE | ACID MODE</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/adaptive.css" />
+  </head>
+  <body>
+    <!-- CRT ЭФФЕКТ -->
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+    <div class="glitch-overlay" id="glitchOverlay"></div>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="hero-content">
+        <div class="logo-box">
+          <h1 class="glitch" data-text="TAYKO">TAYKO</h1>
+          <div class="subtitle">[ ACID MODE // OVERDRIVE ]</div>
+        </div>
+
+        <div class="tayko-pixel-container" id="taykoPixel">
+          <canvas id="taykoCanvas" width="16" height="16"></canvas>
+          <div class="tayko-status" id="taykoStatus">НАЖМИ НА МЕНЯ</div>
+        </div>
+
+        <div class="hero-buttons">
+          <button class="btn btn-main" id="startBtn">[ ★ НАЧАТЬ ★ ]</button>
+          <button class="btn btn-acid" id="overdriveBtn">
+            [ ⚡ OVERDRIVE ⚡ ]
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- СЕКЦИЯ РОЛЕЙ -->
+    <section class="roles" id="roles">
+      <h2 class="section-title">[ ВЫБЕРИ СВОЕГО ТАЙКО ]</h2>
+      <div class="cards-grid">
+        <div class="card card-dragon" data-mode="dragon">
+          <div class="card-header">01 / ДРАКОН</div>
+          <div class="card-ascii">
+            <pre>
+  (\___/) 🔥
+  ( •_• )
+  /  📅  \
+ (  ) (  )
+                    </pre
+            >
+          </div>
+          <h3>ТАЙКО-ДРАКОН</h3>
+          <p>«Р-Р-Р-РАБОТАЙ! ТВОЙ ДЕДЛАЙН — МОЯ ДОБЫЧА!»</p>
+          <button class="btn btn-card" onclick="setTaykoMode('dragon')">
+            АКТИВИРОВАТЬ
+          </button>
+        </div>
+        <div class="card card-robot" data-mode="robot">
+          <div class="card-header">02 / РОБОТ</div>
+          <div class="card-ascii">
+            <pre>
+  [Σ#_#]
+  /<\ПРОГРАММА|/>
+   ( ) ( )
+                    </pre
+            >
+          </div>
+          <h3>ТАЙКО-РОБОТ</h3>
+          <p>«ОШИБКА: ЛЕНЬ НЕ НАЙДЕНА. ПРОГРАММА ВЫПОЛНЕНА.»</p>
+          <button class="btn btn-card" onclick="setTaykoMode('robot')">
+            АКТИВИРОВАТЬ
+          </button>
+        </div>
+        <div class="card card-saboteur" data-mode="saboteur">
+          <div class="card-header">03 / САБОТАЖНИК</div>
+          <div class="card-ascii">
+            <pre>
+  ?( \___/ )?
+  ( ⏱_⏱ )
+  /  📱  \ 💥
+ (  ) (  )
+                    </pre
+            >
+          </div>
+          <h3>ТАЙКО-САБОТАЖНИК</h3>
+          <p>«Ты хотел TikTok? Получи ERROR 404!»</p>
+          <button class="btn btn-card" onclick="setTaykoMode('saboteur')">
+            АКТИВИРОВАТЬ
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ГЕНЕРАТОР МОТИВАЦИИ -->
+    <section class="generator" id="generator">
+      <div class="gen-box">
+        <h2 class="section-title">[ ГЕНЕРАТОР ПИНКА ]</h2>
+        <div class="terminal-window">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">tayko.exe --acid</span>
+          </div>
+          <div class="terminal-body">
+            <p class="prompt">></p>
+            <p id="motivationText">«Горишь? Отлично!»</p>
+          </div>
+        </div>
+        <button class="btn btn-red" id="genBtn">ПОЛУЧИТЬ ПИНОК</button>
+      </div>
+    </section>
+
+    <!-- МИНИ-ИГРА -->
+    <section class="minigame" id="minigame">
+      <h2 class="section-title">[ ПОЙМАЙ ДЕДЛАЙН ]</h2>
+      <div class="game-container">
+        <canvas id="gameCanvas" width="600" height="300"></canvas>
+        <div class="game-ui">
+          <span>СЧЕТ: <span id="score">0</span></span>
+          <span>ЖИЗНИ: <span id="lives">3</span></span>
+          <span>КОМБО: <span id="combo">x1</span></span>
+          <span>ЦЕЛЬ: <span id="goal">300</span></span>
+          <button class="btn btn-card" id="restartGameBtn">ЗАНОВО</button>
+        </div>
+
+        <!-- Прогресс до победы -->
+        <div class="win-progress-container">
+          <div class="win-progress-bar" id="winProgressBar"></div>
+        </div>
+        <div class="win-progress-label" id="winProgressLabel">0 / 300</div>
+      </div>
+    </section>
+
+    <!-- ЭКРАН ПОБЕДЫ -->
+    <div class="win-screen hidden" id="winScreen">
+      <div class="win-content">
+        <h2 class="win-title">🏆 ПОБЕДА! 🏆</h2>
+        <p class="win-subtitle">ТЫ ПОБЕДИЛ ПРОКРАСТИНАЦИЮ!</p>
+        <div class="win-tayko" id="winTayko">🏆</div>
+        <p class="win-message" id="winMessage">Тайко гордится тобой!</p>
+        <div class="win-stats">
+          <div>СЧЕТ: <span id="winScore">0</span></div>
+          <div>МАКС. КОМБО: <span id="winMaxCombo">x1</span></div>
+          <div>ВРЕМЯ: <span id="winTime">0с</span></div>
+        </div>
+        <button class="btn btn-main" id="playAgainBtn">[ ИГРАТЬ СНОВА ]</button>
+        <button class="btn btn-acid" id="claimMerchBtn">
+          [ ЗАБРАТЬ МЕРЧ ]
+        </button>
+      </div>
+    </div>
+
+    <!-- МЕРЧ -->
+    <section class="merch">
+      <h2 class="section-title">[ МЕРЧ ]</h2>
+      <div class="merch-grid">
+        <div class="merch-item">
+          <div class="merch-visual">
+            <pre>
+   (\_/)
+   (•_•) Вперёд!
+   / > >
+                    </pre
+            >
+          </div>
+          <h3>ФУТБОЛКА "ВПЕРЁД!"</h3>
+          <button class="btn btn-card merch-btn">ЗАБРАТЬ</button>
+        </div>
+        <div class="merch-item">
+          <div class="merch-visual">
+            <pre>
+  [ СДЕЛАЙ СЕЙЧАС! ]
+  [ ГДЕ ТВОЙ ПРОГРЕСС?! ]
+                    </pre
+            >
+          </div>
+          <h3>НАБОР НАКЛЕЕК</h3>
+          <button class="btn btn-card merch-btn">ЗАБРАТЬ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="palette">
+        <span style="background: #0a0a00"></span>
+        <span style="background: #39ff14"></span>
+        <span style="background: #ff00ff"></span>
+        <span style="background: #00ffff"></span>
+      </div>
+      <p>© [Ketrin_Tarasova], где мой 2027? // ACID EDITION</p>
+      <p class="warning">ТАЙКО СЛЕДИТ ЗА ТОБОЙ!</p>
+    </footer>
+
+    <script src="./js/JavaScript.js"></script>
+  </body>
+</html>

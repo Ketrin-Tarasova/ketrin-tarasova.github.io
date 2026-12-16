@@ -1,0 +1,2860 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atomic Milk</title>
+
+    <link rel="stylesheet" href="./css/magnific-popup.css" />
+    <link rel="stylesheet" href="./css/slick.css" />
+    <link rel="stylesheet" href="./css/slick-theme.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/adaptive.css" />
+    <link rel="icon" href="./favicon/favicon.ico" sizes="any" />
+    <link
+      rel="icon"
+      href="./img/favicon/favicon-32x32.png"
+      type="image/png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href="./favicon/favicon_32.ico"
+      type="image/png"
+      sizes="16x16"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="./favicon/favicon_128.ico"
+      sizes="180x180"
+    />
+  </head>
+  <body>
+    <!-- хедер -->
+    <header class="header">
+      <div class="header-inner">
+        <button class="burger" id="burgerBtn">
+          <svg class="icon-burger" width="30" height="30">
+            <use href="img/icons.svg#burger"></use>
+          </svg>
+        </button>
+
+        <a href="#" class="logo">
+          <img src="./img/Logo-heder.png" alt="ATOMIC MILK" class="logo-img" />
+        </a>
+
+        <a href="tel:+70000000000" class="phone-icon">
+          <svg class="icon-phone" width="43" height="43">
+            <use href="img/icons.svg#phone"></use>
+          </svg>
+        </a>
+      </div>
+
+      <nav class="menu" id="menu">
+        <button class="menu-close" id="menuClose">
+          <svg width="40" height="40">
+            <use href="img/icons.svg#close"></use>
+          </svg>
+        </button>
+
+        <div class="menu-visual">
+          <div class="menu-visual-item" data-bg="menu-lady.png"></div>
+          <div class="menu-visual-item" data-bg="menu-why.png"></div>
+          <div class="menu-visual-item" data-bg="menu-catalog.png"></div>
+          <div class="menu-visual-item" data-bg="menu-about.png"></div>
+          <div class="menu-visual-item" data-bg="menu-reviews.png"></div>
+          <div class="menu-visual-item" data-bg="menu-delivery.png"></div>
+          <div class="menu-visual-item" data-bg="menu-merch.png"></div>
+          <div class="menu-visual-item" data-bg="menu-contacts.png"></div>
+        </div>
+
+        <ul class="menu-list">
+          <li><a href="#why" data-img="menu-why.png">Почему мы</a></li>
+          <li><a href="#catalog" data-img="menu-catalog.png">Каталог</a></li>
+          <li><a href="#about" data-img="menu-about.png">О нас</a></li>
+          <li><a href="#reviews" data-img="menu-reviews.png">Отзывы</a></li>
+          <li><a href="#delivery" data-img="menu-delivery.png">Доставка</a></li>
+          <li><a href="#merch" data-img="menu-merch.png">Мерч</a></li>
+          <li><a href="#contacts" data-img="menu-contacts.png">Контакты</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- hero -->
+    <section class="hero" id="hero">
+      <!-- синий градиент сверху -->
+      <div class="hero-top-fade"></div>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title-bg">МОЛОКО</h1>
+
+          <div class="hero-row">
+            <div class="hero-left">
+              <h2 class="hero-title">СГУЩЁННОЕ</h2>
+              <p class="hero-subtitle">
+                Лучшая гарантия качества вкусов,<br />любимых с детства
+              </p>
+            </div>
+
+            <div class="hero-right">
+              <a href="#catalog" class="btn hero-btn">КУПИТЬ</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- девушка -->
+      <div class="hero-image-wrapper">
+        <img
+          src="./img/hero-lady.png"
+          alt="Сгущённое молоко"
+          class="hero-lady"
+        />
+      </div>
+
+      <!-- трапеция снизу -->
+      <div class="hero-trapezoid">
+        <img src="./img/hero-trapezoid.png" alt="" class="hero-trapezoid-img" />
+      </div>
+    </section>
+    <!-- преимущества -->
+    <section class="why" id="why">
+      <!-- синий трапезоид сверху -->
+      <div class="why-trapezoid"></div>
+
+      <!-- фоновое изображение с параллаксом -->
+      <img
+        src="./img/about-bg.jpg"
+        alt=""
+        class="why-bg rellax"
+        data-rellax-speed="-3"
+        data-rellax-percentage="0.5"
+      />
+
+      <div class="container why-container">
+        <h2 class="bg-advantages">ПРЕИМУЩЕСТВА</h2>
+        <h3 class="why-title">ПОЧЕМУ ВЫБИРАЮТ НАС</h3>
+
+        <div class="why-cards">
+          <!-- карточка 1 -->
+          <div class="why-card">
+            <div class="why-card-img">
+              <img src="./img/why-tech.png" alt="любимый вкус" />
+            </div>
+            <h3 class="why-card-title">Любимый вкус</h3>
+            <p class="why-card-text">
+              поддержание традиционной рецептуры, всех продуктов. Вкус и
+              качество любимой сгущёнки совсем как в детстве.
+            </p>
+          </div>
+
+          <!-- карточка 2 -->
+          <div class="why-card">
+            <div class="why-card-img">
+              <img src="./img/why-quality.png" alt="Качество по ГОСТу" />
+            </div>
+            <h3 class="why-card-title">Качество по ГОСТУ</h3>
+            <p class="why-card-text">
+              все показатели безопасности и качества сырья ежедневно
+              анализируются сотрудниками лаборатории предприятия.
+            </p>
+          </div>
+
+          <!-- карточка 3 -->
+          <div class="why-card">
+            <div class="why-card-img">
+              <img src="./img/why-milk.png" alt="Лучшее молоко" />
+            </div>
+            <h3 class="why-card-title">Лучшее молоко</h3>
+            <p class="why-card-text">
+              высококачественное сырье от фермерских хозяйств и подворий,
+              проверенных временем, сырое молоко от племенных коров.
+            </p>
+          </div>
+
+          <!-- карточка 4 -->
+          <div class="why-card">
+            <div class="why-card-img">
+              <img src="./img/why-tech.png" alt="Высокие технологии" />
+            </div>
+            <h3 class="why-card-title">Высокие технологии</h3>
+            <p class="why-card-text">
+              на фабрике установлено высокотехнологичное оборудование от ведущих
+              мировых производителей: «Tetra-Pak», «GEA», «CFT».
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- каталог -->
+    <section class="catalog" id="catalog">
+      <div class="container catalog-container">
+        <h2 class="catalog-title-bg">ОЧЕНЬ ВКУСНО</h2>
+        <h3 class="catalog-title">ВЫБЕРИ СВОЙ ВКУС</h3>
+
+        <div class="catalog-slider">
+          <div class="catalog-slide">
+            <div class="catalog-slide-content">
+              <div class="catalog-slide-left">
+                <div class="catalog-slide-image">
+                  <a href="#catalog-popup-1" class="open-catalog-popup">
+                    <img src="./img/catalog-milk.png" alt="Сгущённое молоко" />
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-slide-right">
+                <h3 class="catalog-slide-title">
+                  Цельное сгущённое молоко с сахаром 8,5%, 410 г
+                </h3>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle">Состав:</span>
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      молоко нормализованное, сахар (сахароза), сахар молочный
+                      пищевой (лактоза).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Условия хранения:</span
+                    >
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок
+                      годности 18 месяцев.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Пищевая ценность на 100 г:</span
+                    >
+                    <i class="fas fa-info-circle catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <div class="catalog-slide-nutrition">
+                      <span
+                        ><img src="./img/icon-energy.png" alt="" />1 390 КДЖ /
+                        330 ККАЛ</span
+                      >
+                      <span
+                        ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 56
+                        ГРАММ</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-buy">
+                  <div class="qty-controls">
+                    <button type="button" class="qty-minus">−</button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      value="1"
+                      min="1"
+                      max="99"
+                    />
+                    <button type="button" class="qty-plus">+</button>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn catalog-slide-btn"
+                    data-name="Цельное сгущённое молоко с сахаром 8,5%, 410 г"
+                    data-price="157"
+                  >
+                    КУПИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog-slide">
+            <div class="catalog-slide-content">
+              <div class="catalog-slide-left">
+                <div class="catalog-slide-image">
+                  <a href="#catalog-popup-2" class="open-catalog-popup">
+                    <img
+                      src="./img/catalog-boiled.png"
+                      alt="Варёная сгущёнка"
+                    />
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-slide-right">
+                <h3 class="catalog-slide-title">
+                  Молоко сгущённое варёное с сахаром 8,5%, 410 г
+                </h3>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle">Состав:</span>
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      молоко нормализованное, сахар (сахароза), сахар молочный
+                      пищевой (лактоза).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Условия хранения:</span
+                    >
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок
+                      годности 12 месяцев.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Пищевая ценность на 100 г:</span
+                    >
+                    <i class="fas fa-info-circle catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <div class="catalog-slide-nutrition">
+                      <span
+                        ><img src="./img/icon-energy.png" alt="" />1 450 КДЖ /
+                        345 ККАЛ</span
+                      >
+                      <span
+                        ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,0
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 58
+                        ГРАММ</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-buy">
+                  <div class="qty-controls">
+                    <button type="button" class="qty-minus">−</button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      value="1"
+                      min="1"
+                      max="99"
+                    />
+                    <button type="button" class="qty-plus">+</button>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn catalog-slide-btn"
+                    data-name="Молоко сгущённое варёное с сахаром 8,5%, 410 г"
+                    data-price="180"
+                  >
+                    КУПИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog-slide">
+            <div class="catalog-slide-content">
+              <div class="catalog-slide-left">
+                <div class="catalog-slide-image">
+                  <a href="#catalog-popup-3" class="open-catalog-popup">
+                    <img src="./img/catalog-coffee.png" alt="Сгущёнка с кофе" />
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-slide-right">
+                <h3 class="catalog-slide-title">
+                  Сгущённое молоко с кофе, 410 г
+                </h3>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle">Состав:</span>
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      молоко нормализованное, сахар (сахароза), кофе натуральный
+                      растворимый, сахар молочный пищевой (лактоза).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Условия хранения:</span
+                    >
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок
+                      годности 15 месяцев.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Пищевая ценность на 100 г:</span
+                    >
+                    <i class="fas fa-info-circle catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <div class="catalog-slide-nutrition">
+                      <span
+                        ><img src="./img/icon-energy.png" alt="" />1 370 КДЖ /
+                        325 ККАЛ</span
+                      >
+                      <span
+                        ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,0
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,0
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 57
+                        ГРАММ</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-buy">
+                  <div class="qty-controls">
+                    <button type="button" class="qty-minus">−</button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      value="1"
+                      min="1"
+                      max="99"
+                    />
+                    <button type="button" class="qty-plus">+</button>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn catalog-slide-btn"
+                    data-name="Сгущённое молоко с кофе, 410 г"
+                    data-price="190"
+                  >
+                    КУПИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog-slide">
+            <div class="catalog-slide-content">
+              <div class="catalog-slide-left">
+                <div class="catalog-slide-image">
+                  <a href="#catalog-popup-4" class="open-catalog-popup">
+                    <img src="./img/catalog-cocoa.png" alt="Сгущёнка с какао" />
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-slide-right">
+                <h3 class="catalog-slide-title">
+                  Сгущённое молоко с какао, 410 г
+                </h3>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle">Состав:</span>
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      молоко нормализованное, сахар (сахароза), какао-порошок,
+                      сахар молочный пищевой (лактоза).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Условия хранения:</span
+                    >
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок
+                      годности 15 месяцев.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Пищевая ценность на 100 г:</span
+                    >
+                    <i class="fas fa-info-circle catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <div class="catalog-slide-nutrition">
+                      <span
+                        ><img src="./img/icon-energy.png" alt="" />1 420 КДЖ /
+                        340 ККАЛ</span
+                      >
+                      <span
+                        ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 56
+                        ГРАММ</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-buy">
+                  <div class="qty-controls">
+                    <button type="button" class="qty-minus">−</button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      value="1"
+                      min="1"
+                      max="99"
+                    />
+                    <button type="button" class="qty-plus">+</button>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn catalog-slide-btn"
+                    data-name="Сгущённое молоко с какао, 410 г"
+                    data-price="185"
+                  >
+                    КУПИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog-slide">
+            <div class="catalog-slide-content">
+              <div class="catalog-slide-left">
+                <div class="catalog-slide-image">
+                  <a href="#catalog-popup-5" class="open-catalog-popup">
+                    <img
+                      src="./img/catalog-nut.png"
+                      alt="Сгущёнка с лесным орехом"
+                    />
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-slide-right">
+                <h3 class="catalog-slide-title">
+                  Сгущённое молоко с лесным орехом, 410 г
+                </h3>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle">Состав:</span>
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      молоко нормализованное, сахар (сахароза), орех лесной
+                      (ядро), сахар молочный пищевой (лактоза).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Условия хранения:</span
+                    >
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок
+                      годности 15 месяцев.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Пищевая ценность на 100 г:</span
+                    >
+                    <i class="fas fa-info-circle catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <div class="catalog-slide-nutrition">
+                      <span
+                        ><img src="./img/icon-energy.png" alt="" />1 420 КДЖ /
+                        340 ККАЛ</span
+                      >
+                      <span
+                        ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,5
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 56
+                        ГРАММ</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-buy">
+                  <div class="qty-controls">
+                    <button type="button" class="qty-minus">−</button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      value="1"
+                      min="1"
+                      max="99"
+                    />
+                    <button type="button" class="qty-plus">+</button>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn catalog-slide-btn"
+                    data-name="Сгущённое молоко с лесным орехом, 410 г"
+                    data-price="195"
+                  >
+                    КУПИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog-slide">
+            <div class="catalog-slide-content">
+              <div class="catalog-slide-left">
+                <div class="catalog-slide-image">
+                  <a href="#catalog-popup-6" class="open-catalog-popup">
+                    <img src="./img/catalog-cream.png" alt="Сгущённые сливки" />
+                  </a>
+                </div>
+              </div>
+              <div class="catalog-slide-right">
+                <h3 class="catalog-slide-title">
+                  Сливки сгущённые цельные с сахаром, 410 г
+                </h3>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle">Состав:</span>
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      сливки нормализованные, сахар (сахароза), сахар молочный
+                      пищевой (лактоза).
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Условия хранения:</span
+                    >
+                    <i class="fas fa-chevron-down catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <p class="catalog-slide-text">
+                      Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок
+                      годности 18 месяцев.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-block">
+                  <button
+                    type="button"
+                    class="catalog-slide-toggle"
+                    aria-expanded="true"
+                  >
+                    <span class="catalog-slide-subtitle"
+                      >Пищевая ценность на 100 г:</span
+                    >
+                    <i class="fas fa-info-circle catalog-slide-icon"></i>
+                  </button>
+                  <div class="catalog-slide-content-block">
+                    <div class="catalog-slide-nutrition">
+                      <span
+                        ><img src="./img/icon-energy.png" alt="" />1 380 КДЖ /
+                        330 ККАЛ</span
+                      >
+                      <span
+                        ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 19,0
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 8,0
+                        ГРАММ</span
+                      >
+                      <span
+                        ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 47
+                        ГРАММ</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="catalog-slide-buy">
+                  <div class="qty-controls">
+                    <button type="button" class="qty-minus">−</button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      value="1"
+                      min="1"
+                      max="99"
+                    />
+                    <button type="button" class="qty-plus">+</button>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn catalog-slide-btn"
+                    data-name="Сливки сгущённые цельные с сахаром, 410 г"
+                    data-price="210"
+                  >
+                    КУПИТЬ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-nav">
+          <button class="catalog-prev" aria-label="Предыдущий">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M15 18L9 12L15 6"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <div class="my-slider-dots"></div>
+          <button class="catalog-next" aria-label="Следующий">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M9 6L15 12L9 18"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- о нас -->
+    <section class="about" id="about">
+      <div class="container about-container">
+        <h2 class="bg-about-title">ИНФОРМАЦИЯ</h2>
+        <h3 class="about-title">О НАС</h3>
+
+        <div class="about-cards">
+          <div class="about-card about-card-health">
+            <h3 class="about-card-title">
+              Мы создаем
+              <span>здоровые, экологически чистые и полезные</span> продукты
+              питания —
+            </h3>
+            <p class="about-card-text">
+              легендарное сгущенное молоко и продукцию, изготовленную специально
+              для разных возрастных групп покупателей
+            </p>
+          </div>
+
+          <div class="about-card about-card-natural">
+            <h3 class="about-card-title">
+              Мы производим продукцию
+              <span>только из натурального цельного молока</span>
+            </h3>
+            <p class="about-card-text">без добавок под строгим контролем</p>
+          </div>
+
+          <div class="about-card about-card-award">
+            <div class="about-award-statue"></div>
+            <h3 class="about-card-title">
+              Продукция комбината получает
+              <span>признание и высшие награды на международном уровне</span>
+            </h3>
+            <p class="about-card-text">
+              высокое качество подтверждено международными экспертами
+            </p>
+          </div>
+
+          <div class="about-card about-card-ecology">
+            <h3 class="about-card-title">
+              Мы являемся
+              <span>социально – ответственной компанией:</span>
+            </h3>
+
+            <p class="about-card-text">
+              <span class="eco-word">ЗАБОТИМСЯ</span> о наших потребителях
+            </p>
+            <p class="about-card-text">
+              <span class="eco-word">СОБЛЮДАЕМ</span> принципы и правила
+              делового сотрудничества
+            </p>
+            <p class="about-card-text">
+              <span class="eco-word">И ОХРАНЫ ОКРУЖАЮЩЕЙ СРЕДЫ</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- отзывы -->
+    <section class="reviews" id="reviews">
+      <div class="container reviews-container">
+        <h2 class="bg-reviews-title">ЧТО ГОВОРЯТ</h2>
+        <h3 class="reviews-title">ОТЗЫВЫ ПОКУПАТЕЛЕЙ</h3>
+
+        <div class="reviews-slider">
+          <div class="reviews-slide">
+            <div class="reviews-card">
+              <img
+                src="./img/review-photo-1.png"
+                alt="Анастасия Покровская"
+                class="reviews-photo"
+              />
+              <div class="reviews-stars">
+                <img src="./img/review-stars.png" alt="5 звёзд" />
+              </div>
+              <h3 class="reviews-name">Анастасия Покровская</h3>
+              <p class="reviews-text">
+                Я очень люблю сгущёнку с блинчиками. В детстве родители редко
+                покупали сгущённое молоко, но его вкус запомнился на всю жизнь!
+                Я думаю, все стали замечать...
+              </p>
+              <a href="#review-popup-1" class="reviews-more open-popup"
+                >Читать далее</a
+              >
+            </div>
+          </div>
+
+          <div class="reviews-slide">
+            <div class="reviews-card">
+              <img
+                src="./img/review-photo-2.png"
+                alt="Илья Романов"
+                class="reviews-photo"
+              />
+              <div class="reviews-stars">
+                <img src="./img/review-stars.png" alt="5 звёзд" />
+              </div>
+              <h3 class="reviews-name">Илья Романов</h3>
+              <p class="reviews-text">
+                Отличное качество! Заказываю уже не первый раз, всегда свежее и
+                вкусное.
+              </p>
+              <a href="#review-popup-2" class="reviews-more open-popup"
+                >Читать далее</a
+              >
+            </div>
+          </div>
+
+          <div class="reviews-slide">
+            <div class="reviews-card">
+              <img
+                src="./img/review-photo-3.png"
+                alt="Светлана Чернова"
+                class="reviews-photo"
+              />
+              <div class="reviews-stars">
+                <img src="./img/review-stars.png" alt="5 звёзд" />
+              </div>
+              <h3 class="reviews-name">Светлана Чернова</h3>
+              <p class="reviews-text">
+                Сгущёнка на вкус действительно на вкус как раньше, но цена
+                высоковата конечно.
+              </p>
+              <a href="#review-popup-3" class="reviews-more open-popup"
+                >Читать далее</a
+              >
+            </div>
+          </div>
+
+          <div class="reviews-slide">
+            <div class="reviews-card">
+              <img
+                src="./img/review-photo-4.png"
+                alt="Ольга Каткова"
+                class="reviews-photo"
+              />
+              <div class="reviews-stars">
+                <img src="./img/review-stars.png" alt="5 звёзд" />
+              </div>
+              <h3 class="reviews-name">Ольга Каткова</h3>
+              <p class="reviews-text">
+                Я училась и работала технологом в молочной сфере всю жизнь.
+                Перепробовала продукты разных местных производителей, но только
+                эта сгущёнка...
+              </p>
+              <a href="#review-popup-4" class="reviews-more open-popup"
+                >Читать далее</a
+              >
+            </div>
+          </div>
+
+          <div class="reviews-slide">
+            <div class="reviews-card">
+              <img
+                src="./img/review-photo-5.png"
+                alt="Илья Рожков"
+                class="reviews-photo"
+              />
+              <div class="reviews-stars">
+                <img src="./img/review-stars.png" alt="5 звёзд" />
+              </div>
+              <h3 class="reviews-name">Илья Рожков</h3>
+              <p class="reviews-text">
+                Вот интересно, состав сгущёнки у многих производителей указан,
+                согласно ГОСТ, одинаковый, а вкус, консистенция, послевкусие,
+                цвет разные! Заказал эту для...
+              </p>
+              <a href="#review-popup-5" class="reviews-more open-popup"
+                >Читать далее</a
+              >
+            </div>
+          </div>
+
+          <div class="reviews-slide">
+            <div class="reviews-card">
+              <img
+                src="./img/review-photo-6.png"
+                alt="Алёна Иванова"
+                class="reviews-photo"
+              />
+              <div class="reviews-stars">
+                <img src="./img/review-stars.png" alt="4 звезды" />
+              </div>
+              <h3 class="reviews-name">Алёна Иванова</h3>
+              <p class="reviews-text">
+                Соответствует описанию. Вкусно. Банка старого образца (без ключа
+                и не из "фольги") позволяет безбоязненно сделать варёную
+                сгущёнку. Доставили...
+              </p>
+              <a href="#review-popup-6" class="reviews-more open-popup"
+                >Читать далее</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-nav">
+          <button class="reviews-prev">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M15 18L9 12L15 6"
+                stroke="#1a2a3a"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <div class="reviews-dots"></div>
+
+          <button class="reviews-next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M9 6L15 12L9 18"
+                stroke="#1a2a3a"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div id="review-popup-1" class="review-popup mfp-hide">
+          <div class="review-popup-inner">
+            <div class="review-popup-left">
+              <img
+                src="./img/review-photo-1.png"
+                alt="Анастасия Покровская"
+                class="review-popup-photo"
+              />
+            </div>
+            <div class="review-popup-right">
+              <h3 class="review-popup-name">Анастасия Покровская</h3>
+              <div class="review-popup-stars">
+                <img src="./img/review-stars.png" alt="5 звёзд" />
+              </div>
+              <p class="review-popup-text">
+                Я очень люблю сгущёнку с блинчиками. В детстве родители редко
+                покупали сгущённое молоко, но его вкус запомнился на всю жизнь!
+                Я думаю, все стали замечать, что с временем вкус сгущёнки
+                менялся, и осознано я не пыталась найти «тот самый», это не
+                получалось. Перепробовав много разных изготовителей, и
+                разочаровавшись в них, выбор пал на сгущённое молоко
+                «Алексеевское». Это просто не передать словами, как я была
+                несказанно удивлена, когда во рту почувствовала тот самый вкус,
+                как из детства! Консистенция густая, цвет — молочный, вкус —
+                потрясающий! Однозначно рекомендую всем попробовать!
+              </p>
+            </div>
+
+            <div id="review-popup-4" class="review-popup mfp-hide">
+              <div class="review-popup-inner">
+                <div class="review-popup-left">
+                  <img
+                    src="./img/review-photo-4.png"
+                    alt="Ольга Каткова"
+                    class="review-popup-photo"
+                  />
+                </div>
+                <div class="review-popup-right">
+                  <h3 class="review-popup-name">Ольга Каткова</h3>
+                  <div class="review-popup-stars">
+                    <img src="./img/review-stars.png" alt="5 звёзд" />
+                  </div>
+                  <p class="review-popup-text">
+                    Я училась и работала технологом в молочной сфере всю жизнь.
+                    Перепробовала продукты разных местных производителей, но
+                    только эта сгущёнка напомнила мне вкус настоящего сгущённого
+                    молока из детства. Консистенция густая, цвет натуральный,
+                    вкус насыщенный молочный. Рекомендую всем, кто ценит
+                    качество!
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div id="review-popup-5" class="review-popup mfp-hide">
+              <div class="review-popup-inner">
+                <div class="review-popup-left">
+                  <img
+                    src="./img/review-photo-5.png"
+                    alt="Илья Рожков"
+                    class="review-popup-photo"
+                  />
+                </div>
+                <div class="review-popup-right">
+                  <h3 class="review-popup-name">Илья Рожков</h3>
+                  <div class="review-popup-stars">
+                    <img src="./img/review-stars.png" alt="5 звёзд" />
+                  </div>
+                  <p class="review-popup-text">
+                    Вот интересно, состав сгущёнки у многих производителей
+                    указан, согласно ГОСТ, одинаковый, а вкус, консистенция,
+                    послевкусие, цвет разные! Заказал эту для сравнения и был
+                    приятно удивлён — вкус как в детстве, ничего лишнего, без
+                    растительных жиров и заменителей. Теперь только её и беру.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div id="review-popup-6" class="review-popup mfp-hide">
+              <div class="review-popup-inner">
+                <div class="review-popup-left">
+                  <img
+                    src="./img/review-photo-6.png"
+                    alt="Алёна Иванова"
+                    class="review-popup-photo"
+                  />
+                </div>
+                <div class="review-popup-right">
+                  <h3 class="review-popup-name">Алёна Иванова</h3>
+                  <div class="review-popup-stars">
+                    <img src="./img/review-stars.png" alt="4 звезды" />
+                  </div>
+                  <p class="review-popup-text">
+                    Соответствует описанию. Вкусно. Банка старого образца (без
+                    ключа и не из "фольги") позволяет безбоязненно сделать
+                    варёную сгущёнку. Доставили быстро, упаковка надёжная.
+                    Единственное — хотелось бы чуть больше объём. Но в целом
+                    очень довольна!
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="review-popup-2" class="review-popup mfp-hide">
+          <div class="review-popup-inner">
+            <img
+              src="./img/review-photo-2.png"
+              alt="Илья Романов"
+              class="reviews-photo"
+            />
+            <h3 class="reviews-name">Илья Романов</h3>
+            <div class="reviews-stars">
+              <img src="./img/review-stars.png" alt="5 звёзд" />
+            </div>
+            <p class="review-popup-text">
+              Отличное качество! Заказываю уже не первый раз, всегда свежее и
+              вкусное. Доставка быстрая, упаковка надёжная. Обязательно закажу
+              ещё!
+            </p>
+          </div>
+        </div>
+
+        <div id="review-popup-3" class="review-popup mfp-hide">
+          <div class="review-popup-inner">
+            <img
+              src="./img/review-photo-3.png"
+              alt="Светлана Чернова"
+              class="reviews-photo"
+            />
+            <h3 class="reviews-name">Светлана Чернова</h3>
+            <div class="reviews-stars">
+              <img src="./img/review-stars.png" alt="5 звёзд" />
+            </div>
+            <p class="review-popup-text">
+              Напоминает вкус детства. Спасибо за качество и быструю доставку!
+              Обязательно буду заказывать ещё и рекомендовать друзьям.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- статуи -->
+    <section class="order-info" id="delivery">
+      <div class="order-info-statue order-info-statue--left"></div>
+      <div class="order-info-statue order-info-statue--right"></div>
+
+      <div class="container order-info-container">
+        <h2 class="bg-order-info-title">КАК КУПИТЬ</h2>
+        <h3 class="order-info-title">КАК ОФОРМИТЬ И ПОЛУЧИТЬ ВАШ ЗАКАЗ</h3>
+
+        <div class="order-info-cards">
+          <div class="order-info-card">
+            <h3 class="order-info-card-title">Оформление заказа</h3>
+            <ol class="order-info-list">
+              <li>Заполните форму</li>
+              <li>Затем наш оператор свяжется с вами по телефону</li>
+              <li>Оплатите заказ на условиях после получения</li>
+            </ol>
+          </div>
+
+          <div class="order-info-card">
+            <h3 class="order-info-card-title">Доставка</h3>
+            <p class="order-info-text">
+              Мы доставляем заказы в течение нескольких дней в удобное время по
+              указанному вами адресу. Оплата осуществляется после получения
+              заказа.
+            </p>
+            <p class="order-info-subtitle">Стоимость доставки</p>
+            <ul class="order-info-list order-info-list--delivery">
+              <li>При заказе от 3 000 руб. доставка бесплатная</li>
+              <li>
+                При заказе до 3 000 руб. стоимость доставки — от 100 руб. в
+                зависимости от адреса доставки
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- мерчендайз -->
+    <section class="merch" id="merch">
+      <div class="container merch-container">
+        <h2 class="bg-merch-title">ДОПОЛНИТЕЛЬНО</h2>
+        <h3 class="merch-title">МЕРЧЕНДАЙЗ</h3>
+
+        <div class="merch-slider">
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-1" class="open-merch-popup">
+                  <img
+                    src="./img/merch-cup.png"
+                    alt="Термокружка Сгущённые сливки"
+                  />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">
+                Термокружка-непроливайка «Сгущённые сливки»
+              </p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Термокружка-непроливайка «Сгущённые сливки»"
+                  data-price="1780"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">1 780 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-2" class="open-merch-popup">
+                  <img
+                    src="./img/merch-cup-milk.png"
+                    alt="Термокружка Сгущённое молоко"
+                  />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">Термокружка «Сгущённое молоко»</p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Термокружка «Сгущённое молоко»"
+                  data-price="1490"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">1 490 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-3" class="open-merch-popup">
+                  <img
+                    src="./img/merch-cup-boiled.png"
+                    alt="Термокружка Варёное"
+                  />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">Термокружка «Варёное»</p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Термокружка «Варёное»"
+                  data-price="1490"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">1 490 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-4" class="open-merch-popup">
+                  <img
+                    src="./img/merch-cup-cocoa.png"
+                    alt="Термокружка Какао"
+                  />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">Термокружка «Какао»</p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Термокружка «Какао»"
+                  data-price="1490"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">1 490 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-5" class="open-merch-popup">
+                  <img src="./img/merch-hoodie.png" alt="Свитшот" />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">
+                Свитшот мужской «Молоко сгущённое варёное»
+              </p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Свитшот мужской «Молоко сгущённое варёное»"
+                  data-price="3030"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">3 030 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-6" class="open-merch-popup">
+                  <img src="./img/merch-tshirt.png" alt="Футболка" />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">Мужская футболка 3D «Молоко цельное»</p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Мужская футболка 3D «Молоко цельное»"
+                  data-price="2530"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">2 530 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-7" class="open-merch-popup">
+                  <img src="./img/merch-pillow.png" alt="Подушка" />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">Подушка 3D «Молоко сгущённое с какао»</p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Подушка 3D «Молоко сгущённое с какао»"
+                  data-price="1560"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">1 560 ₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="merch-slide">
+            <div class="merch-card">
+              <div class="merch-image">
+                <a href="#merch-popup-8" class="open-merch-popup">
+                  <img src="./img/merch-shower-curtain.png" alt="Штора" />
+                </a>
+              </div>
+              <div class="merch-stars">
+                <img src="./img/rating-red.png" alt="5 звёзд" />
+              </div>
+              <p class="merch-name">Штора 3D «Молоко сгущённое»</p>
+              <div class="merch-divider"></div>
+              <div class="merch-bottom">
+                <div class="qty-controls">
+                  <button type="button" class="qty-minus">−</button>
+                  <input
+                    type="number"
+                    class="qty-input"
+                    value="1"
+                    min="1"
+                    max="99"
+                  />
+                  <button type="button" class="qty-plus">+</button>
+                </div>
+                <button
+                  class="merch-btn"
+                  data-name="Штора 3D «Молоко сгущённое»"
+                  data-price="1740"
+                >
+                  КУПИТЬ
+                </button>
+                <span class="merch-price">1 740 ₽</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="merch-nav">
+          <button class="merch-prev">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M15 18L9 12L15 6"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <div class="merch-dots"></div>
+
+          <button class="merch-next">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M9 6L15 12L9 18"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- форма заказа -->
+    <section class="order" id="order">
+      <h2 class="bg-order-title">КАК ЗАКАТЬ</h2>
+
+      <div class="container order-container">
+        <div class="order-form-wrapper">
+          <h2 class="order-title">ХОТИТЕ ОФОРМИТЬ<br />ЗАКАЗ?</h2>
+          <p class="order-subtitle">Заполните поля и мы свяжемся с вами</p>
+
+          <form class="order-form" id="orderForm" method="POST" novalidate>
+            <p class="order-group-title">Укажите адрес</p>
+
+            <div class="order-row">
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="index"
+                  placeholder="Индекс"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="city"
+                  placeholder="Город"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="street"
+                  placeholder="Улица"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+            </div>
+
+            <div class="order-row order-row--4">
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="house"
+                  placeholder="Дом"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="apartment"
+                  placeholder="Квартира"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="entrance"
+                  placeholder="Подъезд"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="floor"
+                  placeholder="Этаж"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+            </div>
+
+            <p class="order-group-title">Укажите контактные данные</p>
+
+            <div class="order-row order-row--2">
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="name"
+                  placeholder="ФИО"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+              <div class="order-field">
+                <input
+                  type="text"
+                  class="order-input"
+                  name="phone"
+                  placeholder="+7 (999) 999-99-99"
+                  required
+                />
+                <span class="error-message"></span>
+              </div>
+            </div>
+
+            <p class="order-group-title">
+              Укажите выбранные товары и их количество
+            </p>
+            <div class="order-field">
+              <textarea
+                class="order-input order-textarea order-textarea-products"
+                name="products"
+                placeholder="Выбранные товары и количество"
+                required
+              ></textarea>
+              <span class="error-message"></span>
+            </div>
+
+            <p class="order-group-title">Комментарий к заказу</p>
+            <div class="order-field">
+              <textarea
+                class="order-input order-textarea order-textarea-comment"
+                name="comment"
+                placeholder="Ваш комментарий"
+              ></textarea>
+            </div>
+
+            <label class="order-agreement">
+              <input type="checkbox" name="agreement" required />
+              <span class="order-agreement-text">
+                Нажимая на кнопку «Отправить», вы даете согласие на обработку
+                персональных данных и принимаете условия
+                <a href="#" target="_blank" class="order-link">
+                  Политики конфиденциальности.
+                </a>
+              </span>
+            </label>
+            <span class="error-message error-message-checkbox"></span>
+
+            <button type="submit" class="order-btn">ОФОРМИТЬ ЗАКАЗ</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- футер (контакты) -->
+    <footer class="footer" id="contacts">
+      <div class="container footer-container">
+        <div class="footer-logo">
+          <a href="#hero">
+            <img
+              src="./img/logo-footer.png"
+              alt="ATOMIC MILK"
+              class="footer-logo-img"
+            />
+          </a>
+          <p class="footer-copy">© Все права защищены Atomic milk, 2026</p>
+        </div>
+
+        <nav class="footer-nav">
+          <ul class="footer-menu">
+            <li><a href="#why">Почему мы</a></li>
+            <li><a href="#catalog">Каталог</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#delivery">Доставка</a></li>
+            <li><a href="#merch">Мерчендайз</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-social">
+          <p class="footer-social-title">Мы в социальных сетях:</p>
+          <div class="footer-social-list">
+            <a
+              href="https://vk.com/"
+              target="_blank"
+              rel="noopener"
+              class="footer-social-link"
+              aria-label="ВКонтакте"
+            >
+              <img src="./img/social-vk.png" alt="ВКонтакте" />
+            </a>
+            <a
+              href="https://twitter.com/"
+              target="_blank"
+              rel="noopener"
+              class="footer-social-link"
+              aria-label="Twitter"
+            >
+              <img src="./img/social-twitter.png" alt="Twitter" />
+            </a>
+            <a
+              href="https://instagram.com/"
+              target="_blank"
+              rel="noopener"
+              class="footer-social-link"
+              aria-label="Instagram"
+            >
+              <img src="./img/social-instagram.png" alt="Instagram" />
+            </a>
+            <a
+              href="https://youtube.com/"
+              target="_blank"
+              rel="noopener"
+              class="footer-social-link"
+              aria-label="YouTube"
+            >
+              <img src="./img/social-youtube.png" alt="YouTube" />
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-phone">
+          <a href="tel:+79961182332" class="footer-phone-number"
+            >+7 (996) 118-23-32</a
+          >
+          <a href="#" class="footer-callback">
+            <svg width="20" height="20">
+              <use href="img/icons.svg#callback"></use>
+            </svg>
+            <span>ЗАКАЗАТЬ ЗВОНОК</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="footer-line"></div>
+      </div>
+    </footer>
+
+    <!-- попап спасибо -->
+    <div class="success-popup" id="successPopup">
+      <div class="success-popup-inner">
+        <div class="success-popup-lady">
+          <img src="./img/popup-bg-lady.png" alt="Atomic Milk" />
+        </div>
+
+        <div class="success-popup-logo">
+          <img src="./img/Logo-heder.png" alt="Atomic Milk" />
+        </div>
+
+        <div class="success-popup-content">
+          <h2 class="success-popup-title">Спасибо<br />за ваш<br />заказ</h2>
+          <p class="success-popup-text">
+            Мы обязательно свяжемся с вами<br />
+            для уточнения деталей по заказу
+          </p>
+        </div>
+
+        <button class="success-close" id="successClose" aria-label="Закрыть">
+          <svg width="40" height="40" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="20" fill="#ffffff" />
+            <path
+              d="M26 14L14 26M14 14L26 26"
+              stroke="#326677"
+              stroke-width="3"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ПОПАПЫ КАТАЛОГА -->
+
+    <div id="catalog-popup-1" class="catalog-popup mfp-hide">
+      <div class="catalog-popup-inner">
+        <div class="catalog-popup-left">
+          <a href="#video-popup-1" class="open-video-popup">
+            <img
+              src="./img/popup-milk.jpg"
+              alt="Цельное сгущённое молоко"
+              class="catalog-popup-img"
+            />
+          </a>
+        </div>
+        <div class="catalog-popup-right">
+          <h3 class="catalog-popup-title">
+            Цельное сгущённое молоко с сахаром 8,5%, 410 г
+          </h3>
+          <p class="catalog-popup-subtitle">Легендарный вкус из детства</p>
+          <p class="catalog-popup-text">
+            Настоящее сгущённое молоко по классической рецептуре — только
+            нормализованное молоко и сахар. Никаких растительных жиров,
+            консервантов и сухого молока.
+          </p>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Состав:</h4>
+            <p class="catalog-popup-text">
+              молоко нормализованное, сахар (сахароза), сахар молочный пищевой
+              (лактоза).
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Условия хранения:</h4>
+            <p class="catalog-popup-text">
+              Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок годности
+              18 месяцев.
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">
+              Пищевая ценность на 100 г:
+            </h4>
+            <div class="catalog-popup-nutrition">
+              <span
+                ><img src="./img/icon-energy.png" alt="" />1 390 КДЖ / 330
+                ККАЛ</span
+              >
+              <span><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5 ГРАММ</span>
+              <span
+                ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,5
+                ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 56
+                ГРАММ</span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="catalog-popup-btn"
+            data-name="Цельное сгущённое молоко с сахаром 8,5%, 410 г"
+            data-price="157"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="catalog-popup-2" class="catalog-popup mfp-hide">
+      <div class="catalog-popup-inner">
+        <div class="catalog-popup-left">
+          <a href="#video-popup-2" class="open-video-popup">
+            <img
+              src="./img/popup-boiled.jpg"
+              alt="Варёная сгущёнка"
+              class="catalog-popup-img"
+            />
+          </a>
+        </div>
+        <div class="catalog-popup-right">
+          <h3 class="catalog-popup-title">
+            Молоко сгущённое варёное с сахаром 8,5%, 410 г
+          </h3>
+          <p class="catalog-popup-subtitle">Карамельный вкус с дымком</p>
+          <p class="catalog-popup-text">
+            Та же классическая рецептура, но уваренная до карамельного оттенка.
+            Плотная, тягучая, с глубоким вкусом топлёного молока.
+          </p>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Состав:</h4>
+            <p class="catalog-popup-text">
+              молоко нормализованное, сахар (сахароза), сахар молочный пищевой
+              (лактоза).
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Условия хранения:</h4>
+            <p class="catalog-popup-text">
+              Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок годности
+              12 месяцев.
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">
+              Пищевая ценность на 100 г:
+            </h4>
+            <div class="catalog-popup-nutrition">
+              <span
+                ><img src="./img/icon-energy.png" alt="" />1 450 КДЖ / 345
+                ККАЛ</span
+              >
+              <span><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5 ГРАММ</span>
+              <span
+                ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,0
+                ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 58
+                ГРАММ</span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="catalog-popup-btn"
+            data-name="Молоко сгущённое варёное с сахаром 8,5%, 410 г"
+            data-price="180"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="catalog-popup-3" class="catalog-popup mfp-hide">
+      <div class="catalog-popup-inner">
+        <div class="catalog-popup-left">
+          <a href="#video-popup-3" class="open-video-popup">
+            <img
+              src="./img/popup-coffee.jpg"
+              alt="Сгущёнка с кофе"
+              class="catalog-popup-img"
+            />
+          </a>
+        </div>
+        <div class="catalog-popup-right">
+          <h3 class="catalog-popup-title">Сгущённое молоко с кофе, 410 г</h3>
+          <p class="catalog-popup-subtitle">Утренний ритуал в банке</p>
+          <p class="catalog-popup-text">
+            Натуральное растворимое кофе добавлено прямо в сгущённое молоко.
+            Насыщенный кофейный вкус с бархатистой молочной основой.
+          </p>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Состав:</h4>
+            <p class="catalog-popup-text">
+              молоко нормализованное, сахар (сахароза), кофе натуральный
+              растворимый, сахар молочный пищевой (лактоза).
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Условия хранения:</h4>
+            <p class="catalog-popup-text">
+              Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок годности
+              15 месяцев.
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">
+              Пищевая ценность на 100 г:
+            </h4>
+            <div class="catalog-popup-nutrition">
+              <span
+                ><img src="./img/icon-energy.png" alt="" />1 370 КДЖ / 325
+                ККАЛ</span
+              >
+              <span><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,0 ГРАММ</span>
+              <span
+                ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,0
+                ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 57
+                ГРАММ</span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="catalog-popup-btn"
+            data-name="Сгущённое молоко с кофе, 410 г"
+            data-price="190"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="catalog-popup-4" class="catalog-popup mfp-hide">
+      <div class="catalog-popup-inner">
+        <div class="catalog-popup-left">
+          <a href="#video-popup-4" class="open-video-popup">
+            <img
+              src="./img/popup-cocoa.jpg"
+              alt="Сгущёнка с какао"
+              class="catalog-popup-img"
+            />
+          </a>
+        </div>
+        <div class="catalog-popup-right">
+          <h3 class="catalog-popup-title">Сгущённое молоко с какао, 410 г</h3>
+          <p class="catalog-popup-subtitle">Шоколадное настроение</p>
+          <p class="catalog-popup-text">
+            Натуральный какао-порошок превращает классическую сгущёнку в нежный
+            шоколадный десерт. Густой, насыщенный вкус.
+          </p>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Состав:</h4>
+            <p class="catalog-popup-text">
+              молоко нормализованное, сахар (сахароза), какао-порошок, сахар
+              молочный пищевой (лактоза).
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Условия хранения:</h4>
+            <p class="catalog-popup-text">
+              Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок годности
+              15 месяцев.
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">
+              Пищевая ценность на 100 г:
+            </h4>
+            <div class="catalog-popup-nutrition">
+              <span
+                ><img src="./img/icon-energy.png" alt="" />1 420 КДЖ / 340
+                ККАЛ</span
+              >
+              <span><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5 ГРАММ</span>
+              <span
+                ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,5
+                ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 56
+                ГРАММ</span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="catalog-popup-btn"
+            data-name="Сгущённое молоко с какао, 410 г"
+            data-price="185"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="catalog-popup-5" class="catalog-popup mfp-hide">
+      <div class="catalog-popup-inner">
+        <div class="catalog-popup-left">
+          <a href="#video-popup-5" class="open-video-popup">
+            <img
+              src="./img/popup-nut.jpg"
+              alt="Сгущёнка с лесным орехом"
+              class="catalog-popup-img"
+            />
+          </a>
+        </div>
+        <div class="catalog-popup-right">
+          <h3 class="catalog-popup-title">
+            Сгущённое молоко с лесным орехом, 410 г
+          </h3>
+          <p class="catalog-popup-subtitle">Ореховая симфония</p>
+          <p class="catalog-popup-text">
+            Измельчённое ядро лесного ореха в классической сгущёнке. Хрустящие
+            нотки фундука и мягкая молочная основа.
+          </p>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Состав:</h4>
+            <p class="catalog-popup-text">
+              молоко нормализованное, сахар (сахароза), орех лесной (ядро),
+              сахар молочный пищевой (лактоза).
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Условия хранения:</h4>
+            <p class="catalog-popup-text">
+              Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок годности
+              15 месяцев.
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">
+              Пищевая ценность на 100 г:
+            </h4>
+            <div class="catalog-popup-nutrition">
+              <span
+                ><img src="./img/icon-energy.png" alt="" />1 420 КДЖ / 340
+                ККАЛ</span
+              >
+              <span><img src="./img/icon-fat.png" alt="" />ЖИРЫ 8,5 ГРАММ</span>
+              <span
+                ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 7,5
+                ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 56
+                ГРАММ</span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="catalog-popup-btn"
+            data-name="Сгущённое молоко с лесным орехом, 410 г"
+            data-price="195"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="catalog-popup-6" class="catalog-popup mfp-hide">
+      <div class="catalog-popup-inner">
+        <div class="catalog-popup-left">
+          <a href="#video-popup-6" class="open-video-popup">
+            <img
+              src="./img/popup-cream.jpg"
+              alt="Сгущённые сливки"
+              class="catalog-popup-img"
+            />
+          </a>
+        </div>
+        <div class="catalog-popup-right">
+          <h3 class="catalog-popup-title">
+            Сливки сгущённые цельные с сахаром, 410 г
+          </h3>
+          <p class="catalog-popup-subtitle">Роскошь в каждой ложке</p>
+          <p class="catalog-popup-text">
+            Сгущённые сливки вместо молока — более нежная, шелковистая текстура
+            и сливочный вкус. Высокое содержание жира.
+          </p>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Состав:</h4>
+            <p class="catalog-popup-text">
+              сливки нормализованные, сахар (сахароза), сахар молочный пищевой
+              (лактоза).
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">Условия хранения:</h4>
+            <p class="catalog-popup-text">
+              Хранить при температуре от 0°С до +10°С/+23°С.<br />Срок годности
+              18 месяцев.
+            </p>
+          </div>
+          <div class="catalog-popup-block">
+            <h4 class="catalog-popup-block-title">
+              Пищевая ценность на 100 г:
+            </h4>
+            <div class="catalog-popup-nutrition">
+              <span
+                ><img src="./img/icon-energy.png" alt="" />1 380 КДЖ / 330
+                ККАЛ</span
+              >
+              <span
+                ><img src="./img/icon-fat.png" alt="" />ЖИРЫ 19,0 ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-protein.png" alt="" />БЕЛКИ 8,0
+                ГРАММ</span
+              >
+              <span
+                ><img src="./img/icon-carbs.png" alt="" />УГЛЕВОДЫ 47
+                ГРАММ</span
+              >
+            </div>
+          </div>
+          <button
+            type="button"
+            class="catalog-popup-btn"
+            data-name="Сливки сгущённые цельные с сахаром, 410 г"
+            data-price="210"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ПОПАПЫ МЕРЧА -->
+
+    <!-- попап мерча 1: термокружка Сгущённые сливки -->
+    <div id="merch-popup-1" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-1" class="open-video-popup">
+            <img
+              src="./img/merch-popup-cup-cream.jpg"
+              alt="Термокружка Сгущённые сливки"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">
+            Термокружка-непроливайка «Сгущённые сливки»
+          </h3>
+          <p class="merch-popup-subtitle">Тёплое — с собой</p>
+          <p class="merch-popup-text">
+            Удобная термокружка с герметичной крышкой-непроливайкой. Держит
+            температуру до 6 часов, не протекает в сумке, легко моется. Идеальна
+            для кофе, чая и, конечно, для горячего молока с любимой сгущёнкой.
+            Дизайн повторяет легендарную банку «Сгущённые сливки».
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Объём 450 мл · двойные стенки · нержавеющая сталь ·
+              крышка-непроливайка
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Ручная мойка. Не использовать в микроволновке.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Термокружка-непроливайка «Сгущённые сливки»"
+            data-price="1780"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 2: термокружка Сгущённое молоко -->
+    <div id="merch-popup-2" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-2" class="open-video-popup">
+            <img
+              src="./img/merch-popup-cup-milk.jpg"
+              alt="Термокружка Сгущённое молоко"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">Термокружка «Сгущённое молоко»</h3>
+          <p class="merch-popup-subtitle">Классика в новом формате</p>
+          <p class="merch-popup-text">
+            Термокружка с узнаваемым дизайном легендарной банки. Двойные стенки
+            сохраняют температуру напитка, а плотная крышка защищает от
+            случайных проливаний. Приятно держать в руках — приятно пить.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Объём 450 мл · двойные стенки · нержавеющая сталь · плотная крышка
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Ручная мойка. Не использовать в микроволновке.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Термокружка «Сгущённое молоко»"
+            data-price="1490"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 3: термокружка Варёное -->
+    <div id="merch-popup-3" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-3" class="open-video-popup">
+            <img
+              src="./img/merch-popup-cup-boiled.jpg"
+              alt="Термокружка Варёное"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">Термокружка «Варёное»</h3>
+          <p class="merch-popup-subtitle">Карамельное настроение</p>
+          <p class="merch-popup-text">
+            Для тех, кто любит варёную сгущёнку. Тёплый карамельный оттенок и
+            узнаваемый дизайн. Отлично подойдёт для кофе с молоком, какао или
+            чая с травами. Держит температуру до 6 часов.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Объём 450 мл · двойные стенки · нержавеющая сталь · плотная крышка
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Ручная мойка. Не использовать в микроволновке.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Термокружка «Варёное»"
+            data-price="1490"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 4: термокружка Какао -->
+    <div id="merch-popup-4" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-4" class="open-video-popup">
+            <img
+              src="./img/merch-popup-cup-cocoa.jpg"
+              alt="Термокружка Какао"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">Термокружка «Какао»</h3>
+          <p class="merch-popup-subtitle">Шоколадное настроение с собой</p>
+          <p class="merch-popup-text">
+            Термокружка в шоколадных тонах — специально для любителей какао и
+            горячего шоколада. Двойные стенки, плотная крышка, узнаваемый дизайн
+            банки. Приятный бонус — не нагревается снаружи.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Объём 450 мл · двойные стенки · нержавеющая сталь · плотная крышка
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Ручная мойка. Не использовать в микроволновке.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Термокружка «Какао»"
+            data-price="1490"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 5: свитшот -->
+    <div id="merch-popup-5" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-5" class="open-video-popup">
+            <img
+              src="./img/merch-popup-hoodie.jpg"
+              alt="Свитшот"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">
+            Свитшот мужской «Молоко сгущённое варёное»
+          </h3>
+          <p class="merch-popup-subtitle">Тепло и вкусно</p>
+          <p class="merch-popup-text">
+            Мягкий свитшот из плотного хлопка с принтом легендарной банки
+            варёной сгущёнки. Свободный крой, универсальный цвет — подойдёт и
+            под джинсы, и под спортивные штаны. Приятная ткань не теряет форму
+            после стирок.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Состав: 80% хлопок, 20% полиэстер · плотность 280 г/м² · размеры
+              S–XXL
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Машинная стирка при 30°С. Не отбеливать. Гладить с изнанки.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Свитшот мужской «Молоко сгущённое варёное»"
+            data-price="3030"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 6: футболка -->
+    <div id="merch-popup-6" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-6" class="open-video-popup">
+            <img
+              src="./img/merch-popup-tshirt.jpg"
+              alt="Футболка"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">
+            Мужская футболка 3D «Молоко цельное»
+          </h3>
+          <p class="merch-popup-subtitle">Объёмный принт</p>
+          <p class="merch-popup-text">
+            Футболка с 3D-принтом банки цельного сгущённого молока. Плотный
+            хлопок, аккуратные швы, прямой крой. 3D-эффект делает принт объёмным
+            — выглядит ярко и необычно. Хороший вариант для подарка.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Состав: 100% хлопок · плотность 180 г/м² · размеры S–XXL
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Машинная стирка при 30°С. Не отбеливать. Гладить с изнанки.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Мужская футболка 3D «Молоко цельное»"
+            data-price="2530"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 7: подушка -->
+    <div id="merch-popup-7" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-7" class="open-video-popup">
+            <img
+              src="./img/merch-popup-pillow.jpg"
+              alt="Подушка"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">
+            Подушка 3D «Молоко сгущённое с какао»
+          </h3>
+          <p class="merch-popup-subtitle">Уютный сувенир</p>
+          <p class="merch-popup-text">
+            Декоративная подушка с 3D-принтом банки сгущённого молока с какао.
+            Мягкая, приятная на ощупь, с гипоаллергенным наполнителем. Отличный
+            подарок или деталь интерьера — особенно для тех, кто любит
+            шоколадную сгущёнку.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Размер 40×40 см · чехол на молнии · гипоаллергенный холлофайбер
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Чехол снимается, машинная стирка при 30°С.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Подушка 3D «Молоко сгущённое с какао»"
+            data-price="1560"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- попап мерча 8: штора -->
+    <div id="merch-popup-8" class="merch-popup mfp-hide">
+      <div class="merch-popup-inner">
+        <div class="merch-popup-left">
+          <a href="#video-popup-merch-8" class="open-video-popup">
+            <img
+              src="./img/merch-popup-shower.jpg"
+              alt="Штора 3D «Молоко сгущённое»"
+              class="merch-popup-img"
+            />
+          </a>
+        </div>
+        <div class="merch-popup-right">
+          <h3 class="merch-popup-title">Штора 3D «Молоко сгущённое»</h3>
+          <p class="merch-popup-subtitle">Ванная с характером</p>
+          <p class="merch-popup-text">
+            Штора для ванной с 3D-принтом банки сгущённого молока. Плотный
+            водоотталкивающий материал, крепкие люверсы, устойчивость к плесени.
+            Превратит обычную ванную в место с настроением — и вызовет улыбку у
+            гостей.
+          </p>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Характеристики:</h4>
+            <p class="merch-popup-text">
+              Размер 180×180 см · полиэстер · 12 люверсов · кольца в комплекте
+            </p>
+          </div>
+          <div class="merch-popup-block">
+            <h4 class="merch-popup-block-title">Уход:</h4>
+            <p class="merch-popup-text">
+              Ручная или машинная стирка при 30°С. Не гладить.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="merch-popup-btn"
+            data-name="Штора 3D «Молоко сгущённое»"
+            data-price="1740"
+          >
+            КУПИТЬ
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ВИДЕО-ПОПАПЫ МЕРЧА -->
+
+    <div id="video-popup-merch-1" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-cup.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-2" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-cup-milk.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-3" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-cup-boiled.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-4" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-cup-cocoa.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-5" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-hoodie.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-6" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-tshirt.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-7" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-pillow.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-merch-8" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/merch-shower.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <!-- ВИДЕО-ПОПАПЫ КАТАЛОГА -->
+
+    <div id="video-popup-1" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/catalog-milk.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-2" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/catalog-boiled.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-3" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/catalog-coffee.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-4" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/catalog-cocoa.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-5" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/catalog-nut.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div id="video-popup-6" class="video-popup mfp-hide">
+      <video
+        class="video-popup-content"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+      >
+        <source src="./video/catalog-cream.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <!-- СКРИПТЫ -->
+    <script src="./js/jquery-3.6.0.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/jquery.maskedinput@1.4.1/src/jquery.maskedinput.min.js"
+      type="text/javascript"
+    ></script>
+    <script src="./js/jquery.magnific-popup.min.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.12.1/rellax.min.js"></script>
+    <script src="./js/JavaScript.js"></script>
+  </body>
+</html>

@@ -1,0 +1,964 @@
+/* ============================================
+   АДАПТИВ — ОТДЕЛЬНЫЙ ФАЙЛ
+   Покрытие: 320px → 2560px+
+   ============================================ */
+
+/* ---------- ОЧЕНЬ БОЛЬШИЕ ЭКРАНЫ (от 2560px) ---------- */
+@media (min-width: 2560px) {
+  .roles,
+  .merch {
+    max-width: 1800px;
+  }
+
+  .minigame {
+    max-width: 1200px;
+  }
+
+  #gameCanvas {
+    max-width: 900px;
+  }
+
+  .gen-box {
+    max-width: 1200px;
+  }
+
+  .section-title {
+    font-size: 2.4rem;
+  }
+
+  .card {
+    padding: 30px;
+  }
+
+  .card-ascii pre {
+    font-size: 1.2rem;
+  }
+
+  .terminal-body {
+    font-size: 1.5rem;
+  }
+}
+
+/* ---------- БОЛЬШИЕ ЭКРАНЫ (от 1920px) ---------- */
+@media (min-width: 1920px) {
+  .roles,
+  .merch {
+    max-width: 1600px;
+  }
+
+  .minigame {
+    max-width: 1000px;
+  }
+
+  #gameCanvas {
+    max-width: 800px;
+  }
+
+  .gen-box {
+    max-width: 1000px;
+  }
+}
+
+/* ---------- СРЕДНИЕ БОЛЬШИЕ (от 1440px) ---------- */
+@media (min-width: 1440px) {
+  .roles,
+  .merch {
+    max-width: 1400px;
+  }
+
+  .minigame {
+    max-width: 900px;
+  }
+
+  #gameCanvas {
+    max-width: 700px;
+  }
+
+  .gen-box {
+    max-width: 900px;
+  }
+}
+
+/* ---------- ПЛАНШЕТЫ (до 1024px) ---------- */
+@media (max-width: 1024px) {
+  .roles,
+  .merch,
+  .generator,
+  .minigame {
+    padding: 60px 15px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .merch-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* ---------- БОЛЬШИЕ ТЕЛЕФОНЫ / МАЛЕНЬКИЕ ПЛАНШЕТЫ (до 768px) ---------- */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+    padding: 15px;
+  }
+
+  .logo-box {
+    padding: 15px 25px;
+    margin-bottom: 20px;
+    box-shadow:
+      5px 5px 0 var(--magenta),
+      -5px -5px 0 var(--cyan),
+      0 0 30px rgba(57, 255, 20, 0.3);
+  }
+
+  h1 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+  }
+
+  .subtitle {
+    font-size: 0.75rem;
+  }
+
+  #taykoCanvas {
+    width: 96px;
+    height: 96px;
+  }
+
+  .tayko-status {
+    font-size: 0.8rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+    font-size: 1rem;
+    padding: 12px 20px;
+  }
+
+  .btn-main {
+    font-size: 1.1rem;
+    padding: 14px 25px;
+  }
+
+  .roles,
+  .generator,
+  .minigame,
+  .merch {
+    padding: 50px 12px;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .card-ascii pre {
+    font-size: 0.85rem;
+  }
+
+  .card h3 {
+    font-size: 1.1rem;
+  }
+
+  .card p {
+    font-size: 0.85rem;
+    min-height: auto;
+  }
+
+  .terminal-body {
+    font-size: 1rem;
+    padding: 15px;
+    min-height: 80px;
+  }
+
+  .terminal-title {
+    font-size: 0.7rem;
+  }
+
+  .game-container {
+    padding: 12px;
+  }
+
+  #gameCanvas {
+    width: 100%;
+    height: auto;
+  }
+
+  .game-ui {
+    font-size: 0.85rem;
+    gap: 6px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .game-ui .btn {
+    font-size: 0.8rem;
+    padding: 8px 14px;
+  }
+
+  .win-progress-label {
+    font-size: 0.75rem;
+  }
+
+  .win-content {
+    padding: 25px 20px;
+    max-width: 92%;
+  }
+
+  .win-title {
+    font-size: 2rem;
+  }
+
+  .win-subtitle {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+  }
+
+  .win-tayko {
+    font-size: 3rem;
+    margin: 15px 0;
+  }
+
+  .win-message {
+    font-size: 0.95rem;
+  }
+
+  .win-stats {
+    gap: 15px;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+  }
+
+  .win-content .btn {
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    padding: 12px 20px;
+  }
+
+  .merch-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .merch-item {
+    padding: 20px 15px;
+  }
+
+  .merch-visual {
+    font-size: 1.1rem;
+    padding: 15px;
+  }
+
+  .merch-visual pre {
+    font-size: 0.85rem;
+  }
+
+  .troll-toast {
+    padding: 15px 20px;
+    font-size: 0.95rem;
+    max-width: 92%;
+  }
+
+  .troll-toast .toast-title {
+    font-size: 1.1rem;
+  }
+
+  .troll-toast .toast-progress {
+    font-size: 0.75rem;
+  }
+
+  footer {
+    padding: 40px 15px;
+    font-size: 0.8rem;
+  }
+
+  .palette span {
+    width: 25px;
+    height: 25px;
+  }
+
+  .scanlines {
+    background: repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.12),
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 1px,
+      transparent 2px
+    );
+  }
+
+  body.overdrive {
+    animation: none;
+  }
+}
+
+/* ---------- МАЛЕНЬКИЕ ТЕЛЕФОНЫ (до 480px) ---------- */
+@media (max-width: 480px) {
+  .logo-box {
+    padding: 12px 18px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+  }
+
+  .subtitle {
+    font-size: 0.65rem;
+  }
+
+  #taykoCanvas {
+    width: 80px;
+    height: 80px;
+  }
+
+  .tayko-status {
+    font-size: 0.7rem;
+  }
+
+  .btn-main {
+    font-size: 1rem;
+    padding: 12px 20px;
+    letter-spacing: 1px;
+  }
+
+  .roles,
+  .generator,
+  .minigame,
+  .merch {
+    padding: 40px 10px;
+  }
+
+  .section-title {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  .card-header {
+    font-size: 0.7rem;
+  }
+
+  .card-ascii pre {
+    font-size: 0.75rem;
+  }
+
+  .card h3 {
+    font-size: 1rem;
+  }
+
+  .card p {
+    font-size: 0.8rem;
+  }
+
+  .btn-card {
+    font-size: 0.85rem;
+    padding: 10px 16px;
+  }
+
+  .terminal-body {
+    font-size: 0.9rem;
+    padding: 12px;
+  }
+
+  .terminal-header {
+    padding: 6px 8px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+  }
+
+  .game-ui {
+    font-size: 0.75rem;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .game-ui .btn {
+    width: 100%;
+    font-size: 0.8rem;
+    padding: 10px;
+  }
+
+  .win-progress-label {
+    font-size: 0.7rem;
+  }
+
+  .win-content {
+    padding: 20px 15px;
+  }
+
+  .win-title {
+    font-size: 1.5rem;
+  }
+
+  .win-subtitle {
+    font-size: 0.8rem;
+  }
+
+  .win-tayko {
+    font-size: 2.5rem;
+  }
+
+  .win-message {
+    font-size: 0.85rem;
+  }
+
+  .win-stats {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .win-stats div {
+    font-size: 0.8rem;
+  }
+
+  .win-content .btn {
+    font-size: 0.85rem;
+    padding: 10px 15px;
+  }
+
+  .merch-item h3 {
+    font-size: 1rem;
+  }
+
+  .merch-visual pre {
+    font-size: 0.75rem;
+  }
+
+  .troll-toast {
+    padding: 12px 15px;
+    font-size: 0.85rem;
+  }
+
+  .troll-toast .toast-title {
+    font-size: 1rem;
+  }
+
+  .troll-toast .toast-progress {
+    font-size: 0.7rem;
+  }
+
+  footer {
+    padding: 30px 10px;
+    font-size: 0.75rem;
+  }
+
+  .palette span {
+    width: 22px;
+    height: 22px;
+  }
+
+  .warning {
+    font-size: 0.8rem;
+  }
+}
+
+/* ---------- ОЧЕНЬ МАЛЕНЬКИЕ ТЕЛЕФОНЫ (до 360px) ---------- */
+@media (max-width: 360px) {
+  .logo-box {
+    padding: 10px 14px;
+    margin-bottom: 15px;
+    box-shadow:
+      4px 4px 0 var(--magenta),
+      -4px -4px 0 var(--cyan),
+      0 0 20px rgba(57, 255, 20, 0.3);
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+  }
+
+  #taykoCanvas {
+    width: 72px;
+    height: 72px;
+  }
+
+  .tayko-status {
+    font-size: 0.65rem;
+  }
+
+  .btn-main {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+
+  .hero-buttons .btn {
+    font-size: 0.85rem;
+    padding: 10px 14px;
+  }
+
+  .roles,
+  .generator,
+  .minigame,
+  .merch {
+    padding: 35px 8px;
+  }
+
+  .section-title {
+    font-size: 1rem;
+    margin-bottom: 18px;
+    padding-bottom: 4px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+
+  .card-header {
+    font-size: 0.65rem;
+  }
+
+  .card-ascii pre {
+    font-size: 0.7rem;
+    letter-spacing: -0.5px;
+  }
+
+  .card h3 {
+    font-size: 0.9rem;
+  }
+
+  .card p {
+    font-size: 0.75rem;
+  }
+
+  .btn-card {
+    font-size: 0.75rem;
+    padding: 8px 12px;
+  }
+
+  .terminal-body {
+    font-size: 0.8rem;
+    padding: 10px;
+    min-height: 70px;
+  }
+
+  .terminal-title {
+    font-size: 0.6rem;
+  }
+
+  .prompt {
+    font-size: 0.8rem;
+  }
+
+  .game-container {
+    padding: 8px;
+  }
+
+  .game-ui {
+    font-size: 0.7rem;
+  }
+
+  .game-ui .btn {
+    font-size: 0.7rem;
+    padding: 8px;
+  }
+
+  .win-progress-container {
+    height: 10px;
+  }
+
+  .win-progress-label {
+    font-size: 0.65rem;
+  }
+
+  .win-content {
+    padding: 15px 12px;
+  }
+
+  .win-title {
+    font-size: 1.3rem;
+  }
+
+  .win-subtitle {
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+  }
+
+  .win-tayko {
+    font-size: 2rem;
+    margin: 10px 0;
+  }
+
+  .win-message {
+    font-size: 0.8rem;
+  }
+
+  .win-stats {
+    padding: 8px;
+    gap: 6px;
+  }
+
+  .win-stats div {
+    font-size: 0.75rem;
+  }
+
+  .win-content .btn {
+    font-size: 0.8rem;
+    padding: 9px 12px;
+  }
+
+  .merch-item {
+    padding: 15px 10px;
+  }
+
+  .merch-item h3 {
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+  }
+
+  .merch-visual {
+    padding: 12px;
+  }
+
+  .merch-visual pre {
+    font-size: 0.7rem;
+    letter-spacing: -0.5px;
+  }
+
+  .troll-toast {
+    padding: 10px 12px;
+    font-size: 0.8rem;
+  }
+
+  .troll-toast .toast-title {
+    font-size: 0.9rem;
+  }
+
+  .troll-toast .toast-progress {
+    font-size: 0.65rem;
+  }
+
+  footer {
+    padding: 25px 8px;
+    font-size: 0.7rem;
+  }
+
+  .palette span {
+    width: 20px;
+    height: 20px;
+  }
+
+  .warning {
+    font-size: 0.75rem;
+  }
+}
+
+/* ---------- ЭКСТРЕМАЛЬНО МАЛЕНЬКИЕ (до 320px) ---------- */
+@media (max-width: 320px) {
+  h1 {
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    font-size: 0.55rem;
+  }
+
+  #taykoCanvas {
+    width: 64px;
+    height: 64px;
+  }
+
+  .btn-main {
+    font-size: 0.8rem;
+    padding: 9px 14px;
+  }
+
+  .hero-buttons .btn {
+    font-size: 0.75rem;
+    padding: 8px 12px;
+  }
+
+  .section-title {
+    font-size: 0.9rem;
+  }
+
+  .card-ascii pre {
+    font-size: 0.65rem;
+  }
+
+  .card h3 {
+    font-size: 0.85rem;
+  }
+
+  .card p {
+    font-size: 0.7rem;
+  }
+
+  .btn-card {
+    font-size: 0.7rem;
+    padding: 7px 10px;
+  }
+
+  .terminal-body {
+    font-size: 0.75rem;
+    padding: 8px;
+  }
+
+  .win-title {
+    font-size: 1.1rem;
+  }
+
+  .win-tayko {
+    font-size: 1.8rem;
+  }
+
+  .win-content .btn {
+    font-size: 0.75rem;
+    padding: 8px 10px;
+  }
+
+  .merch-visual pre {
+    font-size: 0.65rem;
+  }
+
+  .troll-toast {
+    font-size: 0.75rem;
+    padding: 10px;
+  }
+
+  .troll-toast .toast-title {
+    font-size: 0.85rem;
+  }
+}
+
+/* ---------- ТЕЛЕФОН В ЛАНДШАФТЕ ---------- */
+@media (max-width: 900px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 30px 15px;
+  }
+
+  .logo-box {
+    margin-bottom: 15px;
+  }
+
+  .tayko-pixel-container {
+    margin: 15px 0;
+  }
+
+  #taykoCanvas {
+    width: 70px;
+    height: 70px;
+  }
+
+  .roles,
+  .generator,
+  .minigame,
+  .merch {
+    padding: 30px 12px;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+}
+
+/* ---------- ОЧЕНЬ НИЗКИЕ ЭКРАНЫ (по высоте) ---------- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 20px 10px;
+  }
+
+  #taykoCanvas {
+    width: 56px;
+    height: 56px;
+  }
+
+  .logo-box {
+    padding: 10px 20px;
+    margin-bottom: 10px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .tayko-pixel-container {
+    margin: 10px 0;
+  }
+
+  .btn-main {
+    font-size: 0.9rem;
+    padding: 10px 20px;
+    margin-top: 10px;
+  }
+}
+
+/* ---------- ТАЧ-УСТРОЙСТВА: убираем hover ---------- */
+@media (hover: none) and (pointer: coarse) {
+  .btn:hover {
+    background: transparent;
+    color: var(--text);
+    transform: none;
+    box-shadow: none;
+  }
+
+  .btn:hover::before {
+    left: -100%;
+  }
+
+  .btn-red:hover {
+    background: transparent;
+    color: var(--red);
+    box-shadow: none;
+  }
+
+  .btn-acid:hover {
+    background: transparent;
+    color: var(--yellow);
+    box-shadow: none;
+  }
+
+  .btn-main:hover {
+    background: transparent;
+    color: var(--acid);
+    box-shadow: none;
+  }
+
+  .btn-card:hover {
+    background: transparent;
+    color: var(--acid);
+    box-shadow: none;
+  }
+
+  .card:hover {
+    transform: none;
+    border-color: #333;
+    box-shadow: none;
+  }
+
+  .card-dragon:hover,
+  .card-robot:hover,
+  .card-saboteur:hover {
+    border-color: #333;
+    box-shadow: none;
+  }
+
+  .merch-item:hover {
+    border-style: dashed;
+    border-color: #444;
+    box-shadow: none;
+    transform: none;
+  }
+
+  .btn:active {
+    background: var(--acid);
+    color: var(--bg);
+    transform: scale(0.97);
+  }
+
+  .btn-card:active {
+    background: var(--acid);
+    color: var(--bg);
+  }
+
+  .card:active {
+    border-color: var(--acid);
+  }
+}
+
+/* ---------- SAFE AREA (iPhone) ---------- */
+@supports (padding: env(safe-area-inset-bottom)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
+  }
+
+  footer {
+    padding-bottom: calc(30px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ---------- АДАПТАЦИЯ ПОД ПЛОТНОСТЬ ПИКСЕЛЕЙ (Retina) ---------- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  #taykoCanvas,
+  #gameCanvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* ---------- МЕЛКИЕ ПРАВКИ ---------- */
+.card-ascii pre,
+.merch-visual pre {
+  overflow-x: auto;
+  white-space: pre;
+  max-width: 100%;
+}
+
+/* Скроллбар в кислотном стиле */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a00;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--acid);
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--yellow);
+}
+
+/* Убираем выделение текста на канвасах (мобилки) */
+#taykoCanvas,
+#gameCanvas {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  user-select: none;
+  touch-action: none;
+}
+
+/* Кнопки не увеличиваются при двойном тапе (мобилки) */
+.btn,
+.btn-card,
+.btn-main,
+.btn-acid,
+.btn-red {
+  touch-action: manipulation;
+}

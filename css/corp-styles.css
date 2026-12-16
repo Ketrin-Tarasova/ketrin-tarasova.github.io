@@ -1,0 +1,331 @@
+/* corp-styles.css */
+:root {
+  --bg-light: #f8f9fa;
+  --text-dark: #333;
+  --text-muted: #666;
+  --accent: #2c3e50;
+  --border: #e9ecef;
+  --font-main: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Шапка */
+.header-corp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-corp {
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.5px;
+}
+
+.nav-corp {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-corp a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav-corp a:hover {
+  color: var(--text-dark);
+}
+
+/* Кнопка возврата (Acid Mode) */
+.btn-acid {
+  background: var(--text-dark);
+  color: #fff !important;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.btn-acid:hover {
+  background: #000;
+}
+
+/* Главный экран */
+.hero-corp {
+  padding: 100px 5%;
+  text-align: center;
+  background: #fff;
+}
+
+.hero-corp h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+
+.hero-corp p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+
+/* Секция проектов */
+.projects-corp {
+  padding: 80px 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title-corp {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 40px;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 10px;
+}
+
+.grid-corp {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.card-corp {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  cursor: pointer;
+  display: block;
+}
+
+.card-corp:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-corp {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+  font-size: 1.5rem;
+  background: #ccc;
+}
+
+/* превью проектов */
+.card-img-corp.img-1 {
+  background: linear-gradient(135deg, #1d212c, #326677);
+}
+
+.card-img-corp.img-2 {
+  background: linear-gradient(135deg, #f6e6be, #326677);
+  color: #333;
+}
+
+.card-img-corp.img-3 {
+  background: linear-gradient(135deg, #111, #333);
+}
+
+.card-img-corp.img-4 {
+  background: linear-gradient(135deg, #1a0033, #4d0099);
+}
+
+/* NEW YEAR TERMINAL */
+.card-img-corp.img-5 {
+  background: linear-gradient(135deg, #e8eef5 0%, #d6e2ee 55%, #c9d8e8 100%);
+  color: #2b3a4a;
+  font-family: var(--font-main);
+  font-weight: 600;
+  letter-spacing: 3px;
+  position: relative;
+  overflow: hidden;
+}
+
+.card-img-corp.img-5::after {
+  content: "2027";
+  position: absolute;
+  right: 14px;
+  bottom: 8px;
+  font-size: 2.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: rgba(43, 58, 74, 0.12);
+  line-height: 1;
+}
+
+.card-content-corp {
+  padding: 25px;
+}
+
+.card-content-corp h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card-content-corp p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 15px;
+}
+
+.tags-corp {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tag-corp {
+  font-size: 0.75rem;
+  background: #f1f3f5;
+  color: #495057;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Модальное окно */
+.modal-overlay-corp {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.modal-overlay-corp.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-content-corp {
+  background: #fff;
+  border-radius: 8px;
+  width: 90vw;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.close-btn-corp {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.close-btn-corp:hover {
+  background: #f1f3f5;
+}
+
+.iframe-corp {
+  flex-grow: 1;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: none;
+  display: block;
+}
+
+/* Подвал */
+.footer-corp {
+  text-align: center;
+  padding: 40px;
+  background: #fff;
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* Адаптив */
+@media (max-width: 768px) {
+  .hero-corp {
+    padding: 60px 5%;
+  }
+
+  .hero-corp h1 {
+    font-size: 2rem;
+  }
+
+  .hero-corp p {
+    font-size: 1rem;
+  }
+
+  .nav-corp a:not(.btn-acid) {
+    display: none;
+  }
+
+  .projects-corp {
+    padding: 50px 5%;
+  }
+
+  .section-title-corp {
+    font-size: 1.4rem;
+  }
+
+  .modal-content-corp {
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+  }
+
+  .grid-corp {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

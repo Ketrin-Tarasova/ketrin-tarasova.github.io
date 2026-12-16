@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOUNDAP — Акустическая краска</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/adaptive.css" />
+  </head>
+
+  <body>
+     <!-- прогресс-бар чтения -->
+  <div class="reading-progress">
+    <div class="reading-progress-bar" id="readingProgress"></div>
+  </div>
+    <!-- главная секция -->
+    <section class="main">
+      <div class="container">
+        <header class="header">
+          <nav class="nav">
+            <div class="nav-container">
+              <a href="./" class="nav-logo">
+                <img src="img/logo.svg" alt="SOUNDAP" class="logo-img" />
+              </a>
+
+              <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">SAP</a></li>
+                <li><a href="#advantages" class="nav-link">Преимущества</a></li>
+                <li><a href="#specs" class="nav-link">Характеристики</a></li>
+                <li><a href="#application" class="nav-link">Применение</a></li>
+                <li>
+                  <a href="#other-paints" class="nav-link">Другие краски</a>
+                </li>
+                <li><a href="#contacts" class="nav-link">Контакты</a></li>
+              </ul>
+
+              <!-- мобильное меню -->
+              <ul class="header-nav" id="headerNav">
+                <li><a href="#about" class="header-nav-link">SAP</a></li>
+                <li>
+                  <a href="#advantages" class="header-nav-link">Преимущества</a>
+                </li>
+                <li>
+                  <a href="#specs" class="header-nav-link">Характеристики</a>
+                </li>
+                <li>
+                  <a href="#application" class="header-nav-link">Применение</a>
+                </li>
+                <li>
+                  <a href="#other-paints" class="header-nav-link"
+                    >Другие краски</a
+                  >
+                </li>
+                <li>
+                  <a href="#contacts" class="header-nav-link">Контакты</a>
+                </li>
+                <li>
+                  <a href="tel:+78005055036" class="header-nav-link"
+                    >8 800 50 550 36</a
+                  >
+                </li>
+              </ul>
+
+              <div class="nav-phone">
+                <a href="tel:+78005055036" class="phone-link"
+                  >8 800 50 550 36</a
+                >
+              </div>
+
+              <button
+                class="burger-menu"
+                id="burgerMenu"
+                aria-label="Открыть меню"
+              >
+                <span></span>
+                <span></span>
+                <span></span>
+              </button>
+            </div>
+          </nav>
+        </header>
+
+        <div class="hero-text">
+          <div class="title-wrapper"><h1><span class="word">Sound</span><span class="word">Acoustic</span><span class="word">Paint</span></h1>
+            <div class="circle-decoration">
+              <img src="img/circle-decoration-3.png" alt="" class="circle-bg" />
+            </div>
+          </div>
+
+          <p class="hero-subtitle">
+            Акустическая краска для устранения гулкости и эха в помещениях
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#contacts" class="btn-primary">ЗАКАЗАТЬ</a>
+          </div>
+        </div>
+
+        <div class="features-bar">
+          <div class="features-container">
+            <div class="feature-card">
+              <img class="feature-icon" src="img/icon_1.png" alt="" />
+              <div class="feature-content">
+                <h3 class="feature-title">Снижает отражения звука</h3>
+                <p class="feature-desc">от обработанной поверхности</p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <img class="feature-icon" src="img/icon_2.png" alt="" />
+              <div class="feature-content">
+                <h3 class="feature-title">Эффективное поглощение звука</h3>
+                <p class="feature-desc">
+                  Устраняет эхо и гулкость в помещениях
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-card">
+              <img class="feature-icon" src="img/icon_3.png" alt="" />
+              <div class="feature-content">
+                <h3 class="feature-title">Снижает шум</h3>
+                <p class="feature-desc">от 22 дБ до 50 дБ</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- видео -->
+    <section class="video-fullscreen">
+      <div class="video-container">
+        <video class="fullscreen-video" autoplay muted loop playsinline>
+          <source src="video/VIDEO.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <!-- о sap -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="about-left">
+            <div class="about-left-top">
+              <h2 class="sap-title">SAP</h2>
+              <h3 class="soundap-subtitle">SoundAcousticPaint</h3>
+            </div>
+            <div class="about-left-bottom">
+              <p class="acoustic-text">Акустическая краска</p>
+            </div>
+          </div>
+
+          <div class="about-center">
+            <div class="button-container">
+              <a href="#" class="btn-presentation">
+                <span class="btn-text">СМОТРЕТЬ ПРЕЗЕНТАЦИЮ</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div class="about-text">
+              <p class="about-description">
+                <span class="gradient-text"
+                  >Акустическая краска SAP — это инновационный, акустический,
+                  вязкоупругий, распыляемый состав.</span
+                >
+                Благодаря своему составу SAP достигает максимально высоких
+                показателей по звукопоглощению и звук отражению.
+              </p>
+              <p class="about-description">
+                SAP бесшовно наносится на любую поверхность, при предварительной
+                подготовке, наружной и внутренней обработки металлических,
+                бетонных поверхностей (стены, перекрытия полов, потолков,
+                металлоконструкции, воздухопроводы, многослойные
+                звукопоглощающие системы и т.д.).
+              </p>
+              <p class="about-description">
+                Акустическая краска SAP не требует дополнительных финишных
+                атмосферостойких покрытий при эксплуатации в условиях открытой
+                атмосферы при агрессивных климатических воздействиях.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- преимущества -->
+    <section id="advantages" class="advantages-section">
+      <div class="advantages-header">
+        <p class="advantages-subtitle">SAP</p>
+        <h2 class="advantages-title">Преимущества</h2>
+        <p class="advantages-subtitle">
+          Краска предназначена для снижения гулкости, коррекции акустики в
+          помещениях и достижении требуемого времени реверберации.
+        </p>
+      </div>
+
+      <div class="advantages-content">
+        <div class="advantages-left">
+          <div class="advantage-item">
+            <div class="advantage-number">1</div>
+            <div class="advantage-text">
+              <h3>Быстрота и простота монтажа</h3>
+              <p>не требует специального оборудования</p>
+            </div>
+          </div>
+          <div class="advantage-item">
+            <div class="advantage-number">2</div>
+            <div class="advantage-text">
+              <h3>Антивандальность и долговечность</h3>
+              <p>по сравнению с аналогами</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="advantages-center">
+          <!-- анимированные круги -->
+          <div class="red-circle circle-1"></div>
+          <div class="red-circle circle-2"></div>
+          <div class="red-circle circle-3"></div>
+          <div class="red-circle circle-4"></div>
+
+          <!-- 3d-объект -->
+          <div class="graphic-element liquid-container">
+            <canvas id="liquidCanvas"></canvas>
+          </div>
+
+          <!-- банка краски -->
+          <div class="paint-can">
+            <img src="img/paint-can.png" alt="Банка краски SAP" />
+          </div>
+        </div>
+        <div class="advantages-right">
+          <div class="advantage-item">
+            <div class="advantage-number">3</div>
+            <div class="advantage-text">
+              <h3>При монтаже не осыпается</h3>
+              <p>нанесения на поверхность 100 %</p>
+            </div>
+          </div>
+          <div class="advantage-item">
+            <div class="advantage-number">4</div>
+            <div class="advantage-text">
+              <h3>Гигиеничность</h3>
+              <p>спокойно можно мыть акустическую поверхность</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- форма заявки -->
+    <section class="request-section">
+      <!-- анимированные круги на фоне -->
+      <div class="request-circles">
+        <div class="red-circle circle-1"></div>
+        <div class="red-circle circle-2"></div>
+        <div class="red-circle circle-3"></div>
+        <div class="red-circle circle-4"></div>
+      </div>
+      <div class="request-container-split">
+        <div class="request-content-split">
+          <div class="form-left">
+            <h1 class="request-title">Нужен расчёт акустики?</h1>
+            <p class="request-subtitle">
+              Оставьте заявку и мы свяжемся с вами в ближайшее время!
+            </p>
+
+          <form class="request-form-split" id="acoustic-request-form">
+  <div class="form-row-split">
+    <div class="form-group-split name-group">
+      <input
+        type="text"
+        name="name"
+        id="name"
+        class="form-input-split"
+        placeholder="Имя"
+        required
+      />
+    </div>
+
+    <div class="form-group-split phone-group">
+      <div class="phone-input-wrapper">
+        <div class="country-selector">
+          <div class="country-flag">🇷🇺</div>
+          <span class="country-code">+7</span>
+          <i class="fas fa-chevron-down dropdown-arrow"></i>
+        </div>
+        <div class="country-dropdown"></div>
+        <input
+          type="tel"
+          name="phone"
+          class="phone-input"
+          id="phone"
+          placeholder="(999) 999-99-99"
+          required
+        />
+      </div>
+    </div>
+  </div>
+
+  <div class="form-row-full">
+    <div class="form-group-full">
+      <input
+        type="email"
+        name="email"
+        id="email"
+        class="form-input-split"
+        placeholder="E-mail"
+      />
+    </div>
+  </div>
+
+  <button type="submit" class="submit-btn-split">
+    ОТПРАВИТЬ ЗАЯВКУ
+  </button>
+</form>
+          </div>
+
+          <div class="phone-right">
+            <div class="phone-image-split">
+              <img src="img/phone.png" alt="Телефон" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- характеристики -->
+    <section id="specs" class="specs-section">
+      <div class="container">
+        <div class="specs-grid-layout">
+          <!-- ряд 1 -->
+          <div class="specs-row">
+            <!-- левая карточка — с ховером -->
+            <div class="specs-card-with-image">
+              <div class="card-content">
+                <div class="card-text">
+                  <h2 class="specs-card-title">Характеристики</h2>
+                  <div class="specs-card-content">
+                    <p class="specs-card-text">Класс пожаростойкости:</p>
+                    <div class="fire-classes">
+                      <p class="fire-class">Г1 - по горючести;</p>
+                      <p class="fire-class">В1 - по воспламеняемости;</p>
+                      <p class="fire-class">Т1 - по токсичности;</p>
+                      <p class="fire-class">Д2 - по дымообразованию</p>
+                    </div>
+                    <a href="#" class="btn-secondary btn-multiline"
+                      >ТЕХНИЧЕСКИЕ ХАРАКТЕРИСТИКИ</a
+                    >
+                  </div>
+                </div>
+                <div class="card-image card-image-hover">
+                  <img src="img/paint-can.png" alt="Банка краски" />
+                </div>
+              </div>
+            </div>
+
+            <!-- правая карточка — без ховера, прибита к низу -->
+            <div class="specs-card-with-image">
+              <div class="card-content card-content-bottom">
+                <div class="card-text">
+                  <h2 class="specs-card-title">Состав</h2>
+                  <div class="specs-card-content">
+                    <p class="specs-card-text">
+                      Минерало-полимерная композиция с добавлением акустических
+                      хлопьев
+                    </p>
+                    <a href="#" class="btn-secondary">ЗАКАЗАТЬ КРАСКУ</a>
+                  </div>
+                </div>
+                <div class="card-image card-image-bottom">
+                  <img src="img/_2.png" alt="Состав краски" />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ряд 2 -->
+          <div class="specs-row">
+            <!-- левая карточка — с ховером -->
+            <div class="specs-card-with-image">
+              <div class="card-content">
+                <div class="card-text">
+                  <h2 class="specs-card-title">Виды покрытия</h2>
+                  <div class="specs-card-content">
+                    <p class="specs-card-text">
+                      SoundAcousticPaint колеруется в любой цвет по шкале RAL,
+                      по вашему запросу
+                    </p>
+                    <a href="#" class="btn-secondary">ЗАКАЗАТЬ КОЛЕРОВКУ</a>
+                  </div>
+                </div>
+                <div class="card-image card-image-hover">
+                  <img src="img/ral.png" alt="Шкала RAL" />
+                </div>
+              </div>
+            </div>
+
+            <!-- правая карточка — без ховера, прибита к низу -->
+            <div class="specs-card-with-image">
+              <div class="card-content card-content-bottom">
+                <div class="card-text">
+                  <h2 class="specs-card-title">Свойства</h2>
+                  <div class="specs-card-content">
+                    <ul class="specs-list">
+                      <li>
+                        Снимает отражения звука от обрабатываемой поверхности;
+                      </li>
+                      <li>Снимает гулкость;</li>
+                      <li>Снижение шума достигает от 22 дБ до 50 дБ</li>
+                    </ul>
+                    <a href="#" class="btn-secondary">ЗАКАЗАТЬ КРАСКУ</a>
+                  </div>
+                </div>
+                <div class="card-image card-image-bottom">
+                  <img
+                    src="img/woman-wireless-headp.png"
+                    alt="Человек в наушниках"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- применение -->
+    <section id="application" class="application-section">
+      <div class="container">
+        <div class="application-content">
+          <p class="application-label">SAP</p>
+          <h2 class="application-title">Применение</h2>
+          <p class="application-description">
+            Акустическая краска широко применяется на объектах любой сложности и
+            назначения
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- слайдер -->
+    <section class="slider-section">
+      <div class="slider-container">
+        <h2 class="slider-title">Объекты применения</h2>
+
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" aria-label="Предыдущий слайд">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="slide-counter">
+            <span class="current-slide">1</span> /
+            <span class="total-slides">13</span>
+          </div>
+          <button class="slider-btn next-btn" aria-label="Следующий слайд">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="slider-wrapper">
+          <div class="slider">
+            <div class="slide">
+              <img
+                src="img/домашний кинотеатр.jpg"
+                alt="Домашний кинотеатр"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Домашний кинотеатр</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/ночной клуб.jpg"
+                alt="Ночной клуб"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Ночной клуб</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/холл бизнес-центра.jpg"
+                alt="Холл бизнес-центра"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Холл бизнес-центра</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/конференц зал.jpg"
+                alt="Конференц зал"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Конференц зал</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/концертный зал.jpg"
+                alt="Концертный зал"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Концертный зал</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/актовый зал.jpg"
+                alt="Актовый зал"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Актовый зал</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/школьный спортзал.jpg"
+                alt="Школьный спортзал"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Школьный спортзал</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/теннистный корт.jpg"
+                alt="Теннисный корт"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Теннисный корт</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/клуб единоборств.jpg"
+                alt="Клуб единоборств"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Клуб единоборств</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/фитнес клуб.jpg"
+                alt="Фитнес клуб"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Фитнес клуб</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/баскетбольная арена.jpg"
+                alt="Баскетбольная арена"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Баскетбольная арена</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/легкоатлетический манеж.jpg"
+                alt="Легкоатлетический манеж"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Легкоатлетический манеж</h3>
+              </div>
+            </div>
+            <div class="slide">
+              <img
+                src="img/ледовый дворец.jpg"
+                alt="Ледовый дворец"
+                class="slide-image"
+              />
+              <div class="slide-caption">
+                <h3 class="slide-title">Ледовый дворец</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-pagination"></div>
+      </div>
+    </section>
+
+    <!-- полноэкранная картинка -->
+    <section class="fullscreen-image-section">
+      <img
+        src="img/распылитель.jpg"
+        alt=""
+        class="fullscreen-image rellax"
+        data-rellax-speed="-10"
+        data-rellax-percentage="0.5"
+      />
+
+      <div class="fullscreen-overlay">
+        <h2 class="fullscreen-title">SAP</h2>
+        <p class="fullscreen-subtitle">
+          Акустическая краска для любых поверхностей
+        </p>
+      </div>
+    </section>
+
+    <!-- другие краски -->
+    <section id="other-paints" class="other-paints-section">
+      <div class="container">
+        <div class="paints-columns">
+          <div class="left-column">
+            <h1 class="paints-title">Другие краски</h1>
+            <h6 class="company-name">Барьер</h6>
+          </div>
+
+          <div class="right-column">
+            <p class="company-description">
+              Компания «Барьер»
+              <span class="gradient-text">с 2012 года</span>
+              занимается производством шумоизоляционных материалов, отвечающих
+              требованиям СНиП и ГОСТ. Качество продукции обеспечивается
+              наличием технически оснащённой научно-исследовательской
+              лаборатории и многолетним опытом наших специалистов.
+            </p>
+            <p class="company-products">
+              Помимо акустической краски SAP, в данный момент нашими ключевыми и
+              передовыми материалами является:
+              <strong>виброизоляционная краска VPP VibroProofPaint</strong> и
+              <strong>звукоизоляционная краска SPP SoundProofPaint.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- продукты -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/8_1.png" alt="VibroProofPaint" />
+            </div>
+            <div class="product-content">
+              <h3 class="product-name">VibroProofPaint</h3>
+              <p class="product-description">
+                Инновационный вязкоупругий, распыляемый состав, предназначенный
+                для виброизоляции различного назначения. Устраняет вибрационные
+                нагрузки на металл, образует эластичное покрытие.
+              </p>
+              <div class="product-buttons">
+                <button class="btn btn-secondary" data-modal="vibroModal">
+                  ПОДРОБНЕЕ
+                </button>
+                <a
+                  href="https://drive.google.com/file/d/1CvQt3_-yyn1QxRiPWIkJ_CXJw60av0PQ/view?usp=sharing"
+                  class="btn btn-primary"
+                  target="_blank"
+                  rel="noopener"
+                  >СМОТРЕТЬ ПРЕЗЕНТАЦИЮ</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="img/8_2.png" alt="SoundProofPaint" />
+            </div>
+            <div class="product-content">
+              <h3 class="product-name">SoundProofPaint</h3>
+              <p class="product-description">
+                Инновационный вязкоупругий, распыляемый шумопоглотитель,
+                высокоэффективный в снижении вибрационного резонанса.
+              </p>
+              <div class="product-buttons">
+                <button class="btn btn-secondary" data-modal="soundModal">
+                  ПОДРОБНЕЕ
+                </button>
+                <a
+                  href="https://drive.google.com/file/d/1p5cyM_E5sKYWPPJ_tSI7f9b2aHtFFG5P/view?usp=drive_link"
+                  class="btn btn-primary"
+                  target="_blank"
+                  rel="noopener"
+                  >СМОТРЕТЬ ПРЕЗЕНТАЦИЮ</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- модалка vibro -->
+    <div class="modal-overlay" id="vibroModal">
+     <div class="modal-content">
+  <button class="close-btn" aria-label="Закрыть">&times;</button> <!-- Вынесли сюда -->
+
+  <div class="modal-header">
+    <h2 class="modal-title">VibroProofPaint</h2>
+    <p class="modal-subtitle">ВИБРОИЗОЛЯЦИОННАЯ КРАСКА ОГНЕСТОЙКАЯ</p>
+  </div>
+  
+
+        <div class="modal-body">
+          <div class="left-column">
+            <p class="description">
+              Инновационный вязкоупругий, распыляемый состав, предназначенный
+              для виброизоляции различного назначения. Устраняет вибрационные
+              нагрузки на металл, образует эластичное покрытие.
+            </p>
+            <div class="features-grid">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                <div class="feature-content">
+                  <h3>Быстрота и простота монтажа</h3>
+                  <p>не требует специального оборудования</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-wave-square"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Отражает вибрационные потоки</h3>
+                  <p>и не дает им пройти в помещение</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-volume-down"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Снижает отражения звука</h3>
+                  <p>от обрабатываемой поверхности</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-expand-arrows-alt"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Имеет хорошую эластичность</h3>
+                  <p>и демпфирующие свойства</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-column">
+            <h3 class="specs-title">Характеристики</h3>
+            <div class="specs-table-container">
+              <table class="specs-table">
+                <tbody>
+                  <tr>
+                    <th>Вибростойкость</th>
+                    <td>Высокая M5 и MG-ДТ1.2</td>
+                  </tr>
+                  <tr>
+                    <th>Предел огнестойкости металлических конструкций</th>
+                    <td>от R15 до R150</td>
+                  </tr>
+                  <tr>
+                    <th>Огнестойкость</th>
+                    <td>до II степени огнестойкости (120 минут)</td>
+                  </tr>
+                  <tr>
+                    <th>Нанесение возможно при температуре</th>
+                    <td>до 5°С</td>
+                  </tr>
+                  <tr>
+                    <th>Температура эксплуатации</th>
+                    <td>от -40°С до +180°С</td>
+                  </tr>
+                  <tr>
+                    <th>Сухой остаток</th>
+                    <td>96%</td>
+                  </tr>
+                  <tr>
+                    <th>Устойчивость покрытия к химическим средам</th>
+                    <td>Да</td>
+                  </tr>
+                  <tr>
+                    <th>Влагостойкость</th>
+                    <td>100%</td>
+                  </tr>
+                  <tr>
+                    <th>Время высыхания</th>
+                    <td>1-2 ч.</td>
+                  </tr>
+                  <tr>
+                    <th>Стойкость к ультрафиолету</th>
+                    <td>Да</td>
+                  </tr>
+                  <tr>
+                    <th>Нанесение материала</th>
+                    <td>от 1 мм до 2 мм</td>
+                  </tr>
+                  <tr>
+                    <th>Расход материала</th>
+                    <td>13 кг/м²</td>
+                  </tr>
+                  <tr>
+                    <th>Полная кристаллизация</th>
+                    <td>24 ч.</td>
+                  </tr>
+                  <tr>
+                    <th>Температура хранения</th>
+                    <td>от 0°С до -30°С</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://drive.google.com/file/d/1CvQt3_-yyn1QxRiPWIkJ_CXJw60av0PQ/view?usp=sharing"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener"
+            >СМОТРЕТЬ ПРЕЗЕНТАЦИЮ</a
+          >
+          <button class="btn btn-secondary close-modal-btn">ЗАКРЫТЬ</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- модалка sound -->
+    <div class="modal-overlay" id="soundModal">
+   <div class="modal-content">
+  <button class="close-btn" aria-label="Закрыть">&times;</button> <!-- Один правильный -->
+
+  <div class="modal-header">
+    <h2 class="modal-title">SoundProofPaint</h2>
+    <p class="modal-subtitle">ЗВУКОИЗОЛЯЦИОННАЯ КРАСКА ОГНЕСТОЙКАЯ</p>
+  </div>
+
+        <div class="modal-body">
+          <div class="left-column">
+            <p class="description">
+              Инновационный вязкоупругий, распыляемый шумопоглотитель,
+              высокоэффективный в снижении вибрационного резонанса.
+            </p>
+            <div class="features-grid">
+              <div class="feature-item">
+                <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                <div class="feature-content">
+                  <h3>Быстрота и простота монтажа</h3>
+                  <p>не требует специального оборудования</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-wave-square"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Рассеивает вибрационную энергию</h3>
+                  <p>передаваемую структурой</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-volume-down"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Снижает шум</h3>
+                  <p>излучаемый воздушным путем</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                  <h3>Имеет хорошие герметизирующие свойства</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="right-column">
+            <h3 class="specs-title">Характеристики</h3>
+            <div class="specs-table-container">
+              <table class="specs-table">
+                <tbody>
+                  <tr>
+                    <th>Вибростойкость</th>
+                    <td>Высокая МБ и М6-ДТ12</td>
+                  </tr>
+                  <tr>
+                    <th>Индекс изоляции воздушного шума</th>
+                    <td>от 22дБ до 50 дБ</td>
+                  </tr>
+                  <tr>
+                    <th>Предел огнестойкости металлоконструкций</th>
+                    <td>от R15 до R150</td>
+                  </tr>
+                  <tr>
+                    <th>Огнестойкость</th>
+                    <td>до II степени (120 минут)</td>
+                  </tr>
+                  <tr>
+                    <th>Нанесение при температуре</th>
+                    <td>до -35°С</td>
+                  </tr>
+                  <tr>
+                    <th>Температура эксплуатации</th>
+                    <td>от -40°С до +180°С</td>
+                  </tr>
+                  <tr>
+                    <th>Сухой остаток</th>
+                    <td>96%</td>
+                  </tr>
+                  <tr>
+                    <th>Влагостойкость</th>
+                    <td>100%</td>
+                  </tr>
+                  <tr>
+                    <th>Эластичность</th>
+                    <td>до 90°</td>
+                  </tr>
+                  <tr>
+                    <th>Время высыхания слоя</th>
+                    <td>1,2 ч.</td>
+                  </tr>
+                  <tr>
+                    <th>Стойкость к ультрафиолету</th>
+                    <td>Да</td>
+                  </tr>
+                  <tr>
+                    <th>Нанесение материала</th>
+                    <td>от 13 мм до 25 мм</td>
+                  </tr>
+                  <tr>
+                    <th>Расход материала</th>
+                    <td>13 кг/м²</td>
+                  </tr>
+                  <tr>
+                    <th>Полная кристаллизация</th>
+                    <td>24 ч.</td>
+                  </tr>
+                  <tr>
+                    <th>Температура хранения</th>
+                    <td>от -6°С до +30°С</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://drive.google.com/file/d/1p5cyM_E5sKYWPPJ_tSI7f9b2aHtFFG5P/view?usp=drive_link"
+            class="btn btn-primary"
+            target="_blank"
+            rel="noopener"
+            >СМОТРЕТЬ ПРЕЗЕНТАЦИЮ</a
+          >
+          <button class="btn btn-secondary close-modal-btn">ЗАКРЫТЬ</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- модалка успеха -->
+    <div class="modal-success-overlay" id="successModal">
+      <div class="modal-success-content">
+        <a href="#" class="close-success-btn" id="closeSuccessModalBtn"
+          >&times;</a
+        >
+
+        <div class="modal-success-header">
+          <div class="success-icon-wrapper">
+            <i class="fas fa-check-circle success-icon"></i>
+          </div>
+          <h2 class="success-title">Успешно!</h2>
+          <p class="success-subtitle">Ваша заявка принята</p>
+        </div>
+
+        <div class="modal-success-body">
+          <div class="success-message">
+            Спасибо! Ваша заявка отправлена. Мы свяжемся с вами в ближайшее
+            время.
+          </div>
+
+          <div class="success-details">
+            <div class="success-detail">
+              <i class="fas fa-clock"></i
+              ><span>Среднее время ответа: 15 минут</span>
+            </div>
+            <div class="success-detail">
+              <i class="fas fa-phone"></i
+              ><span>Мы перезвоним вам в рабочее время</span>
+            </div>
+          </div>
+
+          <div class="auto-close-progress">
+            <div class="progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="modal-success-footer">
+          <button class="success-close-btn" id="successModalCloseBtn">
+            <span>Закрыть окно</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- футер -->
+    <footer id="contacts" class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-contact-info">
+            <h2 class="footer-main-title">Контакты</h2>
+            <p class="footer-subtitle">
+              Свяжитесь с нами любым удобным для Вас способом или оставьте
+              заявку
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fas fa-envelope"></i><span>zao-brayer@mail.ru</span>
+              </div>
+              <div class="contact-item">
+                <i class="fas fa-phone"></i><span>8 (800) 50 550 36</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-contact-form">
+           <form class="feedback-form" id="feedback-form">
+  <div class="form-group">
+    <div class="phone-input-wrapper">
+      <div class="country-selector">
+        <div class="country-flag">🇷🇺</div>
+        <span class="country-code">+7</span>
+        <i class="fas fa-chevron-down dropdown-arrow"></i>
+      </div>
+      <div class="country-dropdown"></div>
+      <input
+        type="tel"
+        name="phone"
+        class="phone-input"
+        id="footerPhone"
+        placeholder="(000) 000-00-00"
+        required
+      />
+    </div>
+  </div>
+
+  <div class="form-group">
+    <input
+      type="text"
+      name="name"
+      id="footerName"
+      placeholder="Имя"
+      required
+    />
+  </div>
+
+  <div class="form-group">
+    <input
+      type="email"
+      name="email"
+      id="footerEmail"
+      placeholder="E-mail"
+      required
+    />
+  </div>
+
+  <div class="privacy-agreement">
+    <input type="checkbox" name="privacy" id="footerPrivacy" required />
+    <label for="footerPrivacy">
+      Отправляя заявку, вы соглашаетесь с
+      <a href="/privacy.html">Политикой обработки персональных данных</a>
+    </label>
+  </div>
+
+  <button type="submit" class="submit-btn-footer">
+    отправить заявку
+  </button>
+</form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+  <div class="company-brand">
+    <img src="img/logo.svg" alt="БАРЬЕР" class="company-logo-large" />
+    <a href="https://барьер-завод.рф/" class="company-website"
+      >Основной сайт: барьер-завод.рф</a
+    >
+  </div>
+
+  <div class="legal-info">
+    <a href="/privacy.html" class="privacy-link"
+      >Политика конфиденциальности</a
+    >
+    <div class="copyright">© Барьер Завод, 2024</div>
+  </div>
+</div>
+    </footer>
+
+    <!-- градиентная дымка за курсором -->
+    <div class="cursor-glow"></div>
+
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- rellax — параллакс -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/rellax/1.12.1/rellax.min.js"></script>
+
+    <!-- three.js — 3d-объект -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+        }
+      }
+    </script>
+    <script type="module" src="js/liquid.js"></script>
+
+    <!-- main.js -->
+    <script src="./js/main.js"></script>
+  </body>
+</html>

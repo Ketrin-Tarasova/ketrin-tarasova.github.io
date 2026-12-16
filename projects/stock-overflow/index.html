@@ -1,0 +1,1147 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Кибер-приключение :: С днём рождения!</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- НАВИГАЦИЯ -->
+    <div class="nav-arrows">
+      <button id="scrollUpBtn" class="nav-btn">▲</button>
+      <button id="scrollDownBtn" class="nav-btn">▼</button>
+    </div>
+    <div class="progress-bar-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- ===== ВВОД ИМЕНИ ===== -->
+    <section id="nameInput" class="comic-section">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>🎂 ПРИВЕТСТВИЕ</span>
+            <span class="blink">>> КТО ТЫ? <<</span>
+          </div>
+          <div class="window">
+            <div class="window-title">👋 ДОБРО ПОЖАЛОВАТЬ!</div>
+            <div
+              class="window-content"
+              style="text-align: center; padding: 30px"
+            >
+              <h2 style="color: #ff88aa">🌟 ДОБРО ПОЖАЛОВАТЬ В ПРИКЛЮЧЕНИЕ!</h2>
+              <p style="color: #88ff99; margin: 20px 0">
+                Введи своё имя, чтобы начать:
+              </p>
+              <input
+                type="text"
+                id="playerNameInput"
+                placeholder="Введи имя..."
+                style="
+                  padding: 10px;
+                  font-size: 1.2rem;
+                  background: #0a0410;
+                  border: 2px solid #ff3366;
+                  color: #fff;
+                  text-align: center;
+                  width: 80%;
+                  max-width: 300px;
+                "
+              />
+              <button
+                class="retro-btn danger-btn"
+                id="startGameBtn"
+                style="margin-top: 20px; font-size: 1.2rem; padding: 12px 30px"
+              >
+                🚀 НАЧАТЬ ПРИКЛЮЧЕНИЕ
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 0.5: КОМПЬЮТЕР ===== -->
+    <section id="computerScene" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>💻 ЗАГРУЗКА СИСТЕМЫ</span>
+            <span class="blink">>> ПОЖАЛУЙСТА, ОЖИДАЙТЕ <<</span>
+            <span>СТЕК: ПЕРЕПОЛНЕН</span>
+          </div>
+          <div class="window">
+            <div class="window-title">🖥️ РАБОЧАЯ СТАНЦИЯ</div>
+            <div
+              class="window-content"
+              style="
+                padding: 0;
+                background: #0a0a1a;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 500px;
+              "
+            >
+              <div
+                class="monitor"
+                style="margin: 20px; width: 100%; max-width: 700px"
+              >
+                <div
+                  class="screen"
+                  style="
+                    background: #0a0a12;
+                    border-radius: 10px;
+                    padding: 15px;
+                    min-height: 400px;
+                    position: relative;
+                    overflow: hidden;
+                    border: 1px solid rgba(255, 255, 255, 0.05);
+                  "
+                >
+                  <div class="pixels">
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                    <div class="pixel"></div>
+                  </div>
+                  <div class="background-grid"></div>
+                  <div class="screen-glow"></div>
+                  <div class="tabs">
+                    <div class="tab active">
+                      <span class="icon">📁</span> index.html
+                      <span class="close">✕</span>
+                    </div>
+                    <div class="tab">
+                      <span class="icon">📄</span> style.css
+                      <span class="close">✕</span>
+                    </div>
+                    <div class="tab">
+                      <span class="icon">⚙️</span> script.js
+                      <span class="close">✕</span>
+                    </div>
+                    <div class="tab">
+                      <span class="icon">🐱</span> torch_cat.js
+                      <span class="close">✕</span>
+                    </div>
+                    <div
+                      class="tab"
+                      style="border-color: #ff3366; color: #ff3366"
+                    >
+                      <span class="icon">🔥</span> BUG
+                      <span class="close">✕</span>
+                    </div>
+                  </div>
+                  <div id="typingCode" class="code-container">
+                    <div class="cursor"></div>
+                  </div>
+                  <div class="status-bar">
+                    <span class="left"
+                      >📟 system:
+                      <span style="color: #4afc78">online</span></span
+                    >
+                    <span class="right"
+                      >⚡ stack:
+                      <span style="color: #ffd93d">overflow</span></span
+                    >
+                    <span style="color: #555"
+                      >🐱 popkesh:
+                      <span style="color: #88aaff">connected</span></span
+                    >
+                    <span style="color: #555"
+                      >🔥 torch:
+                      <span style="color: #ff8844">active</span></span
+                    >
+                  </div>
+                  <div class="loading-bar"><div class="fill"></div></div>
+                </div>
+                <div class="stand"></div>
+              </div>
+            </div>
+          </div>
+          <div style="text-align: center; margin: 15px 0">
+            <button
+              class="retro-btn danger-btn"
+              id="afterComputerBtn"
+              style="font-size: 1.2rem; padding: 12px 30px"
+            >
+              🚀 ПЕРЕЙТИ К ЗНАКОМСТВУ
+            </button>
+          </div>
+          <div class="footer-panic">
+            💻 СИСТЕМА ЗАГРУЖЕНА <span class="blink">●</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 1: ЗНАКОМСТВО ===== -->
+    <section id="intro" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>⚠️ СИСТЕМА СЛОМАНА</span>
+            <span class="blink">>> ПОЗНАКОМЬСЯ С КОМАНДОЙ <<</span>
+            <span>СТЕК: ПЕРЕПОЛНЕН</span>
+          </div>
+          <div id="characterZone" class="avatar-container">
+            <div style="color: #ff6680; text-align: center; width: 100%">
+              ⚡ [ПРИЗОВИ ПЕРСОНАЖЕЙ] ⚡
+            </div>
+          </div>
+          <div class="window">
+            <div class="window-title">🔥 ПРИЗЫВ ГЕРОЕВ</div>
+            <div class="window-content">
+              <div style="display: flex; gap: 12px; flex-wrap: wrap">
+                <button class="retro-btn danger-btn" id="summonTorchBtn">
+                  🐱 ТОРЧ КОТЭ 🔥
+                </button>
+                <button class="retro-btn" id="summonPopkeshBtn">
+                  🦜 ПОПКЕШ
+                </button>
+                <button class="retro-btn" id="summonBothBtn">
+                  ⚡ ВСЯ КОМАНДА
+                </button>
+              </div>
+              <div class="dialog-log" id="dialogLog">
+                > Нажми на кнопку, чтобы призвать героев!
+              </div>
+            </div>
+          </div>
+          <div style="text-align: center; margin-top: 15px">
+            <button
+              class="retro-btn danger-btn"
+              id="goToComicBtn"
+              style="font-size: 1.2rem; padding: 12px 30px"
+            >
+              🎬 СМОТРЕТЬ КОМИКС
+            </button>
+          </div>
+          <div class="footer-panic">
+            ⚡ СИСТЕМА ГОТОВА <span class="blink">●</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 1.5: АНИМИРОВАННЫЙ КОМИКС ===== -->
+    <section id="comicScene" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>📖 КОМИКС</span>
+            <span class="blink">>> ИСТОРИЯ НАЧИНАЕТСЯ <<</span>
+            <span>ГЛАВА 1</span>
+          </div>
+          <div class="window">
+            <div class="window-title">🎬 АНИМИРОВАННЫЙ КОМИКС</div>
+            <div
+              class="window-content"
+              style="padding: 20px; background: #0a0a1a"
+            >
+              <!-- КОМИКС КОНТЕЙНЕР -->
+              <div class="comic-container" id="comicContainer">
+                <!-- Панель 1 -->
+                <div class="comic-panel active" data-panel="0">
+                  <div class="comic-bg">
+                    <div class="comic-scene">
+                      <div class="comic-characters">
+                        <div class="character-sprite torch-sprite">🐱</div>
+                        <div class="character-sprite popkesh-sprite">🦜</div>
+                      </div>
+                      <div class="comic-text">
+                        <div class="comic-title">🌅 УТРО В КОМНАТЕ</div>
+                        <div class="comic-dialog torch-dialog">
+                          🐱 ТОРЧ: "Я ВСЁ ПОЧИНЮ, НЕ ПАРЬСЯ!"
+                        </div>
+                        <div class="comic-dialog popkesh-dialog">
+                          🦜 ПОПКЕШ: "// Только ничего не трогай."
+                        </div>
+                        <div class="comic-sub">Хозяева ушли за кофе...</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Панель 2 -->
+                <div class="comic-panel" data-panel="1">
+                  <div
+                    class="comic-bg"
+                    style="
+                      background: radial-gradient(
+                        ellipse at center,
+                        #1a0a0a,
+                        #0a0a1a
+                      );
+                    "
+                  >
+                    <div class="comic-scene">
+                      <div class="comic-characters">
+                        <div
+                          class="character-sprite torch-sprite"
+                          style="animation: torchAngry 0.5s infinite alternate"
+                        >
+                          🐱
+                        </div>
+                        <div
+                          class="character-sprite popkesh-sprite"
+                          style="animation: popkeshSigh 1s infinite"
+                        >
+                          🦜
+                        </div>
+                      </div>
+                      <div class="comic-text">
+                        <div class="comic-title" style="color: #ff3366">
+                          💥 ПРОЕКТ СЛОМАН!
+                        </div>
+                        <div class="comic-error">
+                          ❌ ERROR 404 — ФАЙЛ НЕ НАЙДЕН
+                        </div>
+                        <div class="comic-dialog popkesh-dialog">
+                          🦜 ПОПКЕШ: "// Ты опять нажал Delete All..."
+                        </div>
+                        <div class="comic-dialog torch-dialog">
+                          🐱 ТОРЧ: "ЭТО НЕ БАГ, ЭТО ФИЧА!"
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Панель 3 -->
+                <div class="comic-panel" data-panel="2">
+                  <div
+                    class="comic-bg"
+                    style="
+                      background: radial-gradient(
+                        ellipse at center,
+                        #0a1a2a,
+                        #0a0a1a
+                      );
+                    "
+                  >
+                    <div class="comic-scene">
+                      <div class="comic-characters">
+                        <div
+                          class="character-sprite torch-sprite"
+                          style="animation: torchJump 1s infinite"
+                        >
+                          🐱
+                        </div>
+                        <div
+                          class="character-sprite popkesh-sprite"
+                          style="animation: popkeshThink 1.5s infinite"
+                        >
+                          🦜
+                        </div>
+                      </div>
+                      <div class="comic-text">
+                        <div class="comic-title" style="color: #88ff99">
+                          🔑 НАЙДИ 4 КЛЮЧА!
+                        </div>
+                        <div class="comic-grid">
+                          <span>🐠 Аквариум</span>
+                          <span>📚 Книги</span>
+                          <span>🔥 Лампа</span>
+                          <span>🥁 Драм-машина</span>
+                        </div>
+                        <div class="comic-dialog torch-dialog">
+                          💡 Только вместе они спасут проект!
+                        </div>
+                        <div class="comic-dialog popkesh-dialog">
+                          🦜 ПОПКЕШ: "// И не нажимай на пробел."
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Панель 4 -->
+                <div class="comic-panel" data-panel="3">
+                  <div
+                    class="comic-bg"
+                    style="
+                      background: radial-gradient(
+                        ellipse at center,
+                        #1a0a2a,
+                        #0a0a1a
+                      );
+                    "
+                  >
+                    <div class="comic-scene">
+                      <div class="comic-characters">
+                        <div
+                          class="character-sprite torch-sprite"
+                          style="animation: torchHappy 0.8s infinite"
+                        >
+                          🐱
+                        </div>
+                        <div
+                          class="character-sprite popkesh-sprite"
+                          style="animation: popkeshHappy 1s infinite"
+                        >
+                          🦜
+                        </div>
+                      </div>
+                      <div class="comic-text">
+                        <div class="comic-title" style="color: #ff8844">
+                          🚀 ВПЕРЁД, КОМАНДА!
+                        </div>
+                        <div class="comic-dialog torch-dialog">
+                          🐱 ТОРЧ: "ПОШЛИ ИСКАТЬ КЛЮЧИ!"
+                        </div>
+                        <div class="comic-dialog popkesh-dialog">
+                          🦜 ПОПКЕШ: "// Надеюсь, ты знаешь, что делаешь."
+                        </div>
+                        <div class="comic-sub">
+                          🐱 Торч и 🦜 Попкеш ждут тебя в комнате!
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ===== УПРАВЛЕНИЕ — ТЕПЕРЬ ПОД КОМИКСОМ ===== -->
+              <div class="comic-controls">
+                <!-- ТОЧКИ НАВИГАЦИИ -->
+                <div class="comic-dots">
+                  <span class="dot active" data-index="0"></span>
+                  <span class="dot" data-index="1"></span>
+                  <span class="dot" data-index="2"></span>
+                  <span class="dot" data-index="3"></span>
+                </div>
+                <!-- КНОПКИ НАЗАД/ВПЕРЁД -->
+                <div class="comic-buttons">
+                  <button class="retro-btn" id="prevPanelBtn">◀ НАЗАД</button>
+                  <button class="retro-btn danger-btn" id="nextPanelBtn">
+                    ВПЕРЁД ▶
+                  </button>
+                </div>
+                <!-- МИГАЮЩАЯ КНОПКА "В КОМНАТУ" -->
+                <div style="margin-top: 15px">
+                  <button
+                    class="retro-btn danger-btn pulse-btn"
+                    id="enterRoomFromComicBtn"
+                    style="
+                      font-size: 1.3rem;
+                      padding: 14px 40px;
+                      animation: pulseButton 1.5s ease-in-out infinite;
+                      border-color: #ff88aa;
+                      box-shadow: 0 0 30px rgba(255, 136, 170, 0.4);
+                    "
+                  >
+                    🏠 В КОМНАТУ
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-panic">
+            📖 КЛИКАЙ ПО КНОПКАМ — СМОТРИ ИСТОРИЮ <span class="blink">●</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== СЦЕНА 2: КОМНАТА ===== -->
+    <section id="room" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span id="timeDisplay">🌅 УТРО</span>
+            <span class="blink">>> ИЩИ 4 КЛЮЧА <<</span>
+            <span id="keyCounter">🔑 КЛЮЧИ: 0/4</span>
+          </div>
+          <div class="window">
+            <div class="window-title">🖥️ КОМНАТА ХОЗЯЕВ</div>
+            <div class="window-content" style="position: relative">
+              <canvas
+                id="roomCanvas"
+                width="640"
+                height="480"
+                style="
+                  width: 100%;
+                  max-width: 640px;
+                  image-rendering: pixelated;
+                  border: 2px solid #ff3366;
+                  display: block;
+                "
+              ></canvas>
+              <div
+                id="miniGameContainer"
+                style="
+                  display: none;
+                  margin-top: 12px;
+                  padding: 12px;
+                  background: #0a0410;
+                  border: 1px solid #ff88aa;
+                "
+              >
+                <div id="miniGameContent"></div>
+              </div>
+              <div class="hotspots-info">
+                🐠 аквариум | 📚 книги | 🔥 лаволамп | ☕ кружка | 💻 ноутбук |
+                🥁 драм-машина | 🧊 секрет
+              </div>
+              <div id="roomDialog" class="dialog-log">
+                > Найди 4 ключа в комнате!
+              </div>
+              <button
+                id="startAdventureBtn"
+                class="retro-btn danger-btn pulse-portal-btn"
+                style="
+                  margin-top: 12px;
+                  display: none;
+                  font-size: 1.2rem;
+                  padding: 12px 28px;
+                "
+              >
+                🚀 ПОРТАЛ В КИБЕР-МИР
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="mugPopup"
+            style="
+              display: none;
+              position: fixed;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              background: rgba(0, 0, 0, 0.85);
+              z-index: 1000;
+              justify-content: center;
+              align-items: center;
+              backdrop-filter: blur(8px);
+            "
+          >
+            <div
+              style="
+                background: #0a0410;
+                border: 3px solid #ff88aa;
+                border-radius: 20px;
+                padding: 30px;
+                max-width: 600px;
+                width: 90%;
+                text-align: center;
+                box-shadow: 0 0 60px rgba(255, 136, 170, 0.3);
+                position: relative;
+              "
+            >
+              <button
+                id="closeMugPopup"
+                style="
+                  position: absolute;
+                  top: 10px;
+                  right: 15px;
+                  background: none;
+                  border: none;
+                  color: #ff88aa;
+                  font-size: 2rem;
+                  cursor: pointer;
+                "
+              >
+                ✕
+              </button>
+              <h2 style="color: #ff88aa; margin-bottom: 15px">
+                ☕ КРУЖКА ХОЗЯЕВ
+              </h2>
+              <div
+                id="mugImageContainer"
+                style="
+                  margin: 10px auto;
+                  border: 2px solid #ff3366;
+                  border-radius: 10px;
+                  overflow: hidden;
+                  min-height: 200px;
+                  background: #0a0410;
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                "
+              >
+                <img
+                  id="mugImage"
+                  src="./img/Без имени-1.png"
+                  alt="Кружка"
+                  style="max-width: 100%; max-height: 400px; display: block"
+                />
+              </div>
+              <p style="color: #88ff99; margin-top: 15px; font-style: italic">
+                "Пожалуйста, не совершай самоубийство, живи ради графина"
+              </p>
+              <button
+                class="retro-btn danger-btn"
+                id="closeMugPopupBtn"
+                style="margin-top: 15px"
+              >
+                ✕ ЗАКРЫТЬ
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="characterSpeech"
+            class="character-speech hidden"
+            style="
+              position: fixed;
+              bottom: 100px;
+              left: 50%;
+              transform: translateX(-50%);
+              background: #0a0410;
+              border: 2px solid #ff88aa;
+              padding: 15px 25px;
+              border-radius: 15px;
+              color: #fff;
+              font-size: 1.2rem;
+              max-width: 500px;
+              text-align: center;
+              z-index: 200;
+              box-shadow: 0 0 30px rgba(255, 136, 170, 0.3);
+            "
+          >
+            💬 <span id="speechText">Привет!</span>
+          </div>
+
+          <div class="footer-panic">
+            🔥 КЛИКАЙ ПО ПРЕДМЕТАМ <span class="blink">●</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 3: АКВАРИУМ ===== -->
+    <section id="aquariumGame" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>🐠 АКВАРИУМ</span>
+            <span class="blink">>> ПОКОРМИ РЫБОК <<</span>
+            <span id="aquariumKeyStatus">🔑 КЛЮЧ: НЕ НАЙДЕН</span>
+          </div>
+          <div class="window">
+            <div class="window-title">🐟 АКВАРИУМ ХОЗЯЕВ</div>
+            <div class="window-content" style="padding: 0; background: #0a0a1a">
+              <div class="lamp-container" style="padding: 20px; gap: 15px">
+                <div class="lamp" id="lamp">
+                  <div class="lamp-top">
+                    <button class="power-btn" id="powerBtn">⏻</button>
+                  </div>
+                  <div class="glass" id="glass">
+                    <div class="water"></div>
+                    <div id="fish-container"></div>
+                    <div class="bubbles" id="bubbles"></div>
+                    <div class="bottom" id="aquariumBottom">
+                      <span class="decoration">🪸</span
+                      ><span class="decoration">🌿</span
+                      ><span class="decoration">🪸</span>
+                      <span class="decoration">🌿</span
+                      ><span class="decoration">🪸</span
+                      ><span class="decoration">🌿</span>
+                    </div>
+                    <div class="glow"></div>
+                    <div class="glow-2"></div>
+                    <div class="light-beam"></div>
+                  </div>
+                  <div class="bulb"></div>
+                </div>
+                <div class="control-panel">
+                  <div class="panel-title">🎮 Управление аквариумом</div>
+                  <div class="control-row">
+                    <button class="ctrl-btn" id="addFishBtn">
+                      🐠 Добавить рыбку
+                    </button>
+                    <button class="ctrl-btn" id="resetBtn">🔄 Сброс</button>
+                  </div>
+                  <div class="control-row" style="margin-top: 10px">
+                    <button
+                      class="ctrl-btn danger-btn"
+                      id="feedFishBtn"
+                      style="
+                        font-size: 1.2rem;
+                        padding: 15px 20px;
+                        background: #ff8844;
+                        border-color: #ff4400;
+                      "
+                    >
+                      🍤 ПОКОРМИТЬ РЫБОК
+                    </button>
+                  </div>
+                  <div class="control-row">
+                    <button
+                      class="ctrl-btn"
+                      id="backToRoomBtn"
+                      style="border-color: #ff88aa; color: #ff88aa"
+                    >
+                      🔙 НАЗАД В КОМНАТУ
+                    </button>
+                  </div>
+                  <div class="stats">
+                    <span>🐟 <span id="fishCount">0</span></span>
+                    <span>🍤 <span id="feedCount">0</span></span>
+                    <span>🏆 <span id="achievementDisplay">0</span></span>
+                  </div>
+                  <div
+                    id="aquariumDialog"
+                    style="
+                      margin-top: 10px;
+                      text-align: center;
+                      color: #88ff99;
+                      font-size: 0.9rem;
+                      border-top: 1px solid rgba(255, 255, 255, 0.05);
+                      padding-top: 10px;
+                    "
+                  >
+                    🐠 Нажми кнопку, чтобы покормить рыбок!
+                  </div>
+                </div>
+                <div
+                  id="aquariumKeyFound"
+                  style="
+                    display: none;
+                    text-align: center;
+                    padding: 12px;
+                    background: #0a0410;
+                    border: 2px solid #88ff99;
+                    border-radius: 10px;
+                    color: #88ff99;
+                    font-weight: bold;
+                    font-size: 1.2rem;
+                  "
+                >
+                  ✅ КЛЮЧ НАЙДЕН: { K0D_
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-panic">
+            🐠 НАЖМИ "ПОКОРМИТЬ РЫБОК" — ПОЛУЧИ КЛЮЧ
+            <span class="blink">●</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 4: УРОВЕНЬ 1 ===== -->
+    <section id="cyber1" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>🌐 КИБЕР-ПОРТАЛ</span>
+            <span class="blink">>> УРОВЕНЬ 1 <<</span>
+            <span id="bugCounter">МОНСТРЫ: 0/5</span>
+          </div>
+          <div class="window">
+            <div class="window-title">⚔️ БИТВА С МОНСТРАМИ</div>
+            <div class="window-content">
+              <canvas
+                id="cyberCanvas1"
+                width="640"
+                height="360"
+                style="
+                  width: 100%;
+                  max-width: 640px;
+                  image-rendering: pixelated;
+                  border: 2px solid #ff3366;
+                "
+              ></canvas>
+              <div id="cyber1Status" class="dialog-log">
+                > Уничтожь 5 монстров!
+              </div>
+              <button
+                id="cyber1NextBtn"
+                class="retro-btn"
+                style="margin-top: 12px; display: none"
+              >
+                ➡️ УРОВЕНЬ 2
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 5: УРОВЕНЬ 2 ===== -->
+    <section id="cyber2" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>🌐 КИБЕР-ПОРТАЛ</span>
+            <span class="blink">>> УРОВЕНЬ 2 <<</span>
+            <span>СИНТАКСИС</span>
+          </div>
+          <div class="window">
+            <div class="window-title">🕷️ СКОБОЧНЫЙ ЛАБИРИНТ</div>
+            <div class="window-content">
+              <canvas
+                id="cyberCanvas2"
+                width="640"
+                height="360"
+                style="
+                  width: 100%;
+                  max-width: 640px;
+                  image-rendering: pixelated;
+                  border: 2px solid #ff3366;
+                "
+              ></canvas>
+              <div id="cyber2Status" class="dialog-log">> Собери: { ( ) }</div>
+              <div style="margin-top: 10px">
+                <button class="retro-btn bracket-btn" data-bracket="{">
+                  {
+                </button>
+                <button class="retro-btn bracket-btn" data-bracket="}">
+                  }
+                </button>
+                <button class="retro-btn bracket-btn" data-bracket="(">
+                  (
+                </button>
+                <button class="retro-btn bracket-btn" data-bracket=")">
+                  )
+                </button>
+                <button class="retro-btn" id="bracketSubmitBtn">
+                  ✅ ПРОВЕРИТЬ
+                </button>
+                <button class="retro-btn" id="bracketResetBtn">🔄 СБРОС</button>
+                <span
+                  id="bracketResult"
+                  style="color: #ff6680; margin-left: 12px"
+                ></span>
+              </div>
+              <button
+                id="cyber2NextBtn"
+                class="retro-btn"
+                style="margin-top: 12px; display: none"
+              >
+                ➡️ УРОВЕНЬ 3
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 6: УРОВЕНЬ 3 (БОСС) ===== -->
+    <section id="cyber3" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>🌐 КИБЕР-ПОРТАЛ</span>
+            <span class="blink">>> УРОВЕНЬ 3 <<</span>
+            <span id="bossHPDisplay">HP: 100</span>
+          </div>
+          <div class="window">
+            <div class="window-title">👾 БАГ-КОРОЛЬ</div>
+            <div class="window-content">
+              <canvas
+                id="cyberCanvas3"
+                width="640"
+                height="360"
+                style="
+                  width: 100%;
+                  max-width: 640px;
+                  image-rendering: pixelated;
+                  border: 2px solid #ff3366;
+                "
+              ></canvas>
+              <div id="cyber3Status" class="dialog-log">> Бей босса!</div>
+              <button
+                id="cyber3NextBtn"
+                class="retro-btn danger-btn"
+                style="margin-top: 12px; display: none"
+              >
+                🎉 ПОБЕДА!
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== СЦЕНА 7: ФИНАЛ ===== -->
+    <section id="final" class="comic-section hidden">
+      <div class="crt">
+        <div class="ide-desktop">
+          <div class="status-bar">
+            <span>🎉 ПОБЕДА</span>
+            <span class="blink">>> САЙТ-ОТКРЫТКА <<</span>
+            <span>ГОТОВ</span>
+          </div>
+          <div class="window">
+            <div class="window-title">🎂 С ДНЁМ РОЖДЕНИЯ!</div>
+            <div class="window-content" style="text-align: center">
+              <!-- ПОЗДРАВЛЕНИЕ -->
+              <div
+                style="
+                  padding: 20px;
+                  background: #0a0410;
+                  border: 2px solid #ff88aa;
+                  margin-bottom: 20px;
+                "
+              >
+                <h1 id="finalTitle" style="color: #ff88aa">
+                  🌟 С ДНЁМ РОЖДЕНИЯ! 🌟
+                </h1>
+                <p id="finalMessage" style="color: #88ff99; font-size: 18px">
+                  От команды, которая умеет любить ❤️
+                </p>
+
+                <!-- Персонажи -->
+                <div
+                  style="
+                    display: flex;
+                    justify-content: center;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                    margin: 20px 0;
+                    padding: 15px;
+                    background: #0a0410;
+                    border-radius: 15px;
+                    border: 1px solid #ff6680;
+                  "
+                >
+                  <div
+                    style="
+                      text-align: center;
+                      padding: 15px;
+                      background: #1a0a0a;
+                      border-radius: 12px;
+                      border: 1px solid #ff8844;
+                      min-width: 120px;
+                    "
+                  >
+                    <div style="font-size: 3rem">🐱</div>
+                    <div
+                      style="color: #ff8844; font-weight: bold; margin-top: 5px"
+                    >
+                      ТОРЧ КОТЭ
+                    </div>
+                    <div
+                      id="torchFinalMessage"
+                      style="color: #ffaa88; font-size: 0.9rem; margin-top: 5px"
+                    >
+                      🔥 С ДНЁМ РОЖДЕНИЯ! ТЫ ЛУЧШАЯ!
+                    </div>
+                  </div>
+                  <div
+                    style="
+                      text-align: center;
+                      padding: 15px;
+                      background: #0a1a2a;
+                      border-radius: 12px;
+                      border: 1px solid #88aaff;
+                      min-width: 120px;
+                    "
+                  >
+                    <div style="font-size: 3rem">🦜</div>
+                    <div
+                      style="color: #88aaff; font-weight: bold; margin-top: 5px"
+                    >
+                      ПОПКЕШ
+                    </div>
+                    <div
+                      id="popkeshFinalMessage"
+                      style="color: #88ccff; font-size: 0.9rem; margin-top: 5px"
+                    >
+                      🦜 // С днём рождения! Ты — лучший код в моей жизни.
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Git commit -->
+                <div
+                  style="
+                    background: #000;
+                    padding: 10px;
+                    border: 1px solid #ff3366;
+                    margin: 15px 0;
+                  "
+                >
+                  <pre
+                    style="
+                      color: #4afc78;
+                      font-family: monospace;
+                      text-align: left;
+                    "
+                  >
+> git commit -m "Спасли мир"
+> Дедлайн спасён! 🎉
+                                </pre
+                  >
+                </div>
+
+                <!-- Поле для пожелания -->
+                <div style="margin-top: 15px">
+                  <p style="color: #ffaa88">✏️ Напиши своё пожелание:</p>
+                  <textarea
+                    id="wishInput"
+                    placeholder="Напиши что-то приятное..."
+                    style="
+                      width: 80%;
+                      padding: 10px;
+                      background: #0a0410;
+                      border: 2px solid #ff3366;
+                      color: #fff;
+                      border-radius: 8px;
+                      resize: vertical;
+                      min-height: 60px;
+                      font-family: inherit;
+                    "
+                  ></textarea>
+                  <button
+                    class="retro-btn"
+                    id="saveWishBtn"
+                    style="margin-top: 10px"
+                  >
+                    💾 СОХРАНИТЬ ПОЖЕЛАНИЕ
+                  </button>
+                  <div
+                    id="wishDisplay"
+                    style="
+                      margin-top: 10px;
+                      color: #88ff99;
+                      font-style: italic;
+                      border-top: 1px dashed #ff6680;
+                      padding-top: 10px;
+                    "
+                  ></div>
+                </div>
+              </div>
+
+              <!-- ПЛЕЙЛИСТ -->
+              <div class="music-player">
+                <h3 style="color: #ff88aa">🎵 ПЛЕЙЛИСТ</h3>
+                <div
+                  style="
+                    background: #111;
+                    padding: 12px;
+                    border: 1px solid #ff3366;
+                  "
+                >
+                  <p style="color: #88ff99">
+                    ▶️ "Код и кофе" — саундтрек приключения
+                  </p>
+                  <p style="color: #88ff99">
+                    ▶️ "Stack Overflow Blues" — грустная, но счастливая
+                  </p>
+                  <p style="color: #88ff99">
+                    ▶️ "Торч котэ рок" — огненный трек 🔥
+                  </p>
+                  <audio
+                    controls
+                    style="
+                      width: 100%;
+                      margin-top: 10px;
+                      background: #000;
+                      border: 1px solid #ff3366;
+                    "
+                  >
+                    <source src="./music/silence.wav" type="audio/wav" />
+                  </audio>
+                </div>
+                <p style="color: #aaa; font-size: 12px; margin-top: 8px">
+                  🎧 Музыка отключена в демо-версии
+                </p>
+              </div>
+
+              <!-- ===== БОНУСЫ / ПРИКОЛЮШКИ ===== -->
+              <div
+                class="bonus-section"
+                style="
+                  margin-top: 25px;
+                  padding: 20px;
+                  background: #0a0410;
+                  border: 2px solid #ff88aa;
+                  border-radius: 15px;
+                  animation: bonusAppear 0.8s cubic-bezier(0.34, 1.56, 0.64, 1)
+                    forwards;
+                  opacity: 0;
+                  transform: translateY(20px);
+                "
+              >
+                <h3
+                  style="
+                    color: #ff88aa;
+                    margin-bottom: 15px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    gap: 10px;
+                  "
+                >
+                  🎁 ПРИКОЛЮШКИ
+                </h3>
+
+                <p
+                  style="color: #88ff99; font-size: 0.9rem; margin-bottom: 15px"
+                >
+                  🎉 Скачай бонусы к игре! Здесь собраны самые крутые
+                  приколюшки, мемы и подарки.
+                </p>
+
+                <div
+                  style="
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 15px;
+                    justify-content: center;
+                  "
+                >
+                  <a
+                    href="https://drive.google.com/drive/folders/1SL6BgP4fc92V0-p8IzjthlavmmP3CYLC"
+                    target="_blank"
+                    style="text-decoration: none"
+                  >
+                    <button
+                      class="retro-btn danger-btn"
+                      style="
+                        font-size: 1.1rem;
+                        padding: 14px 30px;
+                        display: flex;
+                        align-items: center;
+                        gap: 12px;
+                        border-color: #ff88aa;
+                        background: #ff3366;
+                        color: #fff;
+                        border-radius: 12px;
+                        transition: all 0.3s ease;
+                      "
+                    >
+                      🎮 СКАЧАТЬ ПРИКОЛЮШКИ
+                    </button>
+                  </a>
+                </div>
+
+                <div
+                  style="
+                    margin-top: 15px;
+                    padding: 12px;
+                    background: #000;
+                    border: 1px dashed #ff6680;
+                    border-radius: 8px;
+                  "
+                >
+                  <p style="color: #ffaa88; font-size: 0.85rem; margin: 0">
+                    💡 <span style="color: #88ff99">Подсказка:</span> Если
+                    ссылка не открывается — напиши мне, я добавлю новую! ❤️
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-panic">❤️ СДЕЛАНО С ЛЮБОВЬЮ ❤️</div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/JavaScript.js"></script>
+  </body>
+</html>

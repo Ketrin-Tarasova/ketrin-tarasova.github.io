@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>СИБАМ: ПУТЬ ДОМОЙ | Слава</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- ЭФФЕКТЫ ЭКРАНА -->
+    <div class="crt-overlay"></div>
+    <div class="scanlines"></div>
+    <div class="glitch-overlay" id="glitchOverlay"></div>
+
+    <!-- 1. СЕКЦИЯ ПРИВЕТСТВИЯ -->
+    <header class="hero" id="intro-section">
+      <div class="hero-content">
+        <div class="logo-box">
+          <h1 class="glitch" data-text="СЛАВА">СЛАВА</h1>
+          <div class="subtitle">[ ЛУЧШИЙ РАБОТНИК МЕСЯЦА // СИБАМ ]</div>
+        </div>
+
+        <div class="welcome-terminal">
+          <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="terminal-title">sibam_terminal.exe --home</span>
+          </div>
+          <div class="terminal-body">
+            <p class="system-msg">
+              > СИСТЕМА: ЗВУКОИЗОЛЯЦИЯ УСПЕШНО ЗАВЕРШЕНА.
+            </p>
+            <p class="system-msg">> СТАТУС: РАБОЧИЙ ДЕНЬ ЗАКОНЧЕН.</p>
+            <p class="system-msg highlight">> ВХОДЯЩЕЕ УВЕДОМЛЕНИЕ...</p>
+
+            <div class="messenger-popup">
+              <div class="messenger-header">
+                <div class="avatar-circle">
+                  <span class="avatar-text">К</span>
+                </div>
+                <div class="messenger-info">
+                  <div class="messenger-name">Кет</div>
+                  <div class="messenger-status">в сети</div>
+                </div>
+                <div class="messenger-close">✕</div>
+              </div>
+              <div class="messenger-body">
+                <div class="msg-bubble incoming">
+                  <p>Слава, рабочий день закончился, или домой уже...</p>
+                  <p>У тебя же ДР, вернись домой пораньше! 🎂</p>
+                  <span class="msg-time">Только что</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="playerName">Подтверди личность (введи имя):</label>
+              <input
+                type="text"
+                id="playerName"
+                placeholder="Введи имя Слава..."
+                maxlength="20"
+                autocomplete="new-password"
+              />
+            </div>
+            <button class="btn btn-main" id="startBtn">🛹 НАЧАТЬ ПУТЬ</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. СЕКЦИЯ ПРЕДЫСТОРИИ -->
+    <section id="story-section" class="story-section" style="display: none">
+      <div class="story-container">
+        <div class="story-image-wrapper">
+          <div class="story-image-placeholder">
+            <span class="small-text"
+              ><img src="./img/slava_2.PNG" alt=""
+            /></span>
+          </div>
+          <div class="story-scanline"></div>
+        </div>
+        <div class="story-text-box">
+          <p>
+            Слава с облегчением закрыл последнюю смету. Рабочий день в компании
+            «СИБАМ», красноярском фронте звукоизоляции, был суров.
+          </p>
+          <p>
+            Его мозг гудел от расчётов толщины акустических панелей и
+            коэффициентов поглощения шума.
+          </p>
+          <p class="highlight-text">
+            Сегодня его ждала лучшая терапия — день рождения в кругу друзей, где
+            единственными допустимыми децибелами должны быть смех и звон
+            бокалов.
+          </p>
+          <button class="btn btn-main" id="continueToGameBtn">
+            🛹 ПОЕХАЛИ ДОМОЙ
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. СЕКЦИЯ ИГРЫ (ПИКСЕЛЬНЫЙ РЕДАКТОР) -->
+    <section id="game-section" class="pixel-section" style="display: none">
+      <div class="pixel-container">
+        <h2 class="section-title">[ ЭТАП 1: РАСКРАСЬ СЛАВУ ]</h2>
+        <p style="color: #888; margin-bottom: 10px">
+          Выбери правильные цвета и закрась все пиксели!
+        </p>
+
+        <div class="progress-container">
+          <div class="progress-bar" id="progressBar"></div>
+          <span class="progress-text" id="progressText">0%</span>
+        </div>
+
+        <div class="pixel-workspace">
+          <div class="canvas-wrapper">
+            <canvas id="pixelCanvas" width="512" height="512"></canvas>
+          </div>
+
+          <div class="pixel-tools">
+            <h3>ПАЛИТРА</h3>
+            <div class="palette-grid" id="paletteGrid"></div>
+            <h3>ИНСТРУМЕНТЫ</h3>
+            <button class="btn btn-tool active" id="toolBrush">🖌️ КИСТЬ</button>
+            <button class="btn btn-tool" id="toolEraser">🧽 ЛАСТИК</button>
+            <button
+              class="btn"
+              id="hintBtn"
+              style="margin-top: 10px; border-color: #ff00ff; color: #ff00ff"
+            >
+              👁 ПОДСКАЗКА
+            </button>
+            <button class="btn" id="clearArtBtn" style="margin-top: 10px">
+              ОЧИСТИТЬ
+            </button>
+            <button
+              class="btn"
+              id="devSkipBtn"
+              style="
+                margin-top: 20px;
+                border-color: #ff8800;
+                color: #ff8800;
+                font-size: 0.9rem;
+              "
+            >
+              ⚡ ПУТЬ РАЗРАБОТЧИКА
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. СЕКЦИЯ С ГОРОДОМ (ИГРА) -->
+    <section
+      id="city-section"
+      style="
+        display: none;
+        padding: 20px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      "
+    >
+      <div class="city-container">
+        <canvas id="cityCanvas" width="800" height="400"></canvas>
+        <div class="game-hud">
+          <div id="livesDisplay" class="hud-lives">❤️❤️❤️❤️❤️❤️❤️❤️❤️</div>
+          <div id="scoreDisplay" class="hud-score">ВРАГИ: 0 / 100</div>
+          <div id="powerupDisplay" class="hud-powerup"></div>
+        </div>
+      </div>
+
+      <div class="city-ui">
+        <div class="hint-text" id="jumpHint">ПРОБЕЛ - ПРЫЖОК</div>
+        <div style="display: flex; gap: 10px; pointer-events: auto">
+          <button
+            class="btn btn-small"
+            id="devSkipCityBtn"
+            style="border-color: #ff8800; color: #ff8800"
+          >
+            ⚡ ПРОПУСТИТЬ (DEV)
+          </button>
+          <button class="btn btn-small" id="stopRideBtn">СТОП</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ФИНАЛЬНАЯ СЕКЦИЯ (STACK OVERFLOW) -->
+    <section
+      id="final-section"
+      class="stackoverflow-section"
+      style="display: none"
+    >
+      <div class="so-container">
+        <div class="so-header">
+          <h1 class="so-title">⭐ С ДНЁМ РОЖДЕНИЯ, СЛАВА! ⭐</h1>
+          <p class="so-subtitle">От команды, которая умеет любить ❤️</p>
+        </div>
+        <div style="text-align: center; margin-bottom: 30px">
+          <canvas
+            id="friendsCanvas"
+            width="800"
+            height="400"
+            style="
+              max-width: 100%;
+              height: auto;
+              border: 4px solid var(--neon-cyan);
+              box-shadow: 10px 10px 0 var(--neon-blue);
+              background: #050a0f;
+              image-rendering: pixelated;
+            "
+          ></canvas>
+        </div>
+
+        <!-- ТЕРМИНАЛ С ИНТЕРАКТИВНОЙ ПОДСКАЗКОЙ ПАРОЛЯ -->
+        <div class="so-terminal">
+          <p class="so-term-line">> git commit -m "Газировки собраны"</p>
+          <p class="so-term-line">> Баги уничтожены. Путь домой открыт!</p>
+          <p class="so-term-line" style="margin-top: 15px">
+            > system_access:
+            <span
+              id="devHintToggle"
+              style="
+                cursor: pointer;
+                color: #ff00ff;
+                text-decoration: underline;
+                text-shadow: 0 0 5px #ff00ff;
+              "
+            >
+              [ЗАПРОСИТЬ ПАРОЛЬ РАЗРАБОТЧИКА]
+            </span>
+          </p>
+          <p
+            id="devHintText"
+            class="so-term-line"
+            style="display: none; color: var(--neon-green); margin-top: 5px"
+          >
+            > PASSWORD: qwerqwer1234
+          </p>
+        </div>
+
+        <div class="so-wish-form">
+          <p class="so-label">✏️ Напиши своё пожелание:</p>
+          <form id="congratsForm">
+            <textarea
+              name="message"
+              placeholder="Напиши что-то приятное..."
+              rows="3"
+              required
+            ></textarea>
+            <input type="hidden" name="name" value="Друг" />
+            <input type="hidden" name="phone" value="none" />
+            <button type="submit" class="btn btn-wish">
+              [ 📩 СОХРАНИТЬ И ОТПРАВИТЬ ]
+            </button>
+          </form>
+          <div id="formResult" class="form-result"></div>
+        </div>
+
+        <!-- ПЛЕЙЛИСТ -->
+        <div class="so-playlist">
+          <p class="so-playlist-title">🎵 ПЛЕЙЛИСТ</p>
+          <div class="so-track">
+            <span>🥤 "Красная газировка (Овердрайв)"</span
+            ><span class="so-duration">3:42</span>
+          </div>
+          <div class="so-track">
+            <span>🔫 "Синяя бутылка: Пули в баги"</span
+            ><span class="so-duration">4:15</span>
+          </div>
+          <div class="so-track">
+            <span>🏠 "Путь домой на самокате"</span
+            ><span class="so-duration">2:58</span>
+          </div>
+          <div class="so-audio-player">
+            <audio controls>
+              <source src="music/silence.wav" type="audio/wav" />
+              Твой браузер не поддерживает аудио.
+            </audio>
+          </div>
+          <p class="so-hint">Музыка отключена в демо-версии</p>
+        </div>
+
+        <div class="so-merch">
+          <p class="so-merch-title">🎁 ПРИКОЛЮШКИ</p>
+          <p>
+            🔗 Скачай бонусы к игре! Здесь собраны самые крутые приколюшки, мемы
+            и подарки.
+          </p>
+          <a
+            href="https://drive.google.com/"
+            target="_blank"
+            class="btn btn-merch"
+            >[ 🚀 СКАЧАТЬ ПРИКОЛЮШКИ ]</a
+          >
+          <p class="so-hint">
+            Если ссылка не открывается — напиши мне, я добавлю новую! ❤️
+          </p>
+        </div>
+
+        <div class="so-footer">
+          <div style="margin-bottom: 20px">❤️ СДЕЛАНО С ЛЮБОВЬЮ ❤️</div>
+          <div
+            style="
+              display: flex;
+              gap: 15px;
+              justify-content: center;
+              flex-wrap: wrap;
+            "
+          >
+            <button class="btn btn-small" id="startCityBtn">
+              [ 🛹 ПОЕХАЛИ ПО ГОРОДУ ]
+            </button>
+            <button
+              class="btn btn-small"
+              id="secretModeBtnFinal"
+              style="border-color: #ff00ff; color: #ff00ff; display: none"
+            >
+              [ 🔒 СЕКРЕТНЫЙ РЕЖИМ (DEV) ]
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. СЕКЦИЯ ВВОДА ПАРОЛЯ -->
+    <section
+      id="secret-code-section"
+      class="pixel-section"
+      style="display: none; padding: 20px"
+    >
+      <div class="pixel-container" style="text-align: center">
+        <h2 class="section-title">[ СЕКРЕТНЫЙ РЕЖИМ ]</h2>
+        <p style="color: #aaa; margin-bottom: 20px">
+          Введи пароль от разработчика:
+        </p>
+        <input
+          type="password"
+          id="secretCodeInput"
+          placeholder="Пароль..."
+          style="
+            width: 100%;
+            max-width: 400px;
+            padding: 15px;
+            background: rgba(0, 243, 255, 0.05);
+            border: 2px solid var(--neon-cyan);
+            color: var(--neon-cyan);
+            font-family: var(--font);
+            font-size: 1.2rem;
+            outline: none;
+            margin: 0 auto 20px auto;
+            display: block;
+          "
+        />
+        <button class="btn btn-main" id="checkSecretBtn">ПРОВЕРИТЬ</button>
+        <button class="btn" id="cancelSecretBtn" style="margin-top: 10px">
+          ОТМЕНА
+        </button>
+        <div
+          id="secretResult"
+          style="margin-top: 15px; font-weight: bold"
+        ></div>
+      </div>
+    </section>
+    <script>
+      // Небольшой хак: запускаем отрисовку, как только открывается финал
+      const originalAskDevPassword = window.askDevPassword;
+      // Если хочешь проверить прямо сейчас, не проходя игру, просто открой консоль (F12)
+      // и вставь: document.getElementById('final-section').style.display = 'flex';
+    </script>
+
+    <script src="./js/JavaScript.js"></script>
+  </body>
+</html>

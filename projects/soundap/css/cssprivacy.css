@@ -1,0 +1,538 @@
+/*  privacy  */
+
+/*  фикс скролла  */
+html {
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  height: auto !important;
+}
+
+body,
+body.privacy-page {
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+  height: auto !important;
+  max-height: none !important;
+}
+
+body.menu-fixed,
+body.privacy-page.menu-fixed {
+  overflow-y: hidden !important;
+}
+
+body.menu-fixed {
+  overflow-y: visible !important;
+}
+
+.privacy-page {
+  background: var(--color-background);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/*  прогресс-бар  */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.05);
+  z-index: 9999;
+  pointer-events: none;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #e85cfd 0%, #5ce5fb 100%);
+  box-shadow: 0 0 10px rgba(232, 92, 253, 0.6);
+  transition: width 0.1s ease;
+}
+
+/*  хедер  */
+.privacy-page .header {
+  padding: 26px 0 32px;
+  position: relative;
+  z-index: 100;
+}
+
+/*  основной контент  */
+.privacy-main {
+  position: relative;
+  z-index: 2;
+  padding: 40px 0 80px;
+}
+
+/*  заголовок  */
+.privacy-header {
+  text-align: center;
+  margin-bottom: 60px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.privacy-label {
+  font-size: 14px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 20px;
+  opacity: 0.8;
+  animation: fadeIn 0.8s ease both;
+}
+
+.privacy-title {
+  font-size: 64px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  text-align: center;
+  animation: fadeIn 0.8s 0.1s ease both;
+}
+
+.privacy-subtitle {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--color-white);
+  opacity: 0.8;
+  max-width: 700px;
+  margin: 0 auto 32px;
+  animation: fadeIn 0.8s 0.2s ease both;
+}
+
+/*  верхняя кнопка  */
+.privacy-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  animation: fadeIn 0.8s 0.3s ease both;
+}
+
+.privacy-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 40px;
+  height: 60px;
+  min-width: 240px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  color: var(--color-white);
+  background: linear-gradient(90deg, #e85cfd 0%, #5ce5fb 100%);
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-gradient);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.privacy-back-btn i {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.privacy-back-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(232, 92, 253, 0.4);
+}
+
+.privacy-back-btn:hover i {
+  transform: translateX(-4px);
+}
+
+/*  контент  */
+.privacy-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 60px 50px;
+  box-shadow: var(--shadow-lg);
+  animation: fadeIn 0.8s 0.4s ease both;
+}
+
+/*  секции  */
+.policy-section {
+  margin-bottom: 56px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  scroll-margin-top: 120px;
+  position: relative;
+}
+
+.policy-section:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/*  h2 градиент  */
+.policy-section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  line-height: 1.3;
+  border-bottom: 1px solid rgba(92, 229, 251, 0.15);
+
+  background: linear-gradient(
+    90deg,
+    #ff4ecd 0%,
+    #e85cfd 15%,
+    #a55cf7 30%,
+    #5c8dfb 45%,
+    #5ce5fb 60%,
+    #55fafe 75%,
+    #e85cfd 90%,
+    #ff4ecd 100%
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+  animation: gradientShift 12s linear infinite;
+}
+
+/*  h3 градиент  */
+.policy-section h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 28px;
+  margin-bottom: 16px;
+  line-height: 1.4;
+
+  background: linear-gradient(
+    90deg,
+    #e85cfd 0%,
+    #a55cf7 30%,
+    #5ce5fb 60%,
+    #55fafe 100%
+  );
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+  animation: gradientShift 12s linear infinite;
+}
+
+/*  абзацы  */
+.policy-section p {
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 20px;
+  letter-spacing: 0.2px;
+  opacity: 1;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.policy-section p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-section strong {
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+/*  списки  */
+.policy-section ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+.policy-section ul li {
+  position: relative;
+  padding-left: 32px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.92);
+  letter-spacing: 0.2px;
+  transition:
+    padding-left 0.3s ease,
+    color 0.3s ease;
+}
+
+.policy-section ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e85cfd 0%, #5ce5fb 100%);
+  box-shadow: 0 0 8px rgba(232, 92, 253, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.policy-section ul li:hover {
+  padding-left: 38px;
+  color: var(--color-primary);
+}
+
+.policy-section ul li:hover::before {
+  transform: scale(1.4);
+}
+
+/*  ссылки  */
+.contact-email,
+.policy-section a {
+  color: var(--color-primary);
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(92, 229, 251, 0.5);
+  padding-bottom: 2px;
+  font-weight: 500;
+  transition:
+    color 0.3s ease,
+    border-color 0.3s ease,
+    background 0.3s ease,
+    padding 0.3s ease;
+}
+
+.contact-email:hover,
+.policy-section a:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+  border-bottom-style: solid;
+  background: rgba(92, 229, 251, 0.08);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/*  нижние кнопки  */
+.privacy-footer-actions {
+  max-width: 1100px;
+  margin: 60px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.privacy-back-btn-small,
+.privacy-top-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  height: 52px;
+  min-width: 180px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  color: var(--color-white);
+  background: linear-gradient(90deg, #e85cfd 0%, #5ce5fb 100%);
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-gradient);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.privacy-back-btn-small i,
+.privacy-top-btn i {
+  font-size: 13px;
+  color: var(--color-white);
+  transition: transform 0.3s ease;
+}
+
+.privacy-back-btn-small:hover,
+.privacy-top-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(232, 92, 253, 0.4);
+}
+
+.privacy-back-btn-small:hover i {
+  transform: translateX(-4px);
+}
+
+.privacy-top-btn:hover i {
+  transform: translateY(-4px);
+}
+
+/*  футер  */
+.privacy-page .footer {
+  background: var(--color-dark-bg);
+  padding: 40px 0 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 2;
+}
+
+.privacy-page .footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+/*  анимации  */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 300% 50%;
+  }
+}
+
+/*  адаптив  */
+@media (max-width: 1024px) {
+  .privacy-content {
+    padding: 40px 32px;
+  }
+
+  .privacy-title {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 768px) {
+  .privacy-main {
+    padding: 20px 0 60px;
+  }
+
+  .privacy-header {
+    margin-bottom: 40px;
+  }
+
+  .privacy-title {
+    font-size: 32px;
+  }
+
+  .privacy-subtitle {
+    font-size: 16px;
+  }
+
+  .privacy-label {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+
+  .privacy-content {
+    padding: 32px 24px;
+    border-radius: 16px;
+  }
+
+  .policy-section {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+  }
+
+  .policy-section h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+  }
+
+  .policy-section h3 {
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+  }
+
+  .policy-section p,
+  .policy-section ul li {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .privacy-footer-actions {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .privacy-footer-actions a {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .privacy-page .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .privacy-title {
+    font-size: 26px;
+  }
+
+  .privacy-content {
+    padding: 24px 18px;
+  }
+
+  .policy-section h2 {
+    font-size: 20px;
+  }
+
+  .policy-section h3 {
+    font-size: 16px;
+  }
+
+  .policy-section p,
+  .policy-section ul li {
+    font-size: 14px;
+  }
+
+  .privacy-back-btn-small,
+  .privacy-top-btn {
+    padding: 12px 22px;
+    height: 48px;
+    font-size: 14px;
+  }
+}
+
+/*  reduce motion  */
+@media (prefers-reduced-motion: reduce) {
+  .privacy-title,
+  .privacy-subtitle,
+  .privacy-label,
+  .privacy-actions,
+  .privacy-content {
+    animation: none;
+  }
+
+  .policy-section h2,
+  .policy-section h3 {
+    animation: none;
+    -webkit-text-fill-color: var(--color-primary);
+    color: var(--color-primary);
+  }
+}
