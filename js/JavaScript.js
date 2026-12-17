@@ -57,9 +57,4 @@ document.addEventListener("DOMContentLoaded", () => {
     if (mailLink) mailLink.href = MY_CONTACTS.email;
   }
 });
-document.querySelectorAll('[data-project="new-year"]').forEach((card) => {
-  card.addEventListener("click", (e) => {
-    if (e.target.closest("a")) return;
-    document.getElementById("ny-modal").classList.add("active");
-  });
-});
+
