@@ -543,11 +543,6 @@ body {
   color: var(--magenta);
 }
 
-.tag--soundap {
-  border-color: #5ce5fb;
-  color: #5ce5fb;
-}
-
 .tag--atomic {
   border-color: #ff8ba0;
   color: #ff8ba0;
@@ -624,14 +619,6 @@ body {
 /* =========================================
    9. ПРЕВЬЮ — МОДИФИКАТОРЫ ПО ПРОЕКТАМ
 ========================================= */
-.preview--soundap {
-  background: linear-gradient(135deg, #1d212c, #326677);
-}
-
-.preview-title--soundap {
-  color: #5ce5fb;
-  text-shadow: 0 0 15px #5ce5fb;
-}
 
 .preview-subtitle--light {
   color: #fff;
