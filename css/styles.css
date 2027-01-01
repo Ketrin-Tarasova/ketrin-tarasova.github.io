@@ -619,12 +619,6 @@ body {
 /* =========================================
    9. ПРЕВЬЮ — МОДИФИКАТОРЫ ПО ПРОЕКТАМ
 ========================================= */
-
-.preview-subtitle--light {
-  color: #fff;
-  text-shadow: none;
-}
-
 .preview--atomic {
   background: linear-gradient(135deg, #f6e6be, #326677);
 }
